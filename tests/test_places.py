@@ -198,3 +198,25 @@ def test_parse_word_runs_finds_an_estate_inside_a_longer_query():
     assert "the chase" in names and "stillorgan" not in names and hint is None
     assert parse_word_runs("Saint George") == (["saint george"], None)
     assert parse_word_runs("Main Street, Tuam, Co Galway")[1] == "Galway"
+
+
+def test_pick_word_run_place_skips_a_street_in_another_town():
+    """"34 upper william street listowel": "upper william street" is a place only in
+    Limerick, but Listowel (Kerry) is named too, so the run is refused."""
+    from places import pick_word_run_place
+    rows = [_row("upper william street", "Limerick", 52.66, -8.62, sales=53, counties=1),
+            _row("listowel", "Kerry", 52.45, -9.48, sales=1115, counties=1)]
+    q = "34 upper william street listowel"
+    windows = query_windows(q)
+    names = [w for w in windows if len(w.split()) >= 2]
+    assert pick_word_run_place(rows, names, None, windows) is None
+    # With no other town in the query, the run still places it.
+    q = "34 upper william street"
+    windows = query_windows(q)
+    names = [w for w in windows if len(w.split()) >= 2]
+    assert pick_word_run_place(rows, names, None, windows) == (52.66, -8.62)
+    # A town in the same county doesn't block it.
+    rows.append(_row("limerick", "Limerick", 52.66, -8.63, sales=9000, counties=1))
+    windows = query_windows("upper william street limerick")
+    names = [w for w in windows if len(w.split()) >= 2]
+    assert pick_word_run_place(rows, names, None, windows) == (52.66, -8.62)

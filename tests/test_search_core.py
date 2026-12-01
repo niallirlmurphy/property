@@ -53,7 +53,7 @@ async def test_search_respects_county_filter(query, county, expected_county, min
     if county:
         params["county"] = county
 
-    async with httpx.AsyncClient(timeout=30.0) as client:
+    async with httpx.AsyncClient(timeout=30.0, headers={"X-HomeIQ-Test": "1"}) as client:
         # Test radius search
         response = await client.get(f"{BASE_URL}/search", params=params)
         assert response.status_code == 200, f"Search failed for: {description}"
@@ -96,7 +96,7 @@ async def test_exact_search_respects_county_filter(address, county, expected_cou
     if county:
         params["county"] = county
 
-    async with httpx.AsyncClient(timeout=30.0) as client:
+    async with httpx.AsyncClient(timeout=30.0, headers={"X-HomeIQ-Test": "1"}) as client:
         response = await client.get(f"{BASE_URL}/search/exact", params=params)
         assert response.status_code == 200
         data = response.json()
@@ -117,7 +117,7 @@ async def test_cache_respects_county_filter():
     """Verify cache isolation - different counties should not share cached results."""
     address = "36 fairfield road"
 
-    async with httpx.AsyncClient(timeout=30.0) as client:
+    async with httpx.AsyncClient(timeout=30.0, headers={"X-HomeIQ-Test": "1"}) as client:
         # First request: Dublin (should return 0)
         response1 = await client.get(f"{BASE_URL}/search/exact", params={"address": address, "county": "Dublin"})
         data1 = response1.json()
@@ -149,7 +149,7 @@ async def test_performance_regression():
         ("19 fairfield road", "Dublin"),
     ]
 
-    async with httpx.AsyncClient(timeout=30.0) as client:
+    async with httpx.AsyncClient(timeout=30.0, headers={"X-HomeIQ-Test": "1"}) as client:
         for query, county in queries:
             start = time.time()
             response = await client.get(f"{BASE_URL}/search", params={"q": query, "county": county, "radius_km": "5"})
@@ -162,7 +162,7 @@ async def test_performance_regression():
 @pytest.mark.asyncio
 async def test_health_endpoint():
     """Verify API is reachable."""
-    async with httpx.AsyncClient(timeout=10.0) as client:
+    async with httpx.AsyncClient(timeout=10.0, headers={"X-HomeIQ-Test": "1"}) as client:
         response = await client.get(f"{BASE_URL}/health")
         assert response.status_code == 200
         assert response.json()["status"] == "ok"

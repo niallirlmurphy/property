@@ -52,6 +52,9 @@ MANUAL_PLACES = [
     ("cordeal east", "Kerry", 52.213043, -9.371404),  # Cordal East, near Castleisland
     ("cordal east", "Kerry", 52.213043, -9.371404),
     ("rathfee", "Galway", 53.368110, -8.812792),
+    # User-supplied (2026-12-01); our 6 sales sit at three points ~7 km apart
+    ("hodgestown upper", "Kildare", 53.3372, -6.7150),
+    ("upper hodgestown", "Kildare", 53.3372, -6.7150),
 ]
 
 SAMPLE = ["swords", "malahide", "tuam", "limerick city", "ranelagh", "dun laoghaire",

@@ -22,7 +22,7 @@ import sentry_sdk
 from sentry_sdk.integrations.fastapi import FastApiIntegration
 from sentry_sdk.integrations.asyncio import AsyncioIntegration
 from places import (dominant_cluster, is_bare_place, normalize_place, parse_localities, parse_query, parse_word_runs,
-                    pick_dominant_place, pick_place, query_windows, street_groups)
+                    pick_dominant_place, pick_place, pick_word_run_place, query_windows, street_groups)
 from price_vat import PRICE_INCL_VAT
 from address_normalize import normalize_address
 from bulk_sales import BULK_ADDR_RE, BULK_DESC_RE, BULK_FLAT_RE, BULK_PRICE
@@ -906,12 +906,37 @@ async def _geocode_db_tokens(query: str, county: Optional[str] = None) -> "tuple
     tokens = _address_tokens(normalize_for_search(query))
     if not tokens:
         return None
+    result = await _token_numbered_lookup(tokens, query, county)
+    # Words the stored address may lack: "rear of", "upper"/"lower", and a trailing
+    # county ("..., county kerry"), which becomes the county filter instead.
+    relaxed, hint = _relax_tokens(tokens)
+    if result is None and relaxed and relaxed != tokens:
+        result = await _token_numbered_lookup(relaxed, query, hint or county)
+    return result
+
+
+async def _token_numbered_lookup(tokens: list, query: str, county: Optional[str]) -> "tuple[float, float] | None":
     result = await _token_lookup(tokens, query, county)
     # A house number we have no sale for ("135 Athlumney Castle"): the estate/street
     # it's on still places it.
     if result is None and tokens[0].isdigit() and len(tokens) >= 3:
         result = await _token_lookup(tokens[1:], query, county)
     return result
+
+
+_RELAX_WORDS = {"rear", "upper", "upr", "lower", "lr", "county"}
+
+
+def _relax_tokens(tokens: list) -> "tuple[list, Optional[str]]":
+    """Tokens without qualifier words the register often leaves out, and without a
+    trailing county name, returned as the county hint:
+    ['rear', '34', 'upper', 'william', 'street', 'listowel', 'county', 'kerry'] ->
+    (['34', 'william', 'street', 'listowel'], 'Kerry')."""
+    hint = None
+    if len(tokens) >= 2 and tokens[-1] in _COUNTY_NAMES and tokens[-1] != "dublin":
+        hint = tokens[-1].title()
+        tokens = tokens[:-1]
+    return [t for t in tokens if t not in _RELAX_WORDS], hint
 
 
 async def _token_lookup(tokens: list, query: str, county: Optional[str]) -> "tuple[float, float] | None":
@@ -995,16 +1020,22 @@ async def _geocode_place(query: str, county: Optional[str] = None,
     names, hint = parse(query, None if anywhere else county)
     if not names or (anywhere and hint):
         return None
+    # Word runs also look up the query's single words, to spot a town in another county.
+    windows = query_windows(query) if parse is parse_word_runs else []
     try:
         rows = await db_pool.fetch(
             "SELECT name, county, latitude, longitude, sales, counties FROM places WHERE name = ANY($1)",
-            names,
+            list({*names, *windows}),
         )
     except Exception as e:
         logger.warning(f"Place lookup failed for {query!r}: {e}")
         return None
     rows = [dict(r) for r in rows]
-    return pick_dominant_place(rows, names) if anywhere else pick_place(rows, names, hint)
+    if anywhere:
+        return pick_dominant_place(rows, names)
+    if windows:
+        return pick_word_run_place(rows, names, hint, windows)
+    return pick_place(rows, names, hint)
 
 
 async def _flag_bad_geocode(eircode: str):

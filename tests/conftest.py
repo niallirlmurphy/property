@@ -39,7 +39,11 @@ def db():
     conn.close()
 
 
+# Keeps these requests out of the production query logs (backend/usage.py).
+TEST_HEADERS = {"X-HomeIQ-Test": "1"}
+
+
 def get(api_url, path, **params):
     """GET helper with a consistent timeout."""
-    r = requests.get(f"{api_url}{path}", params=params, timeout=15)
+    r = requests.get(f"{api_url}{path}", params=params, timeout=15, headers=TEST_HEADERS)
     return r

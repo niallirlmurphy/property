@@ -113,3 +113,12 @@ def test_wolfe_tone_spellings():
     for q in ["wolftone street limerick", "wolf tone street limerick", "wolfetone street limerick"]:
         assert normalize_place(q) == "wolfe tone street limerick", q
     assert n("43 WOLF TONE ST, SLIGO") == "43 Wolfe Tone Street, Sligo"
+
+
+def test_relax_tokens_drops_qualifiers_and_trailing_county():
+    from main import _relax_tokens
+    tokens = ["rear", "34", "upper", "william", "street", "listowel", "county", "kerry"]
+    assert _relax_tokens(tokens) == (["34", "william", "street", "listowel"], "Kerry")
+    # Dublin stays the default, not a hint; a county word mid-address is kept.
+    assert _relax_tokens(["12", "main", "street", "dublin"]) == (["12", "main", "street", "dublin"], None)
+    assert _relax_tokens(["25", "clare", "road"]) == (["25", "clare", "road"], None)

@@ -108,6 +108,11 @@ def pick_place(rows: list, names: list, hint: Optional[str]) -> "Optional[tuple[
     only that county counts. Without one, Dublin wins (the site's default county), else
     a name used in a single county ("Tuam"); names shared across counties ("Main
     Street") return None and go to Mapbox."""
+    best = _pick_place_row(rows, names, hint)
+    return (best["latitude"], best["longitude"]) if best else None
+
+
+def _pick_place_row(rows: list, names: list, hint: Optional[str]) -> "Optional[dict]":
     for name in names:
         cands = [r for r in rows if r["name"] == name]
         if hint:
@@ -116,7 +121,27 @@ def pick_place(rows: list, names: list, hint: Optional[str]) -> "Optional[tuple[
             cands = ([r for r in cands if r["county"] == "Dublin"]
                      or [r for r in cands if r["counties"] == 1])
         if cands:
-            best = max(cands, key=lambda r: r["sales"])
+            return max(cands, key=lambda r: r["sales"])
+    return None
+
+
+def pick_word_run_place(rows: list, names: list, hint: Optional[str],
+                        windows: list) -> "Optional[tuple[float, float]]":
+    """pick_place for word runs (parse_word_runs), skipping a run whose place is in a
+    different county from a town named elsewhere in the query: in "34 upper william
+    street listowel", "upper william street" is a place only in Limerick, but Listowel
+    (a one-county name) is in Kerry. `windows` are all the query's word runs
+    (query_windows), single words included; `rows` must cover them too."""
+    for name in names:
+        best = _pick_place_row(rows, [name], hint)
+        if not best:
+            continue
+        inside = set(name.split())
+        towns = {r["county"] for r in rows
+                 if r["name"] in windows and r["counties"] == 1
+                 and not set(r["name"].split()) <= inside
+                 and not inside <= set(r["name"].split())}
+        if not towns or best["county"] in towns:
             return best["latitude"], best["longitude"]
     return None
 

@@ -19,11 +19,15 @@ import requests as req
 # Helpers
 # ---------------------------------------------------------------------------
 
+# Keeps these requests (SQL-injection probes included) out of the production query logs.
+TEST_HEADERS = {"X-HomeIQ-Test": "1"}
+
+
 def get(api_url, path, **params):
-    return req.get(f"{api_url}{path}", params=params, timeout=15)
+    return req.get(f"{api_url}{path}", params=params, timeout=15, headers=TEST_HEADERS)
 
 def post(api_url, path, payload):
-    return req.post(f"{api_url}{path}", json=payload, timeout=15)
+    return req.post(f"{api_url}{path}", json=payload, timeout=15, headers=TEST_HEADERS)
 
 
 # ---------------------------------------------------------------------------

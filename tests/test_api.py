@@ -136,7 +136,7 @@ def test_search_county_filter(api):
 def test_search_unknown_address_returns_404(api):
     """A completely nonsense address should return 404, not a wrong location."""
     import requests as req
-    r = req.get(f"{api}/search", params={"q": "xyzzy foobarbaz qux 99999"}, timeout=30)
+    r = req.get(f"{api}/search", params={"q": "xyzzy foobarbaz qux 99999"}, timeout=30, headers={"X-HomeIQ-Test": "1"})
     assert r.status_code == 404, (
         f"Expected 404 for nonsense address, got {r.status_code}: {r.text[:200]}"
     )
@@ -400,4 +400,4 @@ def test_contact_submission(api):
 
 def requests_post(api_url, path, payload):
     import requests as req
-    return req.post(f"{api_url}{path}", json=payload, timeout=15)
+    return req.post(f"{api_url}{path}", json=payload, timeout=15, headers={"X-HomeIQ-Test": "1"})
