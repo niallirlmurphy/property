@@ -2,16 +2,35 @@
   "name": "Howth, Dublin",
   "slug": "howth",
   "center": {
-    "lat": 53.3833085,
+    "lat": 53.38331,
     "lon": -6.06541
   },
   "radius_km": 2.0,
   "total_count": 10,
-  "median_price": 860000.0,
-  "avg_price": 774400,
+  "median_price": 870000.0,
+  "avg_price": 913900,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 821947,
+      "sale_date": "2026-11-26",
+      "address": "BEN EADAIR, 16 BALSCADDEN RD, HOWTH",
+      "county": "Dublin",
+      "eircode": "D13CH92",
+      "price": 2000000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.386219,
+      "longitude": -6.060911,
+      "routing_key": "D13",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 2000000.0,
+      "distance_m": 440.94361086
+    },
     {
       "id": 818448,
       "sale_date": "2026-11-06",
@@ -29,7 +48,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 609000.0,
-      "distance_m": 57.38266782
+      "distance_m": 57.36817583
     },
     {
       "id": 818354,
@@ -48,7 +67,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 540000.0,
-      "distance_m": 346.59577617
+      "distance_m": 346.60012549
     },
     {
       "id": 817160,
@@ -67,7 +86,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 1150000.0,
-      "distance_m": 1897.61031591
+      "distance_m": 1897.6277425
     },
     {
       "id": 815531,
@@ -86,7 +105,7 @@
       "bedrooms": 2,
       "property_type": "apartment",
       "price_incl_vat": 790000.0,
-      "distance_m": 1988.49290822
+      "distance_m": 1988.43222168
     },
     {
       "id": 815405,
@@ -105,7 +124,7 @@
       "bedrooms": 3,
       "property_type": "terraced",
       "price_incl_vat": 750000.0,
-      "distance_m": 228.44576417
+      "distance_m": 228.45985007
     },
     {
       "id": 815382,
@@ -124,7 +143,7 @@
       "bedrooms": 4,
       "property_type": "detached",
       "price_incl_vat": 950000.0,
-      "distance_m": 407.95046628
+      "distance_m": 408.0738777
     },
     {
       "id": 807374,
@@ -143,7 +162,7 @@
       "bedrooms": 3,
       "property_type": "terraced",
       "price_incl_vat": 640000.0,
-      "distance_m": 277.82561434
+      "distance_m": 277.81907244
     },
     {
       "id": 805791,
@@ -162,7 +181,7 @@
       "bedrooms": 3,
       "property_type": "detached",
       "price_incl_vat": 860000.0,
-      "distance_m": 196.60564396
+      "distance_m": 196.74736646
     },
     {
       "id": 817408,
@@ -181,26 +200,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 850000.0,
-      "distance_m": 122.59241264
-    },
-    {
-      "id": 805361,
-      "sale_date": "2026-09-30",
-      "address": "104 GRACE OMALLEY RD, HOWTH, DUBLIN",
-      "county": "Dublin",
-      "eircode": "D13XH01",
-      "price": 605000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.38592,
-      "longitude": -6.07055,
-      "routing_key": "D13",
-      "bedrooms": 3,
-      "property_type": "terraced",
-      "price_incl_vat": 605000.0,
-      "distance_m": 448.82602882
+      "distance_m": 122.45142372
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 51,
-      "median_price": 860000.0,
-      "avg_price": 1163815.0,
+      "count": 52,
+      "median_price": 870000.0,
+      "avg_price": 1179896.0,
       "min_price": 30000.0,
       "max_price": 4740000.0
     }

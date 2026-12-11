@@ -1,13 +1,13 @@
 {
   "slug": "glenart-avenue-blackrock",
   "stats": {
-    "count": 17,
-    "median": 1525000,
-    "avg": 1542603,
+    "count": 18,
+    "median": 1582500,
+    "avg": 1548014,
     "min": 625000,
     "max": 2150000,
     "firstYear": 2011,
-    "lastYear": 2025
+    "lastYear": 2026
   },
   "trends": [
     {
@@ -81,9 +81,25 @@
       "avg_price": 1900000,
       "min_price": 1900000,
       "max_price": 1900000
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "median_price": 1640000,
+      "avg_price": 1640000,
+      "min_price": 1640000,
+      "max_price": 1640000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-04",
+      "address": "2 GLENART AVE, BLACKROCK, DUBLIN",
+      "price": 1640000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A94X6E4"
+    },
     {
       "date": "2025-08-29",
       "address": "5 GLENART AVENUE, BLACKROCK, CO DUBLIN",
@@ -221,5 +237,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 17
+  "totalTransactions": 18
 }

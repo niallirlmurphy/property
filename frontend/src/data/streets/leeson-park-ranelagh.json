@@ -1,9 +1,9 @@
 {
   "slug": "leeson-park-ranelagh",
   "stats": {
-    "count": 33,
-    "median": 2425000,
-    "avg": 2560246,
+    "count": 34,
+    "median": 2487500,
+    "avg": 2579798,
     "min": 170000,
     "max": 6500000,
     "firstYear": 2013,
@@ -108,14 +108,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 4600000,
-      "avg_price": 4600000,
-      "min_price": 4600000,
+      "count": 2,
+      "median_price": 3912500,
+      "avg_price": 3912500,
+      "min_price": 3225000,
       "max_price": 4600000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-01",
+      "address": "22 LEESON PARK, RANELAGH, DUBLIN 6",
+      "price": 3225000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D06P2E6"
+    },
     {
       "date": "2026-11-17",
       "address": "44 LEESON PARK, RANELAGH, DUBLIN 6",
@@ -381,5 +389,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 33
+  "totalTransactions": 34
 }

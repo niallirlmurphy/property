@@ -1,9 +1,9 @@
 {
   "slug": "rinuccini-dublin-road",
   "stats": {
-    "count": 91,
-    "median": 185500,
-    "avg": 162034,
+    "count": 93,
+    "median": 189000,
+    "avg": 164205,
     "min": 36667,
     "max": 537867,
     "firstYear": 2012,
@@ -116,14 +116,30 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 245000,
-      "avg_price": 245000,
+      "count": 3,
+      "median_price": 251000,
+      "avg_price": 257000,
       "min_price": 245000,
-      "max_price": 245000
+      "max_price": 275000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-03",
+      "address": "49 RINUCCINI, DUBLIN RD, PORTLAOISE",
+      "price": 251000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "R32E5XY"
+    },
+    {
+      "date": "2026-11-19",
+      "address": "64 RINUCCINI, DUBLIN RD, PORTLAOISE",
+      "price": 275000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "R32PFT7"
+    },
     {
       "date": "2026-07-03",
       "address": "102 RINUCCINI, DUBLIN RD, PORTLAOISE",
@@ -507,23 +523,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "R32WC8W"
-    },
-    {
-      "date": "2020-01-28",
-      "address": "55 RINUCCINI, DUBLIN RD, PORTLAOISE",
-      "price": 125000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "R32F9HH"
-    },
-    {
-      "date": "2018-12-19",
-      "address": "88 RINUCCINI, DUBLIN ROAD, PORTLAOISE",
-      "price": 97951,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 91
+  "totalTransactions": 93
 }

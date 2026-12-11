@@ -1,9 +1,9 @@
 {
   "slug": "the-gallery-turvey-walk",
   "stats": {
-    "count": 94,
-    "median": 290250,
-    "avg": 286289,
+    "count": 95,
+    "median": 290500,
+    "avg": 286539,
     "min": 130000,
     "max": 550000,
     "firstYear": 2011,
@@ -124,14 +124,22 @@
     },
     {
       "year": 2026,
-      "count": 9,
-      "median_price": 365000,
-      "avg_price": 380506,
+      "count": 10,
+      "median_price": 360000,
+      "avg_price": 373456,
       "min_price": 310000,
       "max_price": 550000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-30",
+      "address": "19 THE GALLERY, TURVEY WALK, DONABATE",
+      "price": 310000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "K36X928"
+    },
     {
       "date": "2026-10-21",
       "address": "7 THE GALLERY, TURVEY WALK, DONABATE",
@@ -523,15 +531,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-12-18",
-      "address": "41 THE GALLERY, TURVEY WALK, DONABATE",
-      "price": 252000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K36E436"
     }
   ],
-  "totalTransactions": 94
+  "totalTransactions": 95
 }

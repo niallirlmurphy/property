@@ -2,16 +2,92 @@
   "name": "Sandymount, Dublin",
   "slug": "sandymount",
   "center": {
-    "lat": 53.331405000000004,
-    "lon": -6.2170760000000005
+    "lat": 53.3314,
+    "lon": -6.21708
   },
   "radius_km": 1.0,
   "total_count": 10,
   "median_price": 867500.0,
-  "avg_price": 1181037,
+  "avg_price": 1031037,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 822774,
+      "sale_date": "2026-12-04",
+      "address": "13 BATH STREET, IRISHTOWN, DUBLIN 4",
+      "county": "Dublin",
+      "eircode": "D04KH63",
+      "price": 890000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.338817,
+      "longitude": -6.222237,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 890000.0,
+      "distance_m": 894.09113673
+    },
+    {
+      "id": 822747,
+      "sale_date": "2026-12-03",
+      "address": "APT 179, THE SWEEPSTAKES, BALLSBRIDGE",
+      "county": "Dublin",
+      "eircode": "D04DR62",
+      "price": 515000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.331115,
+      "longitude": -6.227425,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": "apartment",
+      "price_incl_vat": 515000.0,
+      "distance_m": 689.93664573
+    },
+    {
+      "id": 822437,
+      "sale_date": "2026-12-01",
+      "address": "19 TRITONVILLE AVE, SANDYMOUNT, DUBLIN 4",
+      "county": "Dublin",
+      "eircode": "D04YF34",
+      "price": 890000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.336673,
+      "longitude": -6.219099,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 890000.0,
+      "distance_m": 602.06182802
+    },
+    {
+      "id": 821370,
+      "sale_date": "2026-11-23",
+      "address": "APT 58 - SHREWSBURY SQUARE, SANDYMOUNT AVENUE, DUBLIN 4",
+      "county": "Dublin",
+      "eircode": "D04A3P8",
+      "price": 817500.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.326206,
+      "longitude": -6.221096,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": "apartment",
+      "price_incl_vat": 817500.0,
+      "distance_m": 636.97655243
+    },
     {
       "id": 819880,
       "sale_date": "2026-11-20",
@@ -29,7 +105,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 1620000.0,
-      "distance_m": 430.55649669
+      "distance_m": 430.49980724
     },
     {
       "id": 819758,
@@ -48,7 +124,7 @@
       "bedrooms": null,
       "property_type": "apartment",
       "price_incl_vat": 792290.48,
-      "distance_m": 460.85347259
+      "distance_m": 461.45787999
     },
     {
       "id": 819030,
@@ -64,10 +140,10 @@
       "latitude": 53.328548,
       "longitude": -6.219836,
       "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
+      "bedrooms": 3,
+      "property_type": "apartment",
       "price_incl_vat": 1266000.0,
-      "distance_m": 367.3052386
+      "distance_m": 366.69012246
     },
     {
       "id": 818966,
@@ -83,10 +159,10 @@
       "latitude": 53.331737,
       "longitude": -6.227115,
       "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
+      "bedrooms": 4,
+      "property_type": "terraced",
       "price_incl_vat": 1155000.0,
-      "distance_m": 669.8357162
+      "distance_m": 669.60061208
     },
     {
       "id": 818769,
@@ -102,10 +178,10 @@
       "latitude": 53.332088,
       "longitude": -6.216621,
       "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
+      "bedrooms": 3,
+      "property_type": "detached",
       "price_incl_vat": 1080000.0,
-      "distance_m": 81.83402341
+      "distance_m": 82.44962428
     },
     {
       "id": 818310,
@@ -121,86 +197,10 @@
       "latitude": 53.337638,
       "longitude": -6.224398,
       "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 1350000.0,
-      "distance_m": 848.01026073
-    },
-    {
-      "id": 817137,
-      "sale_date": "2026-11-04",
-      "address": "17 Oaklands Drive, Sandymount, Dublin 4",
-      "county": "Dublin",
-      "eircode": "D04X017",
-      "price": 1262500.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.330657,
-      "longitude": -6.22188,
-      "routing_key": "D04",
-      "bedrooms": 4,
-      "property_type": "semi-detached",
-      "price_incl_vat": 1262500.0,
-      "distance_m": 330.70412426
-    },
-    {
-      "id": 817118,
-      "sale_date": "2026-11-03",
-      "address": "TEACH MUIRE, 18 NEWBRIDGE AVE, SANDYMOUNT DUBLIN 4",
-      "county": "Dublin",
-      "eircode": "D04W6V6",
-      "price": 1225000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.335178,
-      "longitude": -6.223647,
-      "routing_key": "D04",
       "bedrooms": 3,
-      "property_type": "semi-detached",
-      "price_incl_vat": 1225000.0,
-      "distance_m": 606.58899456
-    },
-    {
-      "id": 817914,
-      "sale_date": "2026-10-29",
-      "address": "17 WILFIELD, SANDYMOUNT, DUBLIN 4",
-      "county": "Dublin",
-      "eircode": "D04EE41",
-      "price": 875000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.32695,
-      "longitude": -6.22021,
-      "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 875000.0,
-      "distance_m": 537.98206473
-    },
-    {
-      "id": 817865,
-      "sale_date": "2026-10-28",
-      "address": "22 TRITONVILLE COURT, SANDYMOUNT, DUBLIN 4",
-      "county": "Dublin",
-      "eircode": "D04TE24",
-      "price": 1250000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.333961,
-      "longitude": -6.220849,
-      "routing_key": "D04",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 1250000.0,
-      "distance_m": 379.60521153
+      "property_type": "apartment",
+      "price_incl_vat": 1350000.0,
+      "distance_m": 848.31237202
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 210,
+      "count": 218,
       "median_price": 867500.0,
-      "avg_price": 1045804.0,
+      "avg_price": 1039665.0,
       "min_price": 212500.0,
       "max_price": 4300000.0
     }

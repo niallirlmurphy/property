@@ -153,9 +153,9 @@
   "types": [
     {
       "type": "Apartment",
-      "count": 65,
-      "median": 371000,
-      "avg": 383332
+      "count": 66,
+      "median": 373000,
+      "avg": 385555
     },
     {
       "type": "House",
@@ -253,7 +253,7 @@
       "address": "APT 44, THE ROWAN, ROCKFIELD DUBLIN 14",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {

@@ -1,13 +1,13 @@
 {
   "slug": "nutley-park-donnybrook",
   "stats": {
-    "count": 17,
-    "median": 1280000,
-    "avg": 1298353,
+    "count": 19,
+    "median": 1340000,
+    "avg": 1413047,
     "min": 425000,
-    "max": 1900000,
+    "max": 2800555,
     "firstYear": 2011,
-    "lastYear": 2024
+    "lastYear": 2026
   },
   "trends": [
     {
@@ -97,9 +97,33 @@
       "avg_price": 1750000,
       "min_price": 1750000,
       "max_price": 1750000
+    },
+    {
+      "year": 2026,
+      "count": 2,
+      "median_price": 2387944,
+      "avg_price": 2387944,
+      "min_price": 1975333,
+      "max_price": 2800555
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-24",
+      "address": "5 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
+      "price": 2800555,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04C2X7"
+    },
+    {
+      "date": "2026-11-03",
+      "address": "48 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
+      "price": 1975333,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04X8C0"
+    },
     {
       "date": "2024-01-19",
       "address": "1 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
@@ -237,5 +261,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 17
+  "totalTransactions": 19
 }

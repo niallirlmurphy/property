@@ -1,9 +1,9 @@
 {
   "slug": "ivy-court-beaumont-woods",
   "stats": {
-    "count": 102,
+    "count": 103,
     "median": 265000,
-    "avg": 261524,
+    "avg": 262868,
     "min": 75000,
     "max": 490000,
     "firstYear": 2010,
@@ -132,14 +132,22 @@
     },
     {
       "year": 2026,
-      "count": 9,
-      "median_price": 385000,
-      "avg_price": 366111,
+      "count": 10,
+      "median_price": 392500,
+      "avg_price": 369500,
       "min_price": 265000,
       "max_price": 490000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-24",
+      "address": "160 IVY COURT, BEAUMONT WOODS, DUBLIN 5",
+      "price": 400000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D09KP48"
+    },
     {
       "date": "2026-10-08",
       "address": "95 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
@@ -531,15 +539,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-11-21",
-      "address": "67 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
-      "price": 211000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 102
+  "totalTransactions": 103
 }

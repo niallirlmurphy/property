@@ -1,9 +1,9 @@
 {
   "slug": "gort-mell-old-slane-road",
   "stats": {
-    "count": 156,
+    "count": 157,
     "median": 399950,
-    "avg": 401561,
+    "avg": 401360,
     "min": 233480,
     "max": 440088,
     "firstYear": 2024,
@@ -28,14 +28,22 @@
     },
     {
       "year": 2026,
-      "count": 69,
+      "count": 70,
       "median_price": 415000,
-      "avg_price": 404017,
+      "avg_price": 403531,
       "min_price": 233480,
       "max_price": 440088
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-03",
+      "address": "259 Gort Mell, Old Slane Road, Drogheda",
+      "price": 325991,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
     {
       "date": "2026-11-06",
       "address": "255 Gort Mell, Old Slane Road, Tullyallen",
@@ -427,15 +435,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2026-05-19",
-      "address": "158 Gort Mell, Old Slane Road",
-      "price": 243119,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 156
+  "totalTransactions": 157
 }

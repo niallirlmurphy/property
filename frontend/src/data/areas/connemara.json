@@ -3,7 +3,7 @@
   "slug": "connemara",
   "center": {
     "lat": 53.488624,
-    "lon": -10.0185
+    "lon": -10.018537
   },
   "radius_km": 5.0,
   "total_count": 10,
@@ -29,7 +29,7 @@
       "bedrooms": 6,
       "property_type": "detached",
       "price_incl_vat": 1000000.0,
-      "distance_m": 126.147223
+      "distance_m": 124.01045946
     },
     {
       "id": 806951,
@@ -48,7 +48,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 355000.0,
-      "distance_m": 376.5819967
+      "distance_m": 375.10021513
     },
     {
       "id": 814593,
@@ -67,7 +67,7 @@
       "bedrooms": 4,
       "property_type": "detached",
       "price_incl_vat": 285000.0,
-      "distance_m": 392.68149825
+      "distance_m": 392.58331361
     },
     {
       "id": 805348,
@@ -86,7 +86,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 270000.0,
-      "distance_m": 512.20380387
+      "distance_m": 512.39550323
     },
     {
       "id": 812916,
@@ -105,7 +105,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 117000.0,
-      "distance_m": 1948.72448287
+      "distance_m": 1951.17244305
     },
     {
       "id": 803801,
@@ -124,7 +124,7 @@
       "bedrooms": 3,
       "property_type": "detached",
       "price_incl_vat": 285000.0,
-      "distance_m": 2305.42478884
+      "distance_m": 2307.8797493
     },
     {
       "id": 810566,
@@ -143,7 +143,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 395000.0,
-      "distance_m": 731.70801747
+      "distance_m": 729.29191993
     },
     {
       "id": 790965,
@@ -162,7 +162,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 320000.0,
-      "distance_m": 259.45649593
+      "distance_m": 257.68592894
     },
     {
       "id": 797163,
@@ -181,7 +181,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 170000.0,
-      "distance_m": 737.27610282
+      "distance_m": 736.00856513
     },
     {
       "id": 788085,
@@ -200,7 +200,7 @@
       "bedrooms": 2,
       "property_type": "detached",
       "price_incl_vat": 150000.0,
-      "distance_m": 53.73836349
+      "distance_m": 51.97263785
     }
   ],
   "trends": [

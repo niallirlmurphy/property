@@ -1,9 +1,9 @@
 {
   "slug": "dartmouth-square-ranelagh",
   "stats": {
-    "count": 18,
-    "median": 1535000,
-    "avg": 1657611,
+    "count": 19,
+    "median": 1565000,
+    "avg": 1701947,
     "min": 1000000,
     "max": 2600000,
     "firstYear": 2010,
@@ -108,14 +108,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 2525000,
-      "avg_price": 2525000,
+      "count": 3,
+      "median_price": 2500000,
+      "avg_price": 2516667,
       "min_price": 2450000,
       "max_price": 2600000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-26",
+      "address": "3 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
+      "price": 2500000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D06VY84"
+    },
     {
       "date": "2026-06-25",
       "address": "10 Dartmouth Square, Ranelagh, Dublin 6",
@@ -261,5 +269,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 18
+  "totalTransactions": 19
 }

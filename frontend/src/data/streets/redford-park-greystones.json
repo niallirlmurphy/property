@@ -1,9 +1,9 @@
 {
   "slug": "redford-park-greystones",
   "stats": {
-    "count": 140,
-    "median": 376750,
-    "avg": 396706,
+    "count": 141,
+    "median": 377500,
+    "avg": 399779,
     "min": 142500,
     "max": 1060000,
     "firstYear": 2010,
@@ -140,11 +140,11 @@
     },
     {
       "year": 2026,
-      "count": 9,
-      "median_price": 585000,
-      "avg_price": 623444,
+      "count": 10,
+      "median_price": 597500,
+      "avg_price": 644100,
       "min_price": 500000,
-      "max_price": 816000
+      "max_price": 830000
     }
   ],
   "transactions": [
@@ -171,6 +171,14 @@
       "bedrooms": 1,
       "propertyType": "semi-detached",
       "eircode": "A63FA36"
+    },
+    {
+      "date": "2026-06-08",
+      "address": "256 REDFORD PARK, GREYSTONES, WICKLOW",
+      "price": 830000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A63PF70"
     },
     {
       "date": "2026-05-28",
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-10-30",
-      "address": "71 REDFORD PARK, GREYSTONES, WICKLOW",
-      "price": 415000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 140
+  "totalTransactions": 141
 }

@@ -1,9 +1,9 @@
 {
   "slug": "cluain-ri-ashbourne",
   "stats": {
-    "count": 93,
+    "count": 94,
     "median": 240000,
-    "avg": 243457,
+    "avg": 244059,
     "min": 82000,
     "max": 459500,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 370000,
-      "avg_price": 370000,
-      "min_price": 350000,
+      "count": 4,
+      "median_price": 360000,
+      "avg_price": 352500,
+      "min_price": 300000,
       "max_price": 390000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-10-13",
+      "address": "146 CLUAIN RI, ASHBOURNE, MEATH",
+      "price": 300000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A84CD83"
+    },
     {
       "date": "2026-09-22",
       "address": "113 CLUAIN RI, ASHBOURNE, MEATH",
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-12-17",
-      "address": "103 CLUAIN RI, ASHBOURNE, MEATH",
-      "price": 265000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 93
+  "totalTransactions": 94
 }

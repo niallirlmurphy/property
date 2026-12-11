@@ -1,9 +1,9 @@
 {
   "slug": "blarney-street-cork",
   "stats": {
-    "count": 135,
-    "median": 153500,
-    "avg": 164032,
+    "count": 136,
+    "median": 156250,
+    "avg": 164973,
     "min": 20500,
     "max": 415000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 175000,
-      "avg_price": 175000,
+      "count": 3,
+      "median_price": 265000,
+      "avg_price": 214000,
       "min_price": 85000,
-      "max_price": 265000
+      "max_price": 292000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-02",
+      "address": "37 BLARNEY ST, CORK, CORK",
+      "price": 292000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "T23RPF7"
+    },
     {
       "date": "2026-07-24",
       "address": "22 BLARNEY STREET, CORK",
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "T23E7K4"
-    },
-    {
-      "date": "2021-10-11",
-      "address": "294 BLARNEY ST, CORK, CORK",
-      "price": 120000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "T23R1X3"
     }
   ],
-  "totalTransactions": 135
+  "totalTransactions": 136
 }

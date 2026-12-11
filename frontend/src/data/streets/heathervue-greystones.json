@@ -1,9 +1,9 @@
 {
   "slug": "heathervue-greystones",
   "stats": {
-    "count": 96,
-    "median": 508750,
-    "avg": 500394,
+    "count": 97,
+    "median": 512500,
+    "avg": 502297,
     "min": 248500,
     "max": 865000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 657000,
-      "avg_price": 702333,
+      "count": 4,
+      "median_price": 671000,
+      "avg_price": 698000,
       "min_price": 585000,
       "max_price": 865000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-18",
+      "address": "69 HEATHERVUE, GREYSTONES, WICKLOW",
+      "price": 685000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A63YP46"
+    },
     {
       "date": "2026-11-03",
       "address": "118 HEATHERVUE, GREYSTONES, WICKLOW",
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-09-20",
-      "address": "167 HEATHERVUE, GREYSTONES, CO WICKLOW",
-      "price": 425000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "A63YY95"
     }
   ],
-  "totalTransactions": 96
+  "totalTransactions": 97
 }

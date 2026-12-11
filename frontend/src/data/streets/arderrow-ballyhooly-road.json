@@ -1,9 +1,9 @@
 {
   "slug": "arderrow-ballyhooly-road",
   "stats": {
-    "count": 112,
-    "median": 398500,
-    "avg": 399823,
+    "count": 113,
+    "median": 399500,
+    "avg": 400090,
     "min": 281125,
     "max": 440000,
     "firstYear": 2024,
@@ -28,14 +28,22 @@
     },
     {
       "year": 2026,
-      "count": 24,
-      "median_price": 432500,
-      "avg_price": 429760,
+      "count": 25,
+      "median_price": 430000,
+      "avg_price": 429770,
       "min_price": 317181,
       "max_price": 440000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-03",
+      "address": "250 Arderrow, Ballyhooly Road, Ballyvolane",
+      "price": 378855,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
     {
       "date": "2026-11-16",
       "address": "231 Arderrow, Ballyhooly Road, Cork",
@@ -427,15 +435,7 @@
       "bedrooms": 3,
       "propertyType": "house",
       "eircode": null
-    },
-    {
-      "date": "2025-08-05",
-      "address": "210 ARDERROW, BALLYHOOLY ROAD, BALLYVOLANE",
-      "price": 297357,
-      "bedrooms": 3,
-      "propertyType": "house",
-      "eircode": null
     }
   ],
-  "totalTransactions": 112
+  "totalTransactions": 113
 }

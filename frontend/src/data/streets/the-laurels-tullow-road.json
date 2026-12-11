@@ -1,11 +1,11 @@
 {
   "slug": "the-laurels-tullow-road",
   "stats": {
-    "count": 91,
-    "median": 117000,
-    "avg": 115544,
+    "count": 92,
+    "median": 117250,
+    "avg": 117261,
     "min": 23435,
-    "max": 271496,
+    "max": 273500,
     "firstYear": 2011,
     "lastYear": 2026
   },
@@ -132,14 +132,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 200000,
-      "avg_price": 200000,
+      "count": 3,
+      "median_price": 210000,
+      "avg_price": 224500,
       "min_price": 190000,
-      "max_price": 210000
+      "max_price": 273500
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-20",
+      "address": "129 THE LAURELS, TULLOW RD, CARLOW",
+      "price": 273500,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "R93Y9F3"
+    },
     {
       "date": "2026-07-07",
       "address": "131 THE LAURELS, TULLOW RD, CARLOW",
@@ -531,15 +539,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-03-19",
-      "address": "131 THE LAURELS, TULLOW RD, CARLOW",
-      "price": 110000,
-      "bedrooms": 3,
-      "propertyType": "terraced",
-      "eircode": "R93F5C0"
     }
   ],
-  "totalTransactions": 91
+  "totalTransactions": 92
 }

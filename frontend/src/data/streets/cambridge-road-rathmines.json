@@ -1,9 +1,9 @@
 {
   "slug": "cambridge-road-rathmines",
   "stats": {
-    "count": 12,
+    "count": 13,
     "median": 1400000,
-    "avg": 1702208,
+    "avg": 1794346,
     "min": 762000,
     "max": 3550000,
     "firstYear": 2012,
@@ -76,14 +76,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 2152000,
-      "avg_price": 2152000,
+      "count": 2,
+      "median_price": 2526000,
+      "avg_price": 2526000,
       "min_price": 2152000,
-      "max_price": 2152000
+      "max_price": 2900000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-26",
+      "address": "18 CAMBRIDGE RD, RATHMINES, DUBLIN 6",
+      "price": 2900000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D06R2V4"
+    },
     {
       "date": "2026-09-09",
       "address": "4 CAMBRIDGE RD, RATHMINES, DUBLIN 6",
@@ -181,5 +189,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 12
+  "totalTransactions": 13
 }

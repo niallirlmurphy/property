@@ -2,16 +2,54 @@
   "name": "Letterkenny, Donegal",
   "slug": "letterkenny",
   "center": {
-    "lat": 54.95607,
-    "lon": -7.737622
+    "lat": 54.956107146459104,
+    "lon": -7.73765
   },
   "radius_km": 2.0,
   "total_count": 10,
-  "median_price": 211000.0,
-  "avg_price": 238248,
+  "median_price": 215000.0,
+  "avg_price": 265548,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 822581,
+      "sale_date": "2026-12-02",
+      "address": "10 MANOR VIEW PARK, LETTERKENNY, CO DONEGAL",
+      "county": "Donegal",
+      "eircode": "F92NXD1",
+      "price": 290000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 54.963077,
+      "longitude": -7.741855,
+      "routing_key": "F92",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 290000.0,
+      "distance_m": 821.33070701
+    },
+    {
+      "id": 821697,
+      "sale_date": "2026-11-25",
+      "address": "42 WHITETHORN GROVE, LETTERKENNY, DONEGAL",
+      "county": "Donegal",
+      "eircode": "F92EC5P",
+      "price": 280000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 54.958549,
+      "longitude": -7.723971,
+      "routing_key": "F92",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 280000.0,
+      "distance_m": 917.49831366
+    },
     {
       "id": 819823,
       "sale_date": "2026-11-19",
@@ -29,7 +67,7 @@
       "bedrooms": 3,
       "property_type": "semi-detached",
       "price_incl_vat": 140000.0,
-      "distance_m": 994.07298494
+      "distance_m": 993.14954653
     },
     {
       "id": 819723,
@@ -48,7 +86,7 @@
       "bedrooms": 3,
       "property_type": "semi-detached",
       "price_incl_vat": 238500.0,
-      "distance_m": 721.4052179
+      "distance_m": 716.95839171
     },
     {
       "id": 819615,
@@ -67,7 +105,7 @@
       "bedrooms": 5,
       "property_type": "semi-detached",
       "price_incl_vat": 320000.0,
-      "distance_m": 871.57734951
+      "distance_m": 867.07251842
     },
     {
       "id": 819652,
@@ -86,7 +124,26 @@
       "bedrooms": 3,
       "property_type": "semi-detached",
       "price_incl_vat": 250000.0,
-      "distance_m": 1951.71169146
+      "distance_m": 1947.42407134
+    },
+    {
+      "id": 820609,
+      "sale_date": "2026-11-16",
+      "address": "11 THE ELMS, LETTERKENNY, CO DONEGAL",
+      "county": "Donegal",
+      "eircode": "F92A2F6",
+      "price": 275000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 54.956596,
+      "longitude": -7.756699,
+      "routing_key": "F92",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 275000.0,
+      "distance_m": 1221.55996103
     },
     {
       "id": 819519,
@@ -105,7 +162,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 310000.0,
-      "distance_m": 1971.5997443
+      "distance_m": 1974.87500344
     },
     {
       "id": 819169,
@@ -124,7 +181,7 @@
       "bedrooms": null,
       "property_type": "house",
       "price_incl_vat": 399499.57,
-      "distance_m": 1537.94287978
+      "distance_m": 1539.71876426
     },
     {
       "id": 819011,
@@ -140,67 +197,10 @@
       "latitude": 54.958862,
       "longitude": -7.747828,
       "routing_key": "F92",
-      "bedrooms": null,
-      "property_type": null,
+      "bedrooms": 2,
+      "property_type": "detached",
       "price_incl_vat": 200000.0,
-      "distance_m": 723.93272699
-    },
-    {
-      "id": 818821,
-      "sale_date": "2026-11-10",
-      "address": "21 GLEANN RUA, KILLYLASTIN, LETTERKENNY",
-      "county": "Donegal",
-      "eircode": "F92F8VC",
-      "price": 150000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 54.969337,
-      "longitude": -7.754731,
-      "routing_key": "F92",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 150000.0,
-      "distance_m": 1839.09489295
-    },
-    {
-      "id": 818644,
-      "sale_date": "2026-11-09",
-      "address": "22 MCNEELY VILLAS, LETTERKENNY, DONEGAL",
-      "county": "Donegal",
-      "eircode": "F92DCK2",
-      "price": 192000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 54.942588,
-      "longitude": -7.741147,
-      "routing_key": "F92",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 192000.0,
-      "distance_m": 1517.75122745
-    },
-    {
-      "id": 817174,
-      "sale_date": "2026-11-04",
-      "address": "55 ASHLAWN, LETTERKENNY, DONEGAL",
-      "county": "Donegal",
-      "eircode": "F92PHF3",
-      "price": 230000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 54.955158,
-      "longitude": -7.717423,
-      "routing_key": "F92",
-      "bedrooms": 3,
-      "property_type": "semi-detached",
-      "price_incl_vat": 230000.0,
-      "distance_m": 1298.02055312
+      "distance_m": 720.54313325
     }
   ],
   "trends": [
@@ -254,9 +254,9 @@
     },
     {
       "year": 2016,
-      "count": 176,
+      "count": 175,
       "median_price": 73000.0,
-      "avg_price": 83076.0,
+      "avg_price": 82558.0,
       "min_price": 12000.0,
       "max_price": 280000.0
     },
@@ -310,9 +310,9 @@
     },
     {
       "year": 2023,
-      "count": 155,
-      "median_price": 163000.0,
-      "avg_price": 168518.0,
+      "count": 157,
+      "median_price": 162000.0,
+      "avg_price": 168218.0,
       "min_price": 40000.0,
       "max_price": 625000.0
     },
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 154,
-      "median_price": 211000.0,
-      "avg_price": 242770.0,
+      "count": 158,
+      "median_price": 215000.0,
+      "avg_price": 243364.0,
       "min_price": 40000.0,
       "max_price": 2975400.0
     }

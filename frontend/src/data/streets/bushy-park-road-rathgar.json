@@ -1,9 +1,9 @@
 {
   "slug": "bushy-park-road-rathgar",
   "stats": {
-    "count": 17,
-    "median": 1700000,
-    "avg": 1716075,
+    "count": 18,
+    "median": 1785000,
+    "avg": 1748515,
     "min": 775000,
     "max": 3250000,
     "firstYear": 2014,
@@ -84,14 +84,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 1965000,
-      "avg_price": 1965000,
+      "count": 3,
+      "median_price": 1995000,
+      "avg_price": 2076667,
       "min_price": 1935000,
-      "max_price": 1995000
+      "max_price": 2300000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-02",
+      "address": "3 BUSHY PARK RD, RATHGAR, DUBLIN 6",
+      "price": 2300000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D06P4A4"
+    },
     {
       "date": "2026-09-21",
       "address": "4 BUSHY PARK RD, RATHGAR, DUBLIN 6",
@@ -229,5 +237,5 @@
       "eircode": "D06K6Y5"
     }
   ],
-  "totalTransactions": 17
+  "totalTransactions": 18
 }

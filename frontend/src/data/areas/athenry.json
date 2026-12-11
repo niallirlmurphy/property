@@ -3,12 +3,12 @@
   "slug": "athenry",
   "center": {
     "lat": 53.303806,
-    "lon": -8.74901766842406
+    "lon": -8.749057
   },
   "radius_km": 2.0,
   "total_count": 10,
-  "median_price": 395000.0,
-  "avg_price": 419364,
+  "median_price": 407500.0,
+  "avg_price": 440564,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
@@ -29,7 +29,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 200000.0,
-      "distance_m": 600.89040264
+      "distance_m": 601.94681979
     },
     {
       "id": 818007,
@@ -48,7 +48,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 570000.0,
-      "distance_m": 476.7163216
+      "distance_m": 474.58080903
     },
     {
       "id": 816485,
@@ -67,7 +67,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 426000.0,
-      "distance_m": 997.93363228
+      "distance_m": 996.84426785
     },
     {
       "id": 807979,
@@ -86,7 +86,26 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 380000.0,
-      "distance_m": 585.68450039
+      "distance_m": 585.34968284
+    },
+    {
+      "id": 820053,
+      "sale_date": "2026-10-21",
+      "address": "5 AN SAILEACHAIN, RAHEEN, ATHENRY",
+      "county": "Galway",
+      "eircode": "H65KW29",
+      "price": 462000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.301067,
+      "longitude": -8.764497,
+      "routing_key": "H65",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 462000.0,
+      "distance_m": 1073.52820516
     },
     {
       "id": 817709,
@@ -105,7 +124,7 @@
       "bedrooms": null,
       "property_type": null,
       "price_incl_vat": 600000.0,
-      "distance_m": 1855.99459835
+      "distance_m": 1854.42418525
     },
     {
       "id": 807462,
@@ -124,7 +143,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 419999.94,
-      "distance_m": 294.61479026
+      "distance_m": 291.9927503
     },
     {
       "id": 807459,
@@ -143,7 +162,7 @@
       "bedrooms": 4,
       "property_type": "semi-detached",
       "price_incl_vat": 420000.0,
-      "distance_m": 294.61479026
+      "distance_m": 291.9927503
     },
     {
       "id": 806389,
@@ -162,7 +181,7 @@
       "bedrooms": 4,
       "property_type": "detached",
       "price_incl_vat": 524999.93,
-      "distance_m": 600.89040264
+      "distance_m": 601.94681979
     },
     {
       "id": 806040,
@@ -181,26 +200,7 @@
       "bedrooms": 5,
       "property_type": "detached",
       "price_incl_vat": 565000.0,
-      "distance_m": 554.4029165
-    },
-    {
-      "id": 805041,
-      "sale_date": "2026-09-24",
-      "address": "BALLYGURRANE, ATHENRY, CO GALWAY",
-      "county": "Galway",
-      "eircode": "H65XW97",
-      "price": 250000.0,
-      "not_full_market_price": true,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.29886,
-      "longitude": -8.745403,
-      "routing_key": "H65",
-      "bedrooms": null,
-      "property_type": "house",
-      "price_incl_vat": 250000.0,
-      "distance_m": 600.89040264
+      "distance_m": 552.12464562
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 45,
-      "median_price": 395000.0,
-      "avg_price": 421523.0,
+      "count": 46,
+      "median_price": 407500.0,
+      "avg_price": 422403.0,
       "min_price": 137500.0,
       "max_price": 933333.33
     }

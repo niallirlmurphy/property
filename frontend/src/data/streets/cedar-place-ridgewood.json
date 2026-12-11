@@ -1,9 +1,9 @@
 {
   "slug": "cedar-place-ridgewood",
   "stats": {
-    "count": 128,
+    "count": 129,
     "median": 334197,
-    "avg": 325827,
+    "avg": 325899,
     "min": 116300,
     "max": 416000,
     "firstYear": 2010,
@@ -132,14 +132,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 255000,
-      "avg_price": 255000,
+      "count": 3,
+      "median_price": 335000,
+      "avg_price": 281667,
       "min_price": 170000,
       "max_price": 340000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-27",
+      "address": "APT 6, CEDAR PLACE, RIDGEWOOD",
+      "price": 335000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67KD00"
+    },
     {
       "date": "2026-10-20",
       "address": "46 CEDAR PLACE, RIDGEWOOD, SWORDS",
@@ -531,15 +539,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "K67D344"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "70 CEDAR PLACE, RIDGEWOOD, SWORDS",
-      "price": 316091,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K67NH30"
     }
   ],
-  "totalTransactions": 128
+  "totalTransactions": 129
 }

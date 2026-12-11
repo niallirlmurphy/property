@@ -1,13 +1,13 @@
 {
   "slug": "silchester-road-glenageary",
   "stats": {
-    "count": 12,
-    "median": 1452500,
-    "avg": 1483333,
+    "count": 13,
+    "median": 1525000,
+    "avg": 1550000,
     "min": 20000,
-    "max": 2175000,
+    "max": 2350000,
     "firstYear": 2015,
-    "lastYear": 2025
+    "lastYear": 2026
   },
   "trends": [
     {
@@ -81,9 +81,25 @@
       "avg_price": 1800000,
       "min_price": 1800000,
       "max_price": 1800000
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "median_price": 2350000,
+      "avg_price": 2350000,
+      "min_price": 2350000,
+      "max_price": 2350000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-19",
+      "address": "10 SILCHESTER RD, GLENAGEARY, DUBLIN",
+      "price": 2350000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A96H2X3"
+    },
     {
       "date": "2025-09-11",
       "address": "8 SILCHESTER RD, GLENAGEARY, DUBLIN",
@@ -181,5 +197,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 12
+  "totalTransactions": 13
 }

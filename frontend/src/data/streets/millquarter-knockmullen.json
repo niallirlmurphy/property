@@ -1,9 +1,9 @@
 {
   "slug": "millquarter-knockmullen",
   "stats": {
-    "count": 208,
-    "median": 344488,
-    "avg": 352882,
+    "count": 209,
+    "median": 344926,
+    "avg": 353861,
     "min": 65000,
     "max": 560000,
     "firstYear": 2019,
@@ -68,14 +68,22 @@
     },
     {
       "year": 2026,
-      "count": 15,
-      "median_price": 450000,
-      "avg_price": 419426,
+      "count": 16,
+      "median_price": 452500,
+      "avg_price": 428056,
       "min_price": 233480,
       "max_price": 560000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-24",
+      "address": "154 MILLQUARTER, KNOCKMULLEN, GOREY",
+      "price": 557500,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "Y25N4V9"
+    },
     {
       "date": "2026-11-05",
       "address": "77 MILLQUARTER, KNOCKMULLEN, GOREY",
@@ -467,15 +475,7 @@
       "bedrooms": 3,
       "propertyType": "semi-detached",
       "eircode": null
-    },
-    {
-      "date": "2025-02-27",
-      "address": "151 MILLQUARTER, KNOCKMULLEN, GOREY",
-      "price": 385000,
-      "bedrooms": 3,
-      "propertyType": "semi-detached",
-      "eircode": "Y25H6V0"
     }
   ],
-  "totalTransactions": 208
+  "totalTransactions": 209
 }

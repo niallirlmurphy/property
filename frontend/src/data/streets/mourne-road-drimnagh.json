@@ -1,9 +1,9 @@
 {
   "slug": "mourne-road-drimnagh",
   "stats": {
-    "count": 139,
+    "count": 140,
     "median": 295000,
-    "avg": 290322,
+    "avg": 291355,
     "min": 30000,
     "max": 550000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 4,
-      "median_price": 425500,
-      "avg_price": 425250,
+      "count": 5,
+      "median_price": 429000,
+      "avg_price": 427200,
       "min_price": 320000,
       "max_price": 530000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-04",
+      "address": "328 MOURNE RD, DRIMNAGH, DUBLIN 12",
+      "price": 435000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D12CX53"
+    },
     {
       "date": "2026-08-27",
       "address": "293 MOURNE RD, DRIMNAGH, DUBLIN 12",
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "D12P26P"
-    },
-    {
-      "date": "2022-03-22",
-      "address": "118 MOURNE RD, DRIMNAGH, DUBLIN 12",
-      "price": 443000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D12EDP7"
     }
   ],
-  "totalTransactions": 139
+  "totalTransactions": 140
 }

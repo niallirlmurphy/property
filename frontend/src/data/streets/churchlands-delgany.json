@@ -1,9 +1,9 @@
 {
   "slug": "churchlands-delgany",
   "stats": {
-    "count": 107,
+    "count": 109,
     "median": 574999,
-    "avg": 557841,
+    "avg": 558844,
     "min": 348100,
     "max": 925000,
     "firstYear": 2020,
@@ -60,14 +60,30 @@
     },
     {
       "year": 2026,
-      "count": 14,
+      "count": 16,
       "median_price": 554603,
-      "avg_price": 509995,
+      "avg_price": 522808,
       "min_price": 348100,
-      "max_price": 550429
+      "max_price": 750000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-27",
+      "address": "26 CHURCHLANDS, DELGANY, CO WICKLOW",
+      "price": 750000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A63TE28"
+    },
+    {
+      "date": "2026-11-06",
+      "address": "Apartment 122 Churchlands, Delgany, Greystones",
+      "price": 550429,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": null
+    },
     {
       "date": "2026-11-06",
       "address": "118 Churchlands, Delgany",
@@ -85,20 +101,20 @@
       "eircode": null
     },
     {
-      "date": "2026-11-06",
-      "address": "Apartment 122 Churchlands, Delgany, Greystones",
-      "price": 550429,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
       "date": "2026-11-05",
       "address": "126 CHURCHLANDS, DELGANY, WICKLOW",
       "price": 409691,
       "bedrooms": 2,
       "propertyType": "duplex",
       "eircode": "A63C9W2"
+    },
+    {
+      "date": "2026-11-04",
+      "address": "128 CHURCHLANDS, DELGANY, WICKLOW",
+      "price": 418502,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A63Y9V4"
     },
     {
       "date": "2026-10-28",
@@ -451,23 +467,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2023-07-04",
-      "address": "78 Churchlands, Delgany, County Wicklow",
-      "price": 462555,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-04-06",
-      "address": "2 Churchlands, Delgany",
-      "price": 665198,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 107
+  "totalTransactions": 109
 }

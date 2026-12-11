@@ -1,9 +1,9 @@
 {
   "slug": "maolchnoc-ballymoneen-road",
   "stats": {
-    "count": 125,
-    "median": 479999,
-    "avg": 460987,
+    "count": 126,
+    "median": 480000,
+    "avg": 461852,
     "min": 259912,
     "max": 560000,
     "firstYear": 2023,
@@ -36,14 +36,22 @@
     },
     {
       "year": 2026,
-      "count": 24,
+      "count": 25,
       "median_price": 499950,
-      "avg_price": 494968,
+      "avg_price": 497967,
       "min_price": 400836,
       "max_price": 560000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-20",
+      "address": "220 Maolchnoc, Ballymoneen Road",
+      "price": 502159,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
     {
       "date": "2026-09-22",
       "address": "140 Maolchnoc, Ballymoneen Road, Galway",
@@ -435,15 +443,7 @@
       "bedrooms": 4,
       "propertyType": "terraced",
       "eircode": null
-    },
-    {
-      "date": "2025-06-26",
-      "address": "107 Maolchnoc, Ballymoneen Road, Ballyburke",
-      "price": 436079,
-      "bedrooms": 4,
-      "propertyType": "house",
-      "eircode": null
     }
   ],
-  "totalTransactions": 125
+  "totalTransactions": 126
 }

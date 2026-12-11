@@ -1,11 +1,11 @@
 {
   "slug": "gleann-na-ri-murrough",
   "stats": {
-    "count": 118,
+    "count": 119,
     "median": 130719,
-    "avg": 145804,
+    "avg": 147730,
     "min": 55000,
-    "max": 310000,
+    "max": 375000,
     "firstYear": 2013,
     "lastYear": 2026
   },
@@ -116,14 +116,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 271000,
-      "avg_price": 271000,
+      "count": 2,
+      "median_price": 323000,
+      "avg_price": 323000,
       "min_price": 271000,
-      "max_price": 271000
+      "max_price": 375000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-27",
+      "address": "225 GLEANN NA RI, MURROUGH, RENMORE",
+      "price": 375000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "H91P974"
+    },
     {
       "date": "2026-03-25",
       "address": "7 GLEANN NA RI, MURROUGH, GALWAY",
@@ -515,15 +523,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-04-11",
-      "address": "169 GLEANN NA RI, MURROUGH, GALWAY",
-      "price": 130719,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 118
+  "totalTransactions": 119
 }
