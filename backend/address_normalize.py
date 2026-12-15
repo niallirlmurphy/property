@@ -122,6 +122,7 @@ _PLACE_TYPOS = {
     "margeret's": "margaret's",
     "margerets": "margarets",
     "marmocks": "marnocks",
+    "mount uniake": "mount uniacke",
     "newtownmtkennedy": "newtownmountkennedy",
     "phisboro": "phibsboro",
     "portabello": "portobello",
