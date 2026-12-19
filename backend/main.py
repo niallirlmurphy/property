@@ -1740,7 +1740,13 @@ async def search_exact(
     rows = await _exact_rows(search_normalized, county, eircode)
     if rows and eircode and all((r["eircode"] or "").replace(" ", "").upper() == eircode for r in rows):
         county = None          # an Eircode is one home, whatever the county filter said
-    if not rows and dublin_assumed:
+    # Not for a bare "number street" whose street is in Dublin: /search places it from
+    # its Dublin neighbours, so another county's sale of that number is a different
+    # house ("36 Fairfield Road" is Glasnevin, not Farranree, Cork). A typed area
+    # ("..., Farranree") is specific enough to search every county.
+    if (not rows and dublin_assumed
+            and not (not eircode and "," not in search_normalized
+                     and await _geocode_db_nearest_number(address_only, "Dublin"))):
         rows = await _exact_rows(search_normalized, None, eircode)
         if rows:
             county = None      # found outside Dublin: no county filter breach below
