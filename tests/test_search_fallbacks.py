@@ -4,7 +4,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backend"))
 os.environ.setdefault("DATABASE_URL", "postgresql://localhost/unused")
-from main import _dublin_was_assumed, _find_eircode, _split_postal_address  # noqa: E402
+from main import _dublin_was_assumed, _expand_dublin_district, _find_eircode, _split_postal_address  # noqa: E402
 
 
 def test_split_postal_address_strips_eircode_and_county():
@@ -122,3 +122,11 @@ def test_relax_tokens_drops_qualifiers_and_trailing_county():
     # Dublin stays the default, not a hint; a county word mid-address is kept.
     assert _relax_tokens(["12", "main", "street", "dublin"]) == (["12", "main", "street", "dublin"], None)
     assert _relax_tokens(["25", "clare", "road"]) == (["25", "clare", "road"], None)
+
+
+def test_expand_dublin_district_shorthand():
+    assert _expand_dublin_district("grace park manor d9") == "grace park manor Dublin 9"
+    assert _expand_dublin_district("x road, D6W") == "x road, Dublin 6W"
+    assert _expand_dublin_district("x road d 15, dublin") == "x road Dublin 15, dublin"
+    for q in ["Apartment D1, The Courtyard", "apt d1", "block d2", "road d19", "d9 grace park", "D15C6HE"]:
+        assert _expand_dublin_district(q) == q, q

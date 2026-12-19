@@ -1150,6 +1150,16 @@ async def _geocode_eircode(norm: str, routing_key_fallback: bool) -> "Optional[t
     return None
 
 
+_DUBLIN_DISTRICT_RE = re.compile(
+    r"(?<!\bapt )(?<!\bapartment )(?<!\bblock )(?<!\bunit )(?<!\bflat )"
+    r"\bd\s?0?(1[0-8]|[1-9]|20|22|24|6w)\b(?=\s*(?:,|$))", re.IGNORECASE)
+
+
+def _expand_dublin_district(query: str) -> str:
+    """"grace park manor d9" -> "grace park manor Dublin 9" (D6W -> Dublin 6W)."""
+    return _DUBLIN_DISTRICT_RE.sub(lambda m: f"Dublin {m.group(1).upper()}", query)
+
+
 async def resolve_location(query: str, county: Optional[str] = None,
                            log_miss: bool = True) -> "tuple[float, float, str]":
     """Return (lat, lon, source) for an address, eircode, or 'lat,lon' string.
@@ -1231,6 +1241,16 @@ async def resolve_location(query: str, county: Optional[str] = None,
             result = await _geocode_eircode(embedded, routing_key_fallback=True)
             if result:
                 return _cache_and_return(*result)
+
+    # 3b''. Dublin district shorthand: stored addresses say "Dublin 9", not "D9"
+    # ("drumcondra grace park manor d9"). Last word or before a comma only, and not
+    # after apt/block/unit, so "Apartment D1, The Courtyard" stays as typed.
+    expanded = _expand_dublin_district(query)
+    if expanded != query and county in (None, "Dublin"):
+        try:
+            return _cache_and_return(*await resolve_location(expanded, county, log_miss=False))
+        except HTTPException:
+            pass
 
     # 3c. A bare county name ("dublin", "Co. Meath").
     result = await _geocode_county(query)
