@@ -55,7 +55,12 @@ def clear_valuation_caches():
     adjustments_mod._PRICE_INDEX_CACHE.clear()
     adjustments_mod._APT_CEILING_CACHE.clear()
     geocoder_mod._GEOCODE_CACHE.clear()
+    # main.py wires in the search lookup when imported (another test file may
+    # have); these tests mock the DB, so they run without it unless they set it.
+    saved_resolver = geocoder_mod._location_resolver
+    geocoder_mod._location_resolver = None
     yield
+    geocoder_mod._location_resolver = saved_resolver
     adjustments_mod._PRICE_INDEX_CACHE.clear()
     adjustments_mod._APT_CEILING_CACHE.clear()
     geocoder_mod._GEOCODE_CACHE.clear()
@@ -1128,3 +1133,57 @@ class TestIntegration:
 
 if __name__ == "__main__":
     pytest.main([__file__, "-v", "--tb=short"])
+
+
+class TestGeocoderUsesSearchLookup:
+    """Valuations place an address with the search's resolve_location."""
+
+    @staticmethod
+    def _resolver(answers):
+        calls = []
+        async def resolve(query, county=None, log_miss=True):
+            calls.append((query, county, log_miss))
+            if query not in answers:
+                raise Exception("404 Could not geocode")
+            return answers[query]
+        return resolve, calls
+
+    @pytest.mark.asyncio
+    async def test_unsold_house_uses_neighbours_not_county_centre(self, mock_db_pool):
+        """36 Fairfield Road never sold: search places it at Nos. 34/38 (Glasnevin)."""
+        resolve, calls = self._resolver({"36 Fairfield Road": (53.3712, -6.2731, "db_neighbour")})
+        geocoder_mod._location_resolver = resolve
+        mock_db_pool.fetchrow.return_value = None  # no exact sale in the DB
+
+        result = await ValuationGeocoder(mock_db_pool).geocode_address("36 Fairfield Road", county="Dublin")
+
+        assert (result.latitude, result.longitude) == (53.3712, -6.2731)
+        assert result.method == "search_db_neighbour"
+        assert calls == [("36 Fairfield Road", "Dublin", False)]  # misses aren't logged as searches
+
+    @pytest.mark.asyncio
+    async def test_same_house_sale_supplies_bedrooms(self, mock_db_pool):
+        resolve, _ = self._resolver({"5 Oak Road": (53.30, -6.25, "db_address")})
+        geocoder_mod._location_resolver = resolve
+        mock_db_pool.fetchrow.return_value = {
+            'latitude': 53.3001, 'longitude': -6.2501, 'address': '5 Oak Road, Dublin 6',
+            'bedrooms': 3, 'property_type': 'semi-detached'}
+
+        result = await ValuationGeocoder(mock_db_pool).geocode_address("5 Oak Road", county="Dublin")
+
+        assert result.method == "search_db_address"
+        assert result.bedrooms == 3 and result.property_type == "semi-detached"
+
+    @pytest.mark.asyncio
+    async def test_county_centre_answer_is_not_a_location(self, mock_db_pool):
+        """A 'db_county' answer falls through to the valuation's own fallbacks."""
+        resolve, _ = self._resolver({"Dublin": (53.35, -6.26, "db_county")})
+        geocoder_mod._location_resolver = resolve
+        mock_db_pool.fetchrow.side_effect = [
+            None,                                    # exact address
+            {'latitude': 53.34, 'longitude': -6.27},  # county centroid
+        ]
+
+        result = await ValuationGeocoder(mock_db_pool).geocode_address("Dublin", county="Dublin")
+
+        assert result.method == "county_centroid"

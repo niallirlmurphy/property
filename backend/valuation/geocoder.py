@@ -55,6 +55,44 @@ _LOCALITY_MAX_SPREAD_KM = 5.0
 
 _AREA_CONFIDENCE = {"database_development": 0.70, "database_locality": 0.55}
 
+# The search's address lookup (main.resolve_location), set by main.py at import.
+# A valuation places its address with the same lookup as /search, so the two never
+# disagree and every search fix (neighbouring house numbers, places, estates)
+# applies to valuations too: an unsold "36 Fairfield Road" is valued from Nos. 34
+# and 38 in Glasnevin, not from the centre of Dublin. Unset (unit tests), the
+# valuation falls back to its own lookups below.
+_location_resolver = None
+
+
+def set_location_resolver(resolver) -> None:
+    global _location_resolver
+    _location_resolver = resolver
+
+
+# resolve_location sources -> confidence. 'db_county' (a bare county name) is left
+# out: a county centre is no location for one house, and the fallbacks below
+# already label that case 'county_centroid'.
+_SEARCH_SOURCE_CONFIDENCE = {
+    "raw": 0.90,
+    "db_exact": 0.90,                 # full Eircode
+    "db_eircode_ref": 0.85,
+    "db_address": 0.80,               # this address's own sale
+    "db_address_elsewhere": 0.75,
+    "db_neighbour": 0.75,             # nearest house number on the street
+    "db_neighbour_elsewhere": 0.70,
+    "db_tokens": 0.70,                # estate/development cluster
+    "db_tokens_elsewhere": 0.65,
+    "db_routing_key": 0.70,
+    "db_place_words": 0.60,
+    "db_place": 0.55,                 # town/suburb centre
+    "db_locality": 0.55,
+    "db_place_elsewhere": 0.50,
+}
+
+# A database row this close to the search's location is the same house, so its
+# bedrooms/type describe the subject property.
+_SAME_PROPERTY_KM = 0.1
+
 # Leading unit designator stripped to find a development's other sales:
 # "Apt 21, ...", "Unit 5B ...", "21 ...", "Flat 3, ...".
 _UNIT_PREFIX = re.compile(
@@ -224,6 +262,7 @@ class ValuationGeocoder:
         Geocode an address using multiple methods (cached).
 
         Priority:
+        0. The search's lookup (main.resolve_location), when wired in
         1. Database lookup of the exact address
         2. Database lookup of the development/street (unsold units)
         3. Routing-key centroid (Eircode, else "Dublin N" in the address)
@@ -267,8 +306,8 @@ class ValuationGeocoder:
 
         Falls back from the most to the least specific location we hold, so a
         valuation always gets a location for any county with sales data:
-        exact address -> development/street -> locality -> routing key ->
-        county centroid.
+        search lookup (resolve_location) -> exact address -> development/street
+        -> locality -> routing key -> county centroid.
         """
         county_name = county or "Dublin"
 
@@ -305,16 +344,29 @@ class ValuationGeocoder:
                 return False
             return True
 
-        # Method 1: the exact property (any sale in the PPR since 2010).
-        # Constrained to the requested county so an identical street/house
-        # number elsewhere is never returned.
+        # The exact property (any sale in the PPR since 2010), constrained to the
+        # requested county. With the search lookup wired in this only supplies
+        # bedrooms/type; without it, it is also the first location.
+        exact = None
         try:
-            result = await self._geocode_by_db_fuzzy_match(address, county)
-            if result and in_routing_key_area(result):
-                logger.info(f"✅ Geocoded via database: {result.address_matched}")
-                return result
+            exact = await self._geocode_by_db_fuzzy_match(address, county)
         except Exception as e:
             logger.warning(f"Database geocoding failed: {e}")
+
+        # Method 1: the search's own lookup, on the address, then the Eircode.
+        located = await self._geocode_like_search(address, eircode, county, in_routing_key_area)
+        if located:
+            if exact and _haversine_km(located.latitude, located.longitude,
+                                       exact.latitude, exact.longitude) <= _SAME_PROPERTY_KM:
+                located.bedrooms = exact.bedrooms
+                located.property_type = exact.property_type
+                located.address_matched = exact.address_matched
+            logger.info(f"✅ Geocoded via search lookup: {located.method}")
+            return located
+        # The search found nothing (or isn't wired in): the older lookups follow.
+        if exact and in_routing_key_area(exact):
+            logger.info(f"✅ Geocoded via database: {exact.address_matched}")
+            return exact
 
         # Method 2: progressively broader parts of the address — the
         # development/street the unit is in, then its locality — located by
@@ -352,6 +404,40 @@ class ValuationGeocoder:
             f"Could not locate '{address}' in County {county_name}. "
             "Please verify the county is correct."
         )
+
+    async def _geocode_like_search(
+        self,
+        address: str,
+        eircode: Optional[str],
+        county: Optional[str],
+        in_routing_key_area,
+    ) -> Optional[GeocodingResult]:
+        """Place the address with the search's resolve_location (address first, then
+        the Eircode), as the results page placed it. None when unwired, not found,
+        only a county centre, or outside the Eircode's routing-key area."""
+        if _location_resolver is None:
+            return None
+        for query in (address, eircode):
+            if not query or not query.strip():
+                continue
+            try:
+                lat, lon, source = await _location_resolver(query, county=county, log_miss=False)
+            except Exception as e:  # HTTPException 404 = not found
+                logger.info(f"Search lookup found no location for {query!r}: {e}")
+                continue
+            confidence = _SEARCH_SOURCE_CONFIDENCE.get(source)
+            if confidence is None:
+                continue
+            result = GeocodingResult(
+                latitude=float(lat),
+                longitude=float(lon),
+                confidence=confidence,
+                method=f"search_{source}",
+                address_matched=query,
+            )
+            if in_routing_key_area(result):
+                return result
+        return None
 
     async def _geocode_by_eircode_routing_key(
         self,

@@ -1204,10 +1204,13 @@ async def resolve_location(query: str, county: Optional[str] = None,
     # 2. Cache hit (v4 namespace - includes county for disambiguation)
     cached = cache.get("geocode_v4", {"q": query, "county": county or ""})
     if cached is not None:
-        return cached["lat"], cached["lon"], "cache"
+        # The real source, not "cache": valuations weigh a county centre or a
+        # neighbour's house differently from the address itself.
+        return cached["lat"], cached["lon"], cached.get("source", "cache")
 
     def _cache_and_return(lat: float, lon: float, source: str) -> "tuple[float, float, str]":
-        cache.set("geocode_v4", {"q": query, "county": county or ""}, {"lat": lat, "lon": lon}, TTL_GEOCODE)
+        cache.set("geocode_v4", {"q": query, "county": county or ""},
+                  {"lat": lat, "lon": lon, "source": source}, TTL_GEOCODE)
         return lat, lon, source
 
     # 3a. Routing key (3-char Eircode prefix like D02, H91) — centroid of all properties
@@ -1324,6 +1327,15 @@ async def resolve_location(query: str, county: Optional[str] = None,
     if log_miss:
         asyncio.create_task(_log_search_failure("/search", query, county, "no_location"))
     raise HTTPException(status_code=404, detail=f"Could not geocode: {query}")
+
+
+# Valuations place addresses with this same lookup (valuation/geocoder.py), so the
+# results page and its "Run valuation report" button always agree on where a home is.
+try:
+    from valuation.geocoder import set_location_resolver
+    set_location_resolver(resolve_location)
+except ImportError as e:
+    logger.error(f"❌ Valuation geocoder not wired to resolve_location: {e}")
 
 
 async def _log_search_failure(endpoint: str, query: Optional[str], county: Optional[str],
