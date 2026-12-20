@@ -8,10 +8,29 @@
   "radius_km": 1.0,
   "total_count": 10,
   "median_price": 867500.0,
-  "avg_price": 1031037,
+  "avg_price": 893037,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 824295,
+      "sale_date": "2026-12-08",
+      "address": "183 PEMBROKE SQ, UPPER GRAND CANAL ST, DUBLIN 4",
+      "county": "Dublin",
+      "eircode": "D04E6F5",
+      "price": 690000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.339235,
+      "longitude": -6.221597,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 690000.0,
+      "distance_m": 922.43575331
+    },
     {
       "id": 822774,
       "sale_date": "2026-12-04",
@@ -68,6 +87,25 @@
       "property_type": null,
       "price_incl_vat": 890000.0,
       "distance_m": 602.06182802
+    },
+    {
+      "id": 823449,
+      "sale_date": "2026-11-30",
+      "address": "21 LANSDOWNE VILLAGE, BALLSBRIDGE, DUBLIN 4",
+      "county": "Dublin",
+      "eircode": "D04KX82",
+      "price": 360000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.336257,
+      "longitude": -6.22374,
+      "routing_key": "D04",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 360000.0,
+      "distance_m": 699.31519865
     },
     {
       "id": 821370,
@@ -163,44 +201,6 @@
       "property_type": "terraced",
       "price_incl_vat": 1155000.0,
       "distance_m": 669.60061208
-    },
-    {
-      "id": 818769,
-      "sale_date": "2026-11-09",
-      "address": "WILTON LODGE, 6 CLAREMONT RD, SANDYMOUNT DUBLIN 4",
-      "county": "Dublin",
-      "eircode": "D04W990",
-      "price": 1080000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.332088,
-      "longitude": -6.216621,
-      "routing_key": "D04",
-      "bedrooms": 3,
-      "property_type": "detached",
-      "price_incl_vat": 1080000.0,
-      "distance_m": 82.44962428
-    },
-    {
-      "id": 818310,
-      "sale_date": "2026-11-05",
-      "address": "17 LONDONBRIDGE RD, DUBLIN 4, DUBLIN",
-      "county": "Dublin",
-      "eircode": "D04XP93",
-      "price": 1350000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.337638,
-      "longitude": -6.224398,
-      "routing_key": "D04",
-      "bedrooms": 3,
-      "property_type": "apartment",
-      "price_incl_vat": 1350000.0,
-      "distance_m": 848.31237202
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 218,
+      "count": 220,
       "median_price": 867500.0,
-      "avg_price": 1039665.0,
+      "avg_price": 1036941.0,
       "min_price": 212500.0,
       "max_price": 4300000.0
     }

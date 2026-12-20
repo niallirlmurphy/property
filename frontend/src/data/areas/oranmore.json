@@ -8,10 +8,29 @@
   "radius_km": 2.0,
   "total_count": 10,
   "median_price": 484999.0,
-  "avg_price": 545286,
+  "avg_price": 529386,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 824149,
+      "sale_date": "2026-12-07",
+      "address": "4 ORANHILL AVENUE, ORANMORE, GALWAY",
+      "county": "Galway",
+      "eircode": "H91D6XR",
+      "price": 411000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.25748,
+      "longitude": -8.929606,
+      "routing_key": "H91",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 411000.0,
+      "distance_m": 975.61659692
+    },
     {
       "id": 821954,
       "sale_date": "2026-11-26",
@@ -182,25 +201,6 @@
       "property_type": null,
       "price_incl_vat": 460000.0,
       "distance_m": 1160.58931446
-    },
-    {
-      "id": 818543,
-      "sale_date": "2026-11-06",
-      "address": "9 ASH HAVEN, ORANMORE, GALWAY",
-      "county": "Galway",
-      "eircode": "H91X8R2",
-      "price": 570000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.26173,
-      "longitude": -8.934582,
-      "routing_key": "H91",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 570000.0,
-      "distance_m": 623.04651433
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 166,
+      "count": 167,
       "median_price": 484999.0,
-      "avg_price": 486529.0,
+      "avg_price": 486077.0,
       "min_price": 160000.0,
       "max_price": 953500.0
     }

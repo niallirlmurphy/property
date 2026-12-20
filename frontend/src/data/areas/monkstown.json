@@ -8,10 +8,29 @@
   "radius_km": 1.0,
   "total_count": 10,
   "median_price": 720000.0,
-  "avg_price": 1208550,
+  "avg_price": 1205550,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 824159,
+      "sale_date": "2026-12-07",
+      "address": "46 BIRCH GROVE, KILL AVE, DUN LAOGHAIRE",
+      "county": "Dublin",
+      "eircode": "A96YE00",
+      "price": 750000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.283462,
+      "longitude": -6.154013,
+      "routing_key": "A96",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 750000.0,
+      "distance_m": 992.24468754
+    },
     {
       "id": 822704,
       "sale_date": "2026-12-03",
@@ -68,6 +87,25 @@
       "property_type": null,
       "price_incl_vat": 720000.0,
       "distance_m": 303.45619238
+    },
+    {
+      "id": 823350,
+      "sale_date": "2026-11-26",
+      "address": "WALDRUH, 1 WYNBERG PARK, BLACKROCK",
+      "county": "Dublin",
+      "eircode": "A94V0C9",
+      "price": 950000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.289714,
+      "longitude": -6.163826,
+      "routing_key": "A94",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 950000.0,
+      "distance_m": 529.25214901
     },
     {
       "id": 821929,
@@ -163,44 +201,6 @@
       "property_type": "apartment",
       "price_incl_vat": 575000.0,
       "distance_m": 361.87610171
-    },
-    {
-      "id": 819473,
-      "sale_date": "2026-11-16",
-      "address": "26 ROCKFORD MANOR, STRADBROOK RD, BLACKROCK",
-      "county": "Dublin",
-      "eircode": "A94K125",
-      "price": 755000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.287715,
-      "longitude": -6.164369,
-      "routing_key": "A94",
-      "bedrooms": 3,
-      "property_type": "terraced",
-      "price_incl_vat": 755000.0,
-      "distance_m": 697.32027042
-    },
-    {
-      "id": 818885,
-      "sale_date": "2026-11-10",
-      "address": "6 SHANDON PARK, BLACKROCK, DUBLIN",
-      "county": "Dublin",
-      "eircode": "A94E673",
-      "price": 975000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.294479,
-      "longitude": -6.1669,
-      "routing_key": "A94",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 975000.0,
-      "distance_m": 704.48325923
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 147,
+      "count": 149,
       "median_price": 720000.0,
-      "avg_price": 1058889.0,
+      "avg_price": 1056085.0,
       "min_price": 200000.0,
       "max_price": 4700000.0
     }

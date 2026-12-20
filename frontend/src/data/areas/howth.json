@@ -7,11 +7,30 @@
   },
   "radius_km": 2.0,
   "total_count": 10,
-  "median_price": 870000.0,
-  "avg_price": 913900,
+  "median_price": 880000.0,
+  "avg_price": 993900,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 823799,
+      "sale_date": "2026-12-03",
+      "address": "DUN AN OIR, CARRICKBRACK ROAD, BAILY",
+      "county": "Dublin",
+      "eircode": "D13PX77",
+      "price": 1650000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.369891,
+      "longitude": -6.085265,
+      "routing_key": "D13",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 1650000.0,
+      "distance_m": 1994.09847574
+    },
     {
       "id": 821947,
       "sale_date": "2026-11-26",
@@ -182,25 +201,6 @@
       "property_type": "detached",
       "price_incl_vat": 860000.0,
       "distance_m": 196.74736646
-    },
-    {
-      "id": 817408,
-      "sale_date": "2026-09-30",
-      "address": "MELROSE, 3 THORMANBY RD, HOWTH",
-      "county": "Dublin",
-      "eircode": "D13C448",
-      "price": 850000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.384239,
-      "longitude": -6.064424,
-      "routing_key": "D13",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 850000.0,
-      "distance_m": 122.45142372
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 52,
-      "median_price": 870000.0,
-      "avg_price": 1179896.0,
+      "count": 53,
+      "median_price": 880000.0,
+      "avg_price": 1188766.0,
       "min_price": 30000.0,
       "max_price": 4740000.0
     }

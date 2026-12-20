@@ -3,14 +3,50 @@
     "code": "D17",
     "match_type": "routing_key",
     "stats": {
-      "total_count": 854,
-      "median_price": 297500.0,
-      "avg_price": 314030.0,
+      "total_count": 855,
+      "median_price": 298000.0,
+      "avg_price": 314043.0,
       "earliest_sale": "2010-10-22",
-      "latest_sale": "2026-11-30"
+      "latest_sale": "2026-12-02"
     },
     "count": 10,
     "results": [
+      {
+        "id": 823623,
+        "sale_date": "2026-12-02",
+        "address": "47 BURNELL COURT, MALAHIDE RD, DUBLIN",
+        "county": "Dublin",
+        "eircode": "D17NC84",
+        "price": 325000.0,
+        "not_full_market_price": false,
+        "vat_exclusive": false,
+        "description": "Second-Hand Dwelling house /Apartment",
+        "size_description": null,
+        "latitude": null,
+        "longitude": null,
+        "routing_key": "D17",
+        "bedrooms": null,
+        "property_type": null,
+        "price_incl_vat": 325000.0
+      },
+      {
+        "id": 823481,
+        "sale_date": "2026-11-30",
+        "address": "APT 4 BLOCK B COROFIN HOUSE, CLARE VILLAGE, CLARE HALL DUBLIN 17",
+        "county": "Dublin",
+        "eircode": "D17E934",
+        "price": 290000.0,
+        "not_full_market_price": true,
+        "vat_exclusive": false,
+        "description": "Second-Hand Dwelling house /Apartment",
+        "size_description": null,
+        "latitude": 53.401,
+        "longitude": -6.1798,
+        "routing_key": "D17",
+        "bedrooms": null,
+        "property_type": "apartment",
+        "price_incl_vat": 290000.0
+      },
       {
         "id": 822269,
         "sale_date": "2026-11-30",
@@ -154,42 +190,6 @@
         "bedrooms": 3,
         "property_type": "terraced",
         "price_incl_vat": 395500.0
-      },
-      {
-        "id": 819401,
-        "sale_date": "2026-11-13",
-        "address": "APT 178 BURNELL SQ, NORTHERN CROSS APTS, MALAHIDE RD DUBLIN 17",
-        "county": "Dublin",
-        "eircode": "D17NX39",
-        "price": 335500.0,
-        "not_full_market_price": false,
-        "vat_exclusive": false,
-        "description": "Second-Hand Dwelling house /Apartment",
-        "size_description": null,
-        "latitude": 53.392834,
-        "longitude": -6.192502,
-        "routing_key": "D17",
-        "bedrooms": 2,
-        "property_type": "apartment",
-        "price_incl_vat": 335500.0
-      },
-      {
-        "id": 819215,
-        "sale_date": "2026-11-12",
-        "address": "58 SNOWDROP WALK, DARNDALE, DUBLIN 17",
-        "county": "Dublin",
-        "eircode": "D17PH60",
-        "price": 176000.0,
-        "not_full_market_price": false,
-        "vat_exclusive": false,
-        "description": "Second-Hand Dwelling house /Apartment",
-        "size_description": null,
-        "latitude": 53.40092,
-        "longitude": -6.187768,
-        "routing_key": "D17",
-        "bedrooms": null,
-        "property_type": null,
-        "price_incl_vat": 176000.0
       }
     ]
   },
@@ -324,9 +324,9 @@
     },
     {
       "year": 2026,
-      "count": 16331,
+      "count": 16862,
       "median_price": 500000.0,
-      "avg_price": 612729.0,
+      "avg_price": 611889.0,
       "min_price": 10000.0,
       "max_price": 14956300.0
     }

@@ -3,14 +3,32 @@
     "code": "D10",
     "match_type": "routing_key",
     "stats": {
-      "total_count": 915,
+      "total_count": 916,
       "median_price": 282000.0,
-      "avg_price": 282596.0,
+      "avg_price": 282451.0,
       "earliest_sale": "2010-03-12",
-      "latest_sale": "2026-11-25"
+      "latest_sale": "2026-12-04"
     },
     "count": 10,
     "results": [
+      {
+        "id": 823938,
+        "sale_date": "2026-12-04",
+        "address": "47 RAHEEN PARK, BALLYFERMOT, DUBLIN 10",
+        "county": "Dublin",
+        "eircode": "D10NX06",
+        "price": 150000.0,
+        "not_full_market_price": false,
+        "vat_exclusive": false,
+        "description": "Second-Hand Dwelling house /Apartment",
+        "size_description": null,
+        "latitude": 53.337356,
+        "longitude": -6.35923,
+        "routing_key": "D10",
+        "bedrooms": null,
+        "property_type": null,
+        "price_incl_vat": 150000.0
+      },
       {
         "id": 821611,
         "sale_date": "2026-11-25",
@@ -172,24 +190,6 @@
         "bedrooms": null,
         "property_type": null,
         "price_incl_vat": 300000.0
-      },
-      {
-        "id": 816934,
-        "sale_date": "2026-11-02",
-        "address": "1A PHOENIX ST, INCHICORE, DUBLIN 10",
-        "county": "Dublin",
-        "eircode": "D10Y580",
-        "price": 422500.0,
-        "not_full_market_price": false,
-        "vat_exclusive": false,
-        "description": "Second-Hand Dwelling house /Apartment",
-        "size_description": null,
-        "latitude": 53.34325,
-        "longitude": -6.329804,
-        "routing_key": "D10",
-        "bedrooms": 2,
-        "property_type": null,
-        "price_incl_vat": 422500.0
       }
     ]
   },
@@ -324,9 +324,9 @@
     },
     {
       "year": 2026,
-      "count": 16331,
+      "count": 16862,
       "median_price": 500000.0,
-      "avg_price": 612729.0,
+      "avg_price": 611889.0,
       "min_price": 10000.0,
       "max_price": 14956300.0
     }

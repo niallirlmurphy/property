@@ -7,11 +7,30 @@
   },
   "radius_km": 12.0,
   "total_count": 10,
-  "median_price": 340000.0,
-  "avg_price": 452750,
+  "median_price": 337500.0,
+  "avg_price": 432000,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 824472,
+      "sale_date": "2026-12-09",
+      "address": "1ST FLOOR, 42 NORTH STREET, SKIBBEREEN",
+      "county": "Cork",
+      "eircode": null,
+      "price": 47500.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 51.549598,
+      "longitude": -9.265739,
+      "routing_key": null,
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 47500.0,
+      "distance_m": 100.39256932
+    },
     {
       "id": 821934,
       "sale_date": "2026-11-26",
@@ -182,25 +201,6 @@
       "property_type": null,
       "price_incl_vat": 410000.0,
       "distance_m": 8520.81167731
-    },
-    {
-      "id": 807119,
-      "sale_date": "2026-10-14",
-      "address": "42C MARINERS COVE, BALTIMORE, CORK",
-      "county": "Cork",
-      "eircode": "P81CP82",
-      "price": 255000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 51.486286,
-      "longitude": -9.368954,
-      "routing_key": "P81",
-      "bedrooms": 2,
-      "property_type": "apartment",
-      "price_incl_vat": 255000.0,
-      "distance_m": 9957.51202705
     }
   ],
   "trends": [
@@ -334,10 +334,10 @@
     },
     {
       "year": 2026,
-      "count": 69,
-      "median_price": 340000.0,
-      "avg_price": 390398.0,
-      "min_price": 55000.0,
+      "count": 70,
+      "median_price": 337500.0,
+      "avg_price": 385499.0,
+      "min_price": 47500.0,
       "max_price": 1903404.49
     }
   ]

@@ -8,10 +8,29 @@
   "radius_km": 2.0,
   "total_count": 10,
   "median_price": 215000.0,
-  "avg_price": 265548,
+  "avg_price": 249350,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 824730,
+      "sale_date": "2026-12-11",
+      "address": "36 WHITETHORN GROVE, LETTERKENNY, DONEGAL",
+      "county": "Donegal",
+      "eircode": "F92DW92",
+      "price": 265000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 54.958225,
+      "longitude": -7.724678,
+      "routing_key": "F92",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 265000.0,
+      "distance_m": 863.81293173
+    },
     {
       "id": 822581,
       "sale_date": "2026-12-02",
@@ -30,6 +49,25 @@
       "property_type": null,
       "price_incl_vat": 290000.0,
       "distance_m": 821.33070701
+    },
+    {
+      "id": 823551,
+      "sale_date": "2026-12-01",
+      "address": "APT 3, FORTWELL APTS, LETTERKENNY",
+      "county": "Donegal",
+      "eircode": "F92X097",
+      "price": 125000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 54.948764,
+      "longitude": -7.739883,
+      "routing_key": "F92",
+      "bedrooms": null,
+      "property_type": "apartment",
+      "price_incl_vat": 125000.0,
+      "distance_m": 829.88366894
     },
     {
       "id": 821697,
@@ -163,44 +201,6 @@
       "property_type": "semi-detached",
       "price_incl_vat": 310000.0,
       "distance_m": 1974.87500344
-    },
-    {
-      "id": 819169,
-      "sale_date": "2026-11-12",
-      "address": "21 Cruach na Cille, Letterkenny",
-      "county": "Donegal",
-      "eircode": null,
-      "price": 351982.0,
-      "not_full_market_price": false,
-      "vat_exclusive": true,
-      "description": "New Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 54.956146,
-      "longitude": -7.713616,
-      "routing_key": null,
-      "bedrooms": null,
-      "property_type": "house",
-      "price_incl_vat": 399499.57,
-      "distance_m": 1539.71876426
-    },
-    {
-      "id": 819011,
-      "sale_date": "2026-11-11",
-      "address": "28 FERNHILL, LETTERKENNY, DONEGAL",
-      "county": "Donegal",
-      "eircode": "F92YF1H",
-      "price": 200000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 54.958862,
-      "longitude": -7.747828,
-      "routing_key": "F92",
-      "bedrooms": 2,
-      "property_type": "detached",
-      "price_incl_vat": 200000.0,
-      "distance_m": 720.54313325
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 158,
+      "count": 161,
       "median_price": 215000.0,
-      "avg_price": 243364.0,
+      "avg_price": 242463.0,
       "min_price": 40000.0,
       "max_price": 2975400.0
     }

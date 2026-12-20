@@ -7,11 +7,30 @@
   },
   "radius_km": 2.0,
   "total_count": 10,
-  "median_price": 407500.0,
-  "avg_price": 440564,
+  "median_price": 395000.0,
+  "avg_price": 415564,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 823940,
+      "sale_date": "2026-12-04",
+      "address": "5 ARD ESKER, ATHENRY, GALWAY",
+      "county": "Galway",
+      "eircode": "H65TX08",
+      "price": 315000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.306476,
+      "longitude": -8.750076,
+      "routing_key": "H65",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 315000.0,
+      "distance_m": 304.81525491
+    },
     {
       "id": 819686,
       "sale_date": "2026-11-17",
@@ -182,25 +201,6 @@
       "property_type": "detached",
       "price_incl_vat": 524999.93,
       "distance_m": 601.94681979
-    },
-    {
-      "id": 806040,
-      "sale_date": "2026-10-07",
-      "address": "17 GORT NA RI, RAHEEN, ATHENRY",
-      "county": "Galway",
-      "eircode": "H65DR50",
-      "price": 565000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.301345,
-      "longitude": -8.756248,
-      "routing_key": "H65",
-      "bedrooms": 5,
-      "property_type": "detached",
-      "price_incl_vat": 565000.0,
-      "distance_m": 552.12464562
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 46,
-      "median_price": 407500.0,
-      "avg_price": 422403.0,
+      "count": 47,
+      "median_price": 395000.0,
+      "avg_price": 420117.0,
       "min_price": 137500.0,
       "max_price": 933333.33
     }
