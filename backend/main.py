@@ -1655,6 +1655,33 @@ async def search(
                               f"(found {len(rows)} results)")
                 break
 
+    # Sorted by date or value, the two sales closest to the searched point (within
+    # 200m) still lead the list, tagged "nearest". Not on area pages (locality
+    # filters: their centre is not a home), and not the searched address's own sales,
+    # which the page shows as "This address" from /search/exact.
+    nearest_ids: set = set()
+    if rows and sort != "distance" and not (area_ts or area_rk):
+        own = normalize_for_search(q)
+        if not re.match(r"(\d|apt |unit |flat )", own, re.IGNORECASE):
+            own = None         # not an address: there are no "own" sales to skip
+        nearest = await db_pool.fetch(f"""
+            SELECT
+                id, sale_date, address, county, eircode, price,
+                not_full_market_price, vat_exclusive, description,
+                size_description, latitude, longitude,
+                routing_key, bedrooms, property_type,
+                {PRICE_INCL_VAT} AS price_incl_vat,
+                ST_Distance(geog, ST_MakePoint($2, $1)::geography) AS distance_m
+            FROM properties
+            WHERE {where}
+              AND ST_DWithin(geog, ST_MakePoint($2, $1)::geography, 200)
+              AND (${idx}::text IS NULL OR NOT address_normalized ^@ ${idx}::text)
+            ORDER BY distance_m
+            LIMIT 2
+        """, *params[:-1], own)
+        nearest_ids = {r["id"] for r in nearest}
+        rows = nearest + [r for r in rows if r["id"] not in nearest_ids][:max(0, limit - len(nearest))]
+
     result = {
         "center": {"lat": lat, "lon": lon},
         "radius_km": actual_radius,
@@ -1662,7 +1689,8 @@ async def search(
         "county_filter_removed": county_filter_removed,
         "requested_radius_km": radius_km,
         "count": len(rows),
-        "results": [serialize_row(r) for r in rows],
+        "results": [{**serialize_row(r), **({"nearest": True} if r["id"] in nearest_ids else {})}
+                    for r in rows],
     }
 
     # CRITICAL: Monitor county filter breaches

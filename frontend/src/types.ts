@@ -16,6 +16,8 @@ export interface Property {
   bedrooms: number | null;
   property_type: string | null;
   distance_m?: number;
+  /** One of the two sales within 200m of the search point, listed first whatever the sort. */
+  nearest?: boolean;
 }
 
 export interface SearchResponse {

@@ -141,13 +141,16 @@ export default function ValuationPage() {
   const [buildVersion, setBuildVersion] = useState<string>("unknown");
   const [searchParams] = useSearchParams();
 
-  // Prefill from ?address=&county= (links from searches with no sale at that address).
+  // Prefill from ?address=&county= (links from searches with no sale at that address);
+  // with &run=1 the valuation starts straight away ("Run valuation report for ...").
   // In an effect, not initial state, so the prerendered HTML and hydration agree.
   useEffect(() => {
     const a = searchParams.get("address");
     const c = searchParams.get("county");
     if (a) setAddress(a);
     if (c) setCounty(c);
+    if (a?.trim() && searchParams.get("run") === "1") runValuation(a.trim(), c || "Dublin", "", "", "");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchParams]);
 
   // Fetch build version on mount
@@ -165,18 +168,21 @@ export default function ValuationPage() {
       setError("Please enter a property address");
       return;
     }
+    await runValuation(address.trim(), county || "Dublin", eircode.trim(), bedrooms, berRating);
+  };
 
+  async function runValuation(addr: string, cty: string, eir: string, beds: string, ber: string) {
     setLoading(true);
     setError(null);
     setResult(null);
 
     try {
       const response = await estimatePropertyValue({
-        address: address.trim(),
-        eircode: eircode.trim() || undefined,
-        county: county || "Dublin",
-        bedrooms: bedrooms ? parseInt(bedrooms) : undefined,
-        ber_rating: berRating || undefined,
+        address: addr,
+        eircode: eir || undefined,
+        county: cty,
+        bedrooms: beds ? parseInt(beds) : undefined,
+        ber_rating: ber || undefined,
       });
       setResult(response);
     } catch (err) {
@@ -184,7 +190,7 @@ export default function ValuationPage() {
     } finally {
       setLoading(false);
     }
-  };
+  }
 
   return (
     <div className="val-page">

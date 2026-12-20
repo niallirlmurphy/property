@@ -133,7 +133,8 @@ function PropertyCard({ p, badge }: { p: Property; badge?: string }) {
     <li className={`hm-card${badge ? " hm-card-exact" : ""}`}>
       <div className="hm-card-top">
         <span className="hm-card-price">{eur(p.price)}</span>
-        {badge && <span className="hm-badge">{badge}</span>}
+        {badge ? <span className="hm-badge">{badge}</span>
+          : p.nearest ? <span className="hm-badge hm-badge-near">Closest</span> : null}
       </div>
       <div className="hm-card-addr">{p.address}</div>
       <div className="hm-card-meta">
@@ -487,6 +488,16 @@ export default function App() {
             </div>
             {widened && (
               <p className="hm-note">We widened the search to {o.search.radius_km} km to find enough sales.</p>
+            )}
+
+            {o.exact.length === 0 && looksLikeAddress(o.q) && (
+              <div className="hm-callout hm-callout-val">
+                <p>
+                  <strong>There's no direct entry for {o.q} in the Property Price Register.</strong> It only lists homes
+                  sold since 2010, so the sales below are its neighbours. HomeIQ can still value this home from them.
+                </p>
+                <Link to={`${valuationHref}&run=1`} className="hm-btn">Run valuation report for {o.q}</Link>
+              </div>
             )}
 
             <div className="hm-stats">
