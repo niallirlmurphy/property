@@ -208,7 +208,7 @@ export default function App() {
     if (so !== "date") next.sort = so;
     setParams(next, { replace: true });
     try {
-      const sp = { q: text, radius_km: r, county: countyParam, sort: so };
+      const sp = { q: text, radius_km: r, county: countyParam, sort: so, nearest: true };
       // The exact lookup gets the county only when it isn't the Dublin default: the
       // backend applies that default itself unless the address names another county
       // ("41 Fearann Ri, Doughiska, Galway"), which county=Dublin would override.

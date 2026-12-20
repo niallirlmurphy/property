@@ -1506,6 +1506,7 @@ async def search(
     routing_keys: Optional[str] = Query(None, description="Comma-separated eircode routing keys; keep results in one (OR a locality match). Used by area pages."),
     limit: int = Query(200, ge=1, le=500),
     sort: str = Query("date", regex="^(date|distance|price)$"),
+    nearest: bool = Query(False, description="Lead with the two sales within 200m of the point (home search list)"),
 ):
     start_time = time.time()
     _rate_limit_check(request, 60, "search")
@@ -1521,7 +1522,7 @@ async def search(
     cache_params = {"q": normalized_q, "radius_km": radius_km, "min_price": min_price,
                     "max_price": max_price, "min_year": min_year, "max_year": max_year,
                     "county": county, "locality": locality, "routing_keys": routing_keys,
-                    "limit": limit, "sort": sort}
+                    "limit": limit, "sort": sort, "nearest": nearest}
     cached = cache.get("search", cache_params)
     if cached is not None:
         # Return cached result with proper headers
@@ -1655,16 +1656,16 @@ async def search(
                               f"(found {len(rows)} results)")
                 break
 
-    # Sorted by date or value, the two sales closest to the searched point (within
-    # 200m) still lead the list, tagged "nearest". Not on area pages (locality
+    # With nearest=1 (the home search list), sorted by date or value, the two sales
+    # closest to the searched point (within 200m) still lead the list, tagged "nearest". Not on area pages (locality
     # filters: their centre is not a home), and not the searched address's own sales,
     # which the page shows as "This address" from /search/exact.
     nearest_ids: set = set()
-    if rows and sort != "distance" and not (area_ts or area_rk):
+    if nearest and rows and sort != "distance" and not (area_ts or area_rk):
         own = normalize_for_search(q)
         if not re.match(r"(\d|apt |unit |flat )", own, re.IGNORECASE):
             own = None         # not an address: there are no "own" sales to skip
-        nearest = await db_pool.fetch(f"""
+        near_rows = await db_pool.fetch(f"""
             SELECT
                 id, sale_date, address, county, eircode, price,
                 not_full_market_price, vat_exclusive, description,
@@ -1679,8 +1680,8 @@ async def search(
             ORDER BY distance_m
             LIMIT 2
         """, *params[:-1], own)
-        nearest_ids = {r["id"] for r in nearest}
-        rows = nearest + [r for r in rows if r["id"] not in nearest_ids][:max(0, limit - len(nearest))]
+        nearest_ids = {r["id"] for r in near_rows}
+        rows = near_rows + [r for r in rows if r["id"] not in nearest_ids][:max(0, limit - len(near_rows))]
 
     result = {
         "center": {"lat": lat, "lon": lon},

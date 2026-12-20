@@ -20,6 +20,7 @@ export async function searchProperties(params: SearchParams): Promise<SearchResp
     county:    params.county,
     limit:     params.limit,
     sort:      params.sort,
+    nearest:   params.nearest ? 1 : undefined,
   });
 
   try {

@@ -45,6 +45,8 @@ export interface SearchParams {
   county?: string;
   limit?: number;
   sort?: SearchSort;
+  /** Lead with the two sales within 200m (home search results only). */
+  nearest?: boolean;
 }
 
 // "date" = most recent first, "price" = highest price first, "distance" = nearest first
