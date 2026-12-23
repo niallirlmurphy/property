@@ -5,8 +5,8 @@ import { usePageMeta } from "../hooks/usePageMeta";
 
 export default function PropertyPriceRegisterPage() {
   const meta = usePageMeta(
-    "Property Price Register Ireland | Complete Guide & Enhanced Data",
-    "Understand Ireland's Property Price Register, its limitations as a taxation record, and how HomeIQ enhances the data with geocoding validation and address normalization for better property search.",
+    "Property Price Register Data: Its Limits & How We Clean It",
+    "Why the Property Price Register is a tax record, what it leaves out, and how HomeIQ checks addresses and map locations so its sales can be searched reliably.",
     undefined,
     "https://homeiq.ie/images/ppr-og-image.jpg"
   );
@@ -95,6 +95,10 @@ export default function PropertyPriceRegisterPage() {
             transparency into the Irish housing market with over 784,000 recorded transactions. This
             guide explains what the PPR is, how it works, its limitations as a taxation-based system,
             and how HomeIQ transforms this raw data into powerful property intelligence tools.
+          </p>
+          <p>
+            Looking for how to search the register step by step? See{" "}
+            <Link to="/blog/how-to-use-property-price-register">how to search the Property Price Register</Link>.
           </p>
         </section>
 
@@ -437,7 +441,7 @@ export default function PropertyPriceRegisterPage() {
               </Link> — Explore properties in specific Dublin postal areas (e.g., D02, D04, A94)
             </li>
             <li style={{ marginBottom: "0.75rem" }}>
-              <Link to="/mortgages" style={{ color: "#10302b", textDecoration: "underline", fontWeight: "500" }}>
+              <Link to="/mortgage" style={{ color: "#10302b", textDecoration: "underline", fontWeight: "500" }}>
                 Calculate mortgage affordability
               </Link> — See what you can afford based on your income and deposit
             </li>

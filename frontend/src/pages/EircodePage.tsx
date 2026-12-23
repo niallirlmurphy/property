@@ -8,6 +8,7 @@ import type { EircodeResponse, TrendPoint, EircodePageData } from "../types";
 import { DUBLIN_EIRCODE_AREAS, areasForRoutingKey, countySlug } from "../areas";
 import ValuationCta from "../components/ValuationCta";
 import { usePageMeta } from "../hooks/usePageMeta";
+import { shortEuro } from "../seoFigures";
 import Breadcrumbs from "../components/Breadcrumbs";
 import CsoFigures from "../components/CsoFigures";
 
@@ -22,23 +23,33 @@ export default function EircodePage() {
   const friendlyName = DUBLIN_EIRCODE_AREAS[upperCode] ?? upperCode;
   const postcodeAreas = areasForRoutingKey(upperCode);
 
-  // SEO meta tags
-  const meta = usePageMeta(
-    `${friendlyName} Property Prices (${upperCode})`,
-    `View all residential property sales in ${friendlyName} (${upperCode} Eircode area). Browse recent transactions, median prices, and price trends from Ireland's Property Price Register.`,
-    [
-      { name: "Area Guides", url: "/areaguides" },
-      { name: "Dublin", url: "/county/dublin" },
-      { name: friendlyName, url: `/eircode/${upperCode}` },
-    ]
-  );
-
   const baked = (useLoaderData() as EircodePageData | null) ?? undefined;
   const [fetchedData, setFetchedData] = useState<EircodeResponse | null>(null);
   const [fetchedTrends, setFetchedTrends] = useState<TrendPoint[]>([]);
   const data = baked?.eircode ?? fetchedData;
   const trends = baked?.trends ?? fetchedTrends;
   const [loading, setLoading] = useState(!baked);
+
+  // SEO meta: the CSO 12-month median (shown in the CSO box below) and our sale count.
+  const csoKey = baked?.cso?.routing_keys?.find(k => k.key === upperCode);
+  const placeName = friendlyName !== upperCode ? friendlyName : csoKey?.name ?? `${upperCode} Eircode area`;
+  const median12m = csoKey?.median_12m != null && (csoKey.volume_12m ?? 0) >= 20 ? csoKey.median_12m : null;
+  const saleCount = data?.stats.total_count;
+  const meta = usePageMeta(
+    median12m != null
+      ? `${placeName} (${upperCode}) House Prices: ${shortEuro(median12m)} Median`
+      : `${placeName} (${upperCode}) House Prices & Sold Prices`,
+    [
+      median12m != null ? `Median ${shortEuro(median12m)} over the 12 months to ${baked!.cso!.latest_month} (CSO).` : null,
+      saleCount ? `See all ${saleCount.toLocaleString("en-IE")} sales in ${placeName} since 2010 on a map, with recent sold prices and trends from the Property Price Register. Free.`
+                : `See every sale in ${placeName} on a map, with recent sold prices and trends from the Property Price Register. Free.`,
+    ].filter(Boolean).join(" "),
+    [
+      { name: "Area Guides", url: "/areaguides" },
+      { name: "Dublin", url: "/county/dublin" },
+      { name: friendlyName, url: `/eircode/${upperCode}` },
+    ]
+  );
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {

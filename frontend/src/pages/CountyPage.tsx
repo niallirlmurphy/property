@@ -12,6 +12,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import StreetLevelAnalysis from "../components/StreetLevelAnalysis";
 import CsoFigures from "../components/CsoFigures";
 import { usePageMeta } from "../hooks/usePageMeta";
+import { latestYearMedian, shortEuro } from "../seoFigures";
 import { getCountyContent } from "../content/counties";
 import {
   getCachedCountyData,
@@ -141,9 +142,17 @@ export default function CountyPage() {
     </>
   );
 
+  const recentYear = latestYearMedian(data?.trends, 50);
   const meta = usePageMeta(
-    county ? `Property Prices in County ${county}` : undefined,
-    county ? `Browse every residential sale in County ${county} since 2010. View price trends, median values, and recent sales from Ireland's Property Price Register.` : undefined,
+    county
+      ? recentYear
+        ? `${county} House Prices ${recentYear.year}: ${shortEuro(recentYear.median)} Median`
+        : `${county} House Prices & Sold Prices`
+      : undefined,
+    county
+      ? (recentYear ? `Median ${shortEuro(recentYear.median)} from ${recentYear.count.toLocaleString("en-IE")} sales in County ${county} in ${recentYear.year}. ` : "")
+        + `Every sale since 2010 on a map, with recent sold prices, town-by-town prices and trends from the Property Price Register. Free.`
+      : undefined,
     county ? [{ name: "Area Guides", url: "/areaguides" }, { name: `County ${county}`, url: `/county/${slug ?? ""}` }] : undefined,
   );
 

@@ -7,6 +7,7 @@ import Footer from "./Footer";
 import type { CountySummary } from "../types";
 import type { CountyContent } from "../content/countyData";
 import { usePageMeta } from "../hooks/usePageMeta";
+import { latestYearMedian, shortEuro } from "../seoFigures";
 import {
   getCachedCountyData,
   setCachedCountyData,
@@ -41,8 +42,14 @@ export default function CountyPageTemplate({ content }: CountyPageTemplateProps)
   const [loading, setLoading] = useState(!baked);
   const [error, setError] = useState<string | null>(null);
 
-  // SEO meta tags
-  const meta = usePageMeta(content.metaTitle, content.metaDescription, [
+  // SEO meta tags: the latest year's median when baked data has it.
+  const recentYear = latestYearMedian(data?.trends, 50);
+  const meta = usePageMeta(
+    recentYear ? `${content.name} House Prices ${recentYear.year}: ${shortEuro(recentYear.median)} Median` : content.metaTitle,
+    recentYear
+      ? `Median ${shortEuro(recentYear.median)} from ${recentYear.count.toLocaleString("en-IE")} sales in County ${content.name} in ${recentYear.year}. ${content.metaDescription}`
+      : content.metaDescription,
+    [
     { name: "Area Guides", url: "/areaguides" },
     { name: `County ${content.name}`, url: `/county/${countySlug(content.name)}` },
   ]);

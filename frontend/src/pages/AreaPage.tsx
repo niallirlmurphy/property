@@ -9,6 +9,7 @@ import { areaFromSlug, areaSearchQuery, countyForArea, countyFromSlug, nearbyAre
 import { streetsInLocalities } from "../streets";
 import ValuationCta from "../components/ValuationCta";
 import { usePageMeta } from "../hooks/usePageMeta";
+import { latestYearMedian, shortEuro } from "../seoFigures";
 import Breadcrumbs from "../components/Breadcrumbs";
 import MapSearchThumb from "../components/MapSearchThumb";
 import { developmentsForArea } from "../developments";
@@ -55,9 +56,16 @@ export default function AreaPage() {
     { name: config.name, url: `/area/${config.slug}` },
   ];
 
+  // SEO meta: the latest full-enough year's median from the baked trends.
+  const recentYear = latestYearMedian(data?.trends);
   const meta = usePageMeta(
-    config ? `Property Prices in ${config.name}` : undefined,
-    config ? `View every residential property sale in ${config.name}, ${config.description}. Historical price trends and recent sales from Ireland's Property Price Register.` : undefined,
+    recentYear
+      ? `${config.name} House Prices ${recentYear.year}: ${shortEuro(recentYear.median)} Median`
+      : `${config.name} House Prices & Sold Prices`,
+    (recentYear
+      ? `Median ${shortEuro(recentYear.median)} from ${recentYear.count.toLocaleString("en-IE")} sales in ${recentYear.year}. `
+      : "")
+      + `Every sale in ${config.name}, ${config.description}, on a map, with recent sold prices and trends from the Property Price Register. Free.`,
     crumbs,
   );
 

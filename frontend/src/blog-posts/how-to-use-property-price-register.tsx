@@ -19,6 +19,20 @@ export function HowToUsePPRContent() {
         and modern tools like <Link to="/" style={{ color: "#1d4a42" }}>HomeIQ.ie</Link>.
       </p>
 
+      <div style={{
+        marginBottom: "2rem",
+        padding: "1rem 1.25rem",
+        border: "1px solid #c9dcd6",
+        borderRadius: "8px",
+        background: "#f2f7f5"
+      }}>
+        <strong>Just want to look up a sale?</strong>{" "}
+        <Link to="/" style={{ color: "#1d4a42", fontWeight: 600 }}>Search the register on HomeIQ</Link>: type an
+        address, Eircode or town and see every sale nearby on a map, closest first. For how we clean the
+        register's addresses and locations, see{" "}
+        <Link to="/property-price-register" style={{ color: "#1d4a42" }}>our notes on the data</Link>.
+      </div>
+
       {/* What is PPR */}
       <h2 style={{
         fontSize: "1.875rem",

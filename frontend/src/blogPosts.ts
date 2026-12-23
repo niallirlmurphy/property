@@ -173,8 +173,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-use-property-price-register",
-    title: "How to Use Ireland's Property Price Register - Complete Guide",
-    description: "Learn how to search and interpret data from Ireland's Property Price Register, including tips for finding accurate property sale prices.",
+    title: "Property Price Register Ireland: How to Search Every Sale",
+    description: "Search the Property Price Register by address, Eircode or on a map. What each column means, what it leaves out, and a free map of every Irish home sale since 2010.",
     date: "2026-06-08",
     author: "HomeIQ Team",
     tags: ["Guide", "PPR", "Property Search"],
