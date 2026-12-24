@@ -14,6 +14,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import MapSearchThumb from "../components/MapSearchThumb";
 import { developmentsForArea } from "../developments";
 import CsoFigures from "../components/CsoFigures";
+import { AreaFaq, AreaYearTable, areaFacts } from "../components/AreaInsights";
 
 function formatPrice(n: number | null) {
   if (n == null) return "—";
@@ -71,7 +72,13 @@ export default function AreaPage() {
 
   const latestTrend = data?.trends[data.trends.length - 1];
   const areaStreets = streetsInLocalities([config.name, ...config.match], config.county);
-  const nearby = nearbyAreas(config);
+  const nearby = data?.nearby ?? nearbyAreas(config).map(a => ({ slug: a.slug, name: a.name, km: null as number | null }));
+  const facts = data
+    ? areaFacts({
+        name: config.name, radiusKm: config.radius_km, trends: data.trends, maxYear: data.max_year,
+        countyName: parentCountyName, countyTrends: data.county_trends,
+      })
+    : null;
 
   return (
     <>
@@ -116,14 +123,16 @@ export default function AreaPage() {
               <strong>{formatPrice(latestTrend?.avg_price ?? null)}</strong>
             </div>
             <div className="stat-card">
-              <span>Total sales on record</span>
-              <strong>{data.total_count.toLocaleString()}+</strong>
+              <span>Sales since {facts?.firstYear ?? data.min_year}</span>
+              <strong>{(facts?.total ?? data.trends.reduce((n, t) => n + t.count, 0)).toLocaleString("en-IE")}</strong>
             </div>
             <div className="stat-card">
               <span>Data from</span>
               <strong>{data.min_year} – {data.max_year}</strong>
             </div>
           </div>
+
+          {facts && <p className="content-intro">{facts.summary}</p>}
 
           {data.trends.length > 0 && (
             <section className="content-section">
@@ -132,6 +141,7 @@ export default function AreaPage() {
               <div style={{ position: "relative", minHeight: 240 }}>
                 <TrendsChart data={data.trends} onClose={() => setShowTrends(false)} inline />
               </div>
+              <AreaYearTable name={config.name} trends={data.trends} />
             </section>
           )}
 
@@ -199,9 +209,18 @@ export default function AreaPage() {
               <h2>Nearby Areas</h2>
               <div className="postcode-link-grid">
                 {nearby.map(a => (
-                  <Link key={a.slug} to={`/area/${a.slug}`} className="postcode-link">{a.name}</Link>
+                  <Link key={a.slug} to={`/area/${a.slug}`} className="postcode-link">
+                    {a.name}{a.km != null && ` (${Math.round(a.km)} km)`}
+                  </Link>
                 ))}
               </div>
+            </section>
+          )}
+
+          {facts && (
+            <section className="content-section">
+              <h2>{config.name} House Prices: Questions</h2>
+              <AreaFaq faq={facts.faq} />
             </section>
           )}
 

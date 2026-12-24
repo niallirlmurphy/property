@@ -65,6 +65,8 @@ export interface AreaSummary {
   recent: Property[];
   trends: TrendPoint[];
   cso?: CsoSlice;   // added by areaLoader
+  county_trends?: TrendPoint[];                       // parent county, added by areaLoader
+  nearby?: { slug: string; name: string; km: number }[]; // closest area pages, added by areaLoader
 }
 
 export interface CountySummary {

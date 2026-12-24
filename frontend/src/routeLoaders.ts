@@ -80,7 +80,29 @@ export async function areaLoader({ params }: LoaderFunctionArgs): Promise<AreaSu
   if (!import.meta.env.SSR) return null;
   const config = areaFromSlug(params.slug ?? "");
   const data = await read(config && AREA_DATA[`./data/areas/${config.slug}.json`]);
-  return data && config ? { ...data, cso: await csoRoutingKeys(config.routing_keys ?? []) } : data;
+  if (!data || !config) return data;
+  const county = await read(COUNTY_DATA[`./data/counties/${config.county}.json`]);
+  return {
+    ...data,
+    cso: await csoRoutingKeys(config.routing_keys ?? []),
+    county_trends: county?.trends,
+    nearby: await nearestAreas(config.slug, data.center),
+  };
+}
+
+// The closest other area pages by straight-line distance (any county), for the
+// "Nearby areas" links: a county-only list left Navan with just Ashbourne.
+async function nearestAreas(slug: string, center: { lat: number; lon: number }, limit = 6) {
+  const out: { slug: string; name: string; km: number }[] = [];
+  for (const a of AREAS) {
+    if (a.slug === slug) continue;
+    const d = await read(AREA_DATA[`./data/areas/${a.slug}.json`]);
+    if (!d?.center) continue;
+    const dLat = (d.center.lat - center.lat) * 111.32;
+    const dLon = (d.center.lon - center.lon) * 111.32 * Math.cos(center.lat * Math.PI / 180);
+    out.push({ slug: a.slug, name: a.name, km: Math.hypot(dLat, dLon) });
+  }
+  return out.sort((x, y) => x.km - y.km).slice(0, limit);
 }
 
 // Also serves the custom-template counties (CountyPageTemplate reads the same loader data).
