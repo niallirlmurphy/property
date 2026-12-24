@@ -55,10 +55,12 @@ body { font-family: var(--font); background: var(--paper); color: var(--text); }
 }
 
 /* ---------- shared building blocks, restyled to the OS palette ---------- */
-.content-page h1, .static-content h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
-.content-page h2, .static-content h2, .content-page h3, .static-content h3 { font-family: var(--display); color: var(--ink); }
-.content-page a, .static-content a { color: var(--ink-3); }
-.content-page a:hover, .static-content a:hover { color: var(--ink); }
+/* :where() keeps these page defaults at element-level specificity, so a component's own
+   colours win: the footer (rendered inside .content-page) and buttons like .valuation-cta-btn. */
+:where(.content-page, .static-content) h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+:where(.content-page, .static-content) :is(h2, h3) { font-family: var(--display); color: var(--ink); }
+:where(.content-page, .static-content) a { color: var(--ink-3); }
+:where(.content-page, .static-content) a:hover { color: var(--ink); }
 .content-intro { color: var(--text); }
 
 /* buttons: gorse is the one action colour */

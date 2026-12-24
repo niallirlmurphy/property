@@ -795,14 +795,14 @@ body {
   .content-page { padding: 20px 16px 48px; }
 }
 
-.content-page h1 {
+:where(.content-page) h1 {
   font-size: 26px;
   font-weight: 700;
   color: var(--ink);
   margin: 16px 0 8px;
 }
 
-.content-page h2 {
+:where(.content-page) h2 {
   font-size: 18px;
   font-weight: 600;
   color: var(--ink);
@@ -2692,3 +2692,5 @@ input[type="range"]::-moz-range-thumb {
 .valuation-cta p { margin: 0; font-size: 14px; color: #4b5563; line-height: 1.5; }
 .valuation-cta-btn { flex: none; background: var(--ink-3); color: #fff; padding: 0.6rem 1.25rem; border-radius: 0.375rem; text-decoration: none; font-weight: 500; }
 .valuation-cta-btn:hover { background: var(--ink-3); }
+/* Beats `.content-page a` (site-chrome.css), which would turn the label the button's own colour. */
+.valuation-cta a.valuation-cta-btn, .valuation-cta a.valuation-cta-btn:hover { color: #fff; }
