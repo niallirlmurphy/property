@@ -96,6 +96,7 @@ export default function AreaPage() {
           width={2000}
           height={1500}
           loading="lazy"
+          style={config.imageMaxHeight ? { maxHeight: config.imageMaxHeight } : undefined}
         />
       )}
 

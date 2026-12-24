@@ -16,6 +16,7 @@ export interface AreaConfig {
   info?: string;   // one-paragraph factual overview (setting, population, landmarks)
   image?: string;  // optional hero photo path under /images (public/)
   imageAlt?: string; // alt text for the hero photo
+  imageMaxHeight?: number; // optional smaller cap (px) for this hero photo; default 560 from .area-hero
   image2?: string;  // optional second photo, shown lower in the page body
   imageAlt2?: string; // alt text for the second photo
 }
@@ -143,7 +144,7 @@ export const AREAS: AreaConfig[] = [
     info: "Mullingar is the county town of Westmeath, in the Irish midlands about 80 km northwest of Dublin, set amid a lake-studded landscape that includes Loughs Owel and Ennell. Census 2022 recorded a population of over 22,000. The Royal Canal passes through the town, and its landmarks include the twin-spired Cathedral of Christ the King, completed in 1936." },
   { slug: "athlone", match: ["Athlone"], routing_keys: ["N37"], name: "Athlone", query: "Athlone, Westmeath", radius_km: 2, description: "a Shannonside town at the centre of Ireland", county: "westmeath",
     info: "Athlone is a town on the River Shannon near the geographic centre of Ireland, straddling the Westmeath–Roscommon border about 120 km west of Dublin, with a population of over 22,000 at the 2022 Census. It is dominated by the 13th-century Athlone Castle guarding the river crossing, and is home to Sean's Bar, which claims to be Ireland's oldest pub. The Technological University of the Shannon has a major campus in the town.",
-    image: "/images/athlone-bridge-st-peter-and-paul.jpg", imageAlt: "Athlone Town Bridge over the River Shannon at dusk, with the twin towers and dome of the Church of Saints Peter and Paul silhouetted against the sky" },
+    image: "/images/athlone-bridge-st-peter-and-paul.jpg", imageAlt: "Athlone Town Bridge over the River Shannon at dusk, with the twin towers and dome of the Church of Saints Peter and Paul silhouetted against the sky", imageMaxHeight: 380 },
   { slug: "gorey", match: ["Gorey"], routing_keys: ["Y25"], name: "Gorey", query: "Gorey, Wexford", radius_km: 2, description: "a market and commuter town in north County Wexford", county: "wexford",
     info: "Gorey is a market town in north County Wexford, about 90 km south of Dublin, one of the fastest-growing towns in the region as a commuter and coastal base, with a population of around 11,000 at the 2022 Census. Laid out as a planned town in the early 17th century, it has a broad Main Street and lies close to the beaches of Courtown. The rebel camp on Gorey Hill features in the history of the 1798 Rebellion." },
   { slug: "ennis", match: ["Ennis"], routing_keys: ["V95"], name: "Ennis", query: "Ennis, Clare", radius_km: 2, description: "the county town of Clare", county: "clare",
