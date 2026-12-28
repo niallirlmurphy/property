@@ -4,7 +4,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backend"))
 os.environ.setdefault("DATABASE_URL", "postgresql://localhost/unused")
-from main import _dublin_was_assumed, _expand_dublin_district, _find_eircode, _split_postal_address  # noqa: E402
+from main import _drop_bare_county, _dublin_was_assumed, _expand_dublin_district, _find_eircode, _split_postal_address  # noqa: E402
 
 
 def test_split_postal_address_strips_eircode_and_county():
@@ -130,3 +130,12 @@ def test_expand_dublin_district_shorthand():
     assert _expand_dublin_district("x road d 15, dublin") == "x road Dublin 15, dublin"
     for q in ["Apartment D1, The Courtyard", "apt d1", "block d2", "road d19", "d9 grace park", "D15C6HE"]:
         assert _expand_dublin_district(q) == q, q
+
+
+def test_drop_bare_county_only_after_street_and_town():
+    # Stored as "117 Betaghstown Wood, Eastham Road, Bettystown": "Meath" must not be required.
+    assert _drop_bare_county("117 Betaghstown Wood, Bettystown, Meath") == \
+        ("117 Betaghstown Wood, Bettystown", "Meath")
+    assert _drop_bare_county("12 Main Street, Kildare") is None        # Kildare is the town
+    assert _drop_bare_county("4 Kildare Road, Crumlin, Dublin 12") is None
+    assert _drop_bare_county("25 Clare Road") is None

@@ -1842,6 +1842,18 @@ def _split_postal_address(address: str) -> "tuple[str, Optional[str], Optional[s
     return address.strip(" ,"), eircode, county
 
 
+def _drop_bare_county(address: str) -> "Optional[tuple[str, str]]":
+    """("117 Betaghstown Wood, Bettystown", "Meath") from "117 Betaghstown Wood,
+    Bettystown, Meath": a bare county name as the last of 3+ comma parts. Stored
+    addresses often leave the county out ("117 Betaghstown Wood, Eastham Road,
+    Bettystown"), so as a required full-text word it can hide the home's own sales.
+    Two parts are left alone: in "12 Main Street, Kildare" the last part is the town."""
+    parts = [p.strip() for p in address.split(",") if p.strip()]
+    if len(parts) >= 3 and parts[-1].lower() in _COUNTY_NAMES:
+        return ", ".join(parts[:-1]), parts[-1].title()
+    return None
+
+
 async def _exact_rows(search_normalized: str, county: Optional[str], eircode: Optional[str]) -> list:
     """Sales of one address: its Eircode when one was given, else the address
     prefix, else every word of it (full text)."""
@@ -1934,6 +1946,13 @@ async def _exact_rows(search_normalized: str, county: Optional[str], eircode: Op
                 ORDER BY rank DESC, sale_date DESC
                 LIMIT 100
             """, search_terms)
+
+    # Nothing found and the address ends in a bare county ("..., Bettystown, Meath"):
+    # look again without that word, filtered to the county instead.
+    if not rows:
+        bare = _drop_bare_county(search_normalized)
+        if bare and (county is None or county.lower() == bare[1].lower()):
+            return await _exact_rows(bare[0], bare[1], None)
 
     return rows
 
