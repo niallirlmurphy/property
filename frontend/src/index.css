@@ -2694,3 +2694,8 @@ input[type="range"]::-moz-range-thumb {
 .valuation-cta-btn:hover { background: var(--ink-3); }
 /* Beats `.content-page a` (site-chrome.css), which would turn the label the button's own colour. */
 .valuation-cta a.valuation-cta-btn, .valuation-cta a.valuation-cta-btn:hover { color: #fff; }
+
+/* Greenway guide pages (pages/GreenwayNavanKingscourtPage.tsx) */
+.development-map.greenway-map { height: 460px; }
+@media (max-width: 639px) { .development-map.greenway-map { height: 340px; } }
+.greenway-figure { margin: 0.75rem 0 1rem; }

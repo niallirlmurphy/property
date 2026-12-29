@@ -13,6 +13,7 @@ import { latestYearMedian, shortEuro } from "../seoFigures";
 import Breadcrumbs from "../components/Breadcrumbs";
 import MapSearchThumb from "../components/MapSearchThumb";
 import { developmentsForArea } from "../developments";
+import { greenwaysForArea } from "../greenways";
 import CsoFigures from "../components/CsoFigures";
 import CensusHomes from "../components/CensusHomes";
 import { AreaFaq, AreaYearTable, areaFacts } from "../components/AreaInsights";
@@ -190,6 +191,17 @@ export default function AreaPage() {
                   <li key={d.slug}>
                     <Link to={`/development/${d.slug}`}>{d.name}, {d.area}</Link>: sold prices, schools and transport
                   </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {greenwaysForArea(config.slug).length > 0 && (
+            <section className="content-section">
+              <h2>Greenways from {config.name}</h2>
+              <ul>
+                {greenwaysForArea(config.slug).map(g => (
+                  <li key={g.path}><Link to={g.path}>{g.name}</Link>: {g.blurb}</li>
                 ))}
               </ul>
             </section>

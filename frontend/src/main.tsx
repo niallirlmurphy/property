@@ -49,6 +49,7 @@ export const routes = [
   { path: "/contact", lazy: () => import("./pages/ContactPage").then(page) },
   { path: "/property-price-register", lazy: () => import("./pages/PropertyPriceRegisterPage").then(page) },
   { path: "/geocodes", lazy: () => import("./pages/ManualGeocodePage").then(page) },
+  { path: "/greenways/navankingscourt", lazy: () => import("./pages/GreenwayNavanKingscourtPage").then(page) },
   { path: "/camino", lazy: () => import("./pages/CaminoIndexPage").then(page) },
   { path: "/camino/french-way", lazy: () => import("./pages/FrenchWayPage").then(page) },
   { path: "/camino/spanish-way", lazy: () => import("./pages/SpanishWayPage").then(page) },

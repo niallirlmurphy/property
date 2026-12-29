@@ -40,6 +40,7 @@ STATIC_PAGES = [
     ("/valuation", "monthly", "0.7"),
     ("/mortgage", "monthly", "0.7"),
     ("/energy", "monthly", "0.6"),
+    ("/greenways/navankingscourt", "monthly", "0.6"),
     ("/about", "monthly", "0.5"),
     ("/contact", "monthly", "0.4"),
 ]
