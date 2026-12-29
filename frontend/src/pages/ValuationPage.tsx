@@ -4,6 +4,7 @@ import Footer from "../components/Footer";
 import SiteHeader from "../components/SiteHeader";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { estimatePropertyValue } from "../api";
+import { track } from "../analytics";
 import type { ValuationResponse } from "../types";
 
 // ---------------------------------------------------------------------------
@@ -175,6 +176,7 @@ export default function ValuationPage() {
     setLoading(true);
     setError(null);
     setResult(null);
+    track("valuation_start", { with_eircode: !!eir, with_bedrooms: !!beds, with_ber: !!ber });
 
     try {
       const response = await estimatePropertyValue({
@@ -185,7 +187,9 @@ export default function ValuationPage() {
         ber_rating: ber || undefined,
       });
       setResult(response);
+      track("valuation_complete", { comparables: response.comparables.length, located_by: response.metadata.geocoded_location.method });
     } catch (err) {
+      track("valuation_failed");
       setError(err instanceof Error ? err.message : "Valuation failed. Please try again.");
     } finally {
       setLoading(false);

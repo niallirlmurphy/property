@@ -2,6 +2,7 @@ import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ClientOnly } from "vite-react-ssg";
 import { fetchSuggestions, fetchTrends, searchExactAddress, searchProperties } from "./api";
+import { track } from "./analytics";
 import type { SearchSuggestion } from "./api";
 import dublinData from "./data/counties/dublin.json";
 import corkData from "./data/counties/cork.json";
@@ -146,10 +147,10 @@ function PropertyCard({ p, badge }: { p: Property; badge?: string }) {
       </div>
       {(exact || street || dev) && (
         <div className="hm-card-links">
-          {exact && <Link to={`/s1?q=${encodeURIComponent(p.address)}`}>Full sales history →</Link>}
-          {exact && <Link to={valHref}>Value this home →</Link>}
-          {dev && <Link to={`/development/${dev.slug}`}>{dev.name} development →</Link>}
-          {street && <Link to={`/street/${street.slug}`}>{street.name} prices →</Link>}
+          {exact && <Link to={`/s1?q=${encodeURIComponent(p.address)}`} data-track="result_sales_history">Full sales history →</Link>}
+          {exact && <Link to={valHref} data-track="result_value_home">Value this home →</Link>}
+          {dev && <Link to={`/development/${dev.slug}`} data-track="result_development">{dev.name} development →</Link>}
+          {street && <Link to={`/street/${street.slug}`} data-track="result_street">{street.name} prices →</Link>}
         </div>
       )}
     </li>
@@ -220,6 +221,11 @@ export default function App() {
       ]);
       if (gen.current !== id) return;
       setOutcome({ q: text, county: countyParam, search, trends, exact: exact?.results ?? [] });
+      if (!opts.refine) {
+        track("search", { results: search.count, exact_matches: exact?.results?.length ?? 0,
+          radius_widened: !!search.requested_radius_km && search.radius_km > search.requested_radius_km,
+          other_county: !!search.county_filter_removed });
+      }
       setStatus("done");
       setRefining(false);
     } catch (e: any) {
@@ -235,6 +241,7 @@ export default function App() {
       if (gen.current !== id) return;
       setSuggestions(did);
       setStatus("error");
+      track("search_failed", { reason: notFound ? "no_location" : "error", suggestions: did.length });
     }
   };
 
@@ -349,7 +356,7 @@ export default function App() {
                   <button key={s} type="button" className="hm-chip hm-chip-recent" onClick={() => run(s)}>{s}</button>
                 ))}
                 {EXAMPLES.map((s) => (
-                  <button key={s} type="button" className="hm-chip" onClick={() => run(s)}>{s}</button>
+                  <button key={s} type="button" className="hm-chip" data-track="example_chip" onClick={() => run(s)}>{s}</button>
                 ))}
               </div>
             </div>
@@ -482,8 +489,8 @@ export default function App() {
             <div className="hm-result-head">
               <h2>Sales near {isCoords(o.q) ? "your location" : o.q}</h2>
               <div className="hm-result-tools">
-                <button className="hm-link-btn" onClick={copyLink}>{copied ? "Link copied" : "Share"}</button>
-                <button className="hm-link-btn" onClick={() => setAlertOpen(true)}>Get price alerts</button>
+                <button className="hm-link-btn" data-track="share" onClick={copyLink}>{copied ? "Link copied" : "Share"}</button>
+                <button className="hm-link-btn" data-track="price_alerts" onClick={() => setAlertOpen(true)}>Get price alerts</button>
               </div>
             </div>
             {widened && (
@@ -496,7 +503,7 @@ export default function App() {
                   <strong>There's no direct entry for {o.q} in the Property Price Register.</strong> It only lists homes
                   sold since 2010, so the sales below are its neighbours. HomeIQ can still value this home from them.
                 </p>
-                <Link to={`${valuationHref}&run=1`} className="hm-btn">Run valuation report for {o.q}</Link>
+                <Link to={`${valuationHref}&run=1`} className="hm-btn" data-track="no_sale_valuation">Run valuation report for {o.q}</Link>
               </div>
             )}
 
@@ -550,7 +557,7 @@ export default function App() {
 
             <div className="hm-tabs" role="tablist">
               <button role="tab" aria-selected={view === "list"} className={view === "list" ? "on" : ""} onClick={() => setView("list")}>List</button>
-              <button role="tab" aria-selected={view === "map"} className={view === "map" ? "on" : ""} onClick={() => setView("map")}>Map</button>
+              <button role="tab" aria-selected={view === "map"} className={view === "map" ? "on" : ""} data-track="map_view" onClick={() => setView("map")}>Map</button>
             </div>
 
             {view === "list" ? (
@@ -561,7 +568,7 @@ export default function App() {
                   ))}
                 </ul>
                 {shown < list.length && (
-                  <button className="hm-btn hm-btn-ghost hm-more" onClick={() => setShown((n) => n + PAGE_SIZE)}>
+                  <button className="hm-btn hm-btn-ghost hm-more" data-track="show_more" onClick={() => setShown((n) => n + PAGE_SIZE)}>
                     Show more ({list.length - shown} left)
                   </button>
                 )}
@@ -607,12 +614,12 @@ export default function App() {
             <div className="hm-next">
               <h3>What next?</h3>
               <div className="hm-next-grid">
-                <Link to={valuationHref} className="hm-next-card hm-next-primary">
+                <Link to={valuationHref} className="hm-next-card hm-next-primary" data-track="next_valuation">
                   <strong>Value a home here</strong>
                   <span>Estimate from comparable sales</span>
                 </Link>
                 {areaMatch && (
-                  <Link to={`/area/${areaMatch.slug}`} className="hm-next-card">
+                  <Link to={`/area/${areaMatch.slug}`} className="hm-next-card" data-track="next_area">
                     <strong>{areaMatch.name} guide</strong><span>Prices, streets, nearby areas</span>
                   </Link>
                 )}

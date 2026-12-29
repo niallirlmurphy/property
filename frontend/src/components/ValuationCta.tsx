@@ -11,7 +11,7 @@ export default function ValuationCta({ place }: { place: string }) {
           comparables shown.
         </p>
       </div>
-      <Link to="/valuation" className="valuation-cta-btn">Value my property</Link>
+      <Link to="/valuation" className="valuation-cta-btn" data-track="valuation_cta">Value my property</Link>
     </section>
   );
 }

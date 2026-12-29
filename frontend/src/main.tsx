@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import { ViteReactSSG } from "vite-react-ssg";
 import { Navigate } from "react-router-dom";
 import { inject } from "@vercel/analytics";
+import { installClickTracking } from "./analytics";
 import App from "./App";
 import {
   areaGuidesLoader, areaLoader, countyLoader, developmentLoader, developmentsIndexLoader, dublinCountyLoader, eircodeLoader,
@@ -70,6 +71,7 @@ export const createRoot = ViteReactSSG(
   ({ isClient }) => {
     if (isClient) {
       inject();
+      installClickTracking();
       // After a deploy, a tab opened earlier still points at the old hashed
       // chunks, which no longer exist ("Failed to fetch dynamically imported
       // module"). Reload once to pick up the new build; the sessionStorage

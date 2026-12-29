@@ -207,7 +207,7 @@ export default function AreaPage() {
                   <h2>{g.name}</h2>
                   <p>{g.blurb}.</p>
                 </div>
-                <Link to={g.path} className="greenway-cta-button">Explore the greenway →</Link>
+                <Link to={g.path} className="greenway-cta-button" data-track="greenway_cta">Explore the greenway →</Link>
               </aside>
             ))
           ) : (
