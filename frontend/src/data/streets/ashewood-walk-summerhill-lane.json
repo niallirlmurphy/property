@@ -230,14 +230,6 @@
     },
     {
       "date": "2025-05-29",
-      "address": "113 Ashewood Walk, Summerhill Lane, Portlaoise",
-      "price": 385044,
-      "bedrooms": 5,
-      "propertyType": "semi-detached",
-      "eircode": null
-    },
-    {
-      "date": "2025-05-29",
       "address": "111 ASHEWOOD WALK, SUMMERHILL LANE, Portlaoise",
       "price": 365639,
       "bedrooms": 5,
@@ -248,6 +240,14 @@
       "date": "2025-05-29",
       "address": "112 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 376305,
+      "bedrooms": 5,
+      "propertyType": "semi-detached",
+      "eircode": null
+    },
+    {
+      "date": "2025-05-29",
+      "address": "113 Ashewood Walk, Summerhill Lane, Portlaoise",
+      "price": 385044,
       "bedrooms": 5,
       "propertyType": "semi-detached",
       "eircode": null
@@ -305,7 +305,7 @@
       "address": "123 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,23 +313,23 @@
       "address": "14 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R32H3FV"
-    },
-    {
-      "date": "2024-11-07",
-      "address": "126 Ashewood Walk, Summerhill Lane, Portlaoise",
-      "price": 330395,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     },
     {
       "date": "2024-11-07",
       "address": "125  Ashewood Walk, Summerhill Lane, Portlaois",
       "price": 332181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-11-07",
+      "address": "126 Ashewood Walk, Summerhill Lane, Portlaoise",
+      "price": 330395,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "128 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "103 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "102 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "101 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 315725,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "100 Ashewood Walk, Summerhill Lane, Stradbally Road",
       "price": 308369,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "99 ashewood walk, summerhill lane, portlaoise",
       "price": 323370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "98 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 341675,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "161 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 340991,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "92 Ashewood Walk, Summerhill Lane, Stradbally Road",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "96 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 325991,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "93 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "91 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,15 +433,7 @@
       "address": "97 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-04-25",
-      "address": "156 Ashewood Walk, Summerhill Lane, Portlaoise",
-      "price": 330396,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +441,15 @@
       "address": "160 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-04-25",
+      "address": "156 Ashewood Walk, Summerhill Lane, Portlaoise",
+      "price": 330396,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "95 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 325990,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "159 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 323370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "94 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 334800,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "79 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "90 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 339206,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "89 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "87 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "85 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 299558,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "83 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 299558,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "130 ASHEWOOD WALK, SUMMERHILL LANE, PORTLAOISE",
       "price": 272000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R32A6CN"
     },
     {
@@ -537,7 +537,7 @@
       "address": "69 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -545,7 +545,7 @@
       "address": "73 Ashewood Walk, Summerhill Lane, Portlaoise",
       "price": 318965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

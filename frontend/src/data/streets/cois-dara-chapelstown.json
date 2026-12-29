@@ -57,7 +57,7 @@
       "address": "201 COIS DARA, CHAPELSTOWN, CO. CARLOW",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93EH6K"
     },
     {
@@ -73,7 +73,7 @@
       "address": "162 COIS DARA, CHAPELSTOWN, CO. CARLOW",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93N1NW"
     },
     {
@@ -81,7 +81,7 @@
       "address": "226 Cois Dara, Chapelstown",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "146 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93E2KA"
     },
     {
@@ -201,7 +201,7 @@
       "address": "140 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93XRK4"
     },
     {
@@ -209,7 +209,7 @@
       "address": "127 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 255507,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93VXV4"
     },
     {
@@ -217,7 +217,7 @@
       "address": "137 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 295600,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93DF2X"
     },
     {
@@ -225,7 +225,7 @@
       "address": "129 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93NXC0"
     },
     {
@@ -233,7 +233,7 @@
       "address": "130 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y39N"
     },
     {
@@ -241,7 +241,7 @@
       "address": "126 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 286343,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y49W"
     },
     {
@@ -249,7 +249,7 @@
       "address": "110 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 303964,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y76P"
     },
     {
@@ -257,7 +257,7 @@
       "address": "142 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93P8XD"
     },
     {
@@ -265,7 +265,7 @@
       "address": "147 COIS DARA, CHAPELSTOWN, CO CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93A6XF"
     },
     {
@@ -273,7 +273,7 @@
       "address": "144 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y51W"
     },
     {
@@ -281,7 +281,7 @@
       "address": "143 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93WTW5"
     },
     {
@@ -289,7 +289,7 @@
       "address": "135 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93F79R"
     },
     {
@@ -297,7 +297,7 @@
       "address": "132 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93F6FX"
     },
     {
@@ -305,7 +305,7 @@
       "address": "131 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 301762,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93F9TY"
     },
     {
@@ -313,7 +313,7 @@
       "address": "145 COIS DARA, CHAPELSTOWN, CARLOW",
       "price": 299599,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93XV4K"
     },
     {
@@ -321,7 +321,7 @@
       "address": "107 Cois Dara, Chaplestown, Tullow Road",
       "price": 286343,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "134 Cois Dara, Chaplestown, Tullow Road",
       "price": 301762,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "136 Cois Dara, Chapelstown, Tullow Road",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "121 Cois Dara, Chaplestown, Tullow Road",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "133 Cois Dara, Chaplestown, Tullow Road",
       "price": 303964,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "117 Cois Dara, Chapelstown, Tullow Road",
       "price": 264317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "120 Cois Dara, Chapelstown, Tullow Road",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "102 Cois Dara, Chaplestown, Tullow Road",
       "price": 264317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "118 Cois Dara, Chaplestown, Tullow Road",
       "price": 255507,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "105 COIS DARA, CHAPELSTOWN, TULLOW ROAD",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "99 Cois Dara, Chapelstown, Tullow Road",
       "price": 264317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "96 Cois Dara, Chapelstown, Tullow Road",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "104 Cois Dara, Chaplestown, Carlow",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "62 Cois Dara, Chapelstown, Tullow Road",
       "price": 207048,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "63 Cois Dara, Chapelstown, Tullow Road",
       "price": 207048,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "61 Cois Dara, Chapelstown, Tullow Road",
       "price": 207048,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "64 Cois Dara, Chapelstown, Tullow Road",
       "price": 207048,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

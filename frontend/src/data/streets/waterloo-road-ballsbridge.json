@@ -1,9 +1,9 @@
 {
   "slug": "waterloo-road-ballsbridge",
   "stats": {
-    "count": 25,
-    "median": 1540000,
-    "avg": 1478466,
+    "count": 26,
+    "median": 1557500,
+    "avg": 1502371,
     "min": 625000,
     "max": 2850000,
     "firstYear": 2011,
@@ -108,14 +108,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
+      "count": 3,
       "median_price": 1800000,
-      "avg_price": 1800000,
+      "avg_price": 1900000,
       "min_price": 1800000,
-      "max_price": 1800000
+      "max_price": 2100000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-02",
+      "address": "43 WATERLOO RD, BALLSBRIDGE, DUBLIN 4",
+      "price": 2100000,
+      "bedrooms": 4,
+      "propertyType": "terraced",
+      "eircode": "D04A6Y0"
+    },
     {
       "date": "2026-10-21",
       "address": "35 WATERLOO RD, BALLSBRIDGE, DUBLIN 4",
@@ -317,5 +325,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 25
+  "totalTransactions": 26
 }

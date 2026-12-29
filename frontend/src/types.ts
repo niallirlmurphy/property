@@ -65,6 +65,7 @@ export interface AreaSummary {
   recent: Property[];
   trends: TrendPoint[];
   cso?: CsoSlice;   // added by areaLoader
+  census?: CensusHomes;   // Census 2022 age of homes / heating, added by areaLoader
   county_trends?: TrendPoint[];                       // parent county, added by areaLoader
   nearby?: { slug: string; name: string; km: number }[]; // closest area pages, added by areaLoader
 }
@@ -77,6 +78,7 @@ export interface CountySummary {
   trends: TrendPoint[];
   recent: Property[];
   cso?: CsoSlice;   // added by countyLoader
+  census?: CensusHomes;   // added by countyLoader
 }
 
 export interface EircodeStats {
@@ -99,6 +101,7 @@ export interface EircodePageData {
   eircode: EircodeResponse;
   trends: TrendPoint[];
   cso?: CsoSlice;   // added by eircodeLoader
+  census?: CensusHomes;   // added by eircodeLoader
 }
 
 // Valuation types
@@ -289,3 +292,9 @@ export interface CsoSlice {
   regions?: CsoRegion[];
   routing_keys?: CsoRoutingKey[];
 }
+
+// Census 2022 age-of-homes and heating mix for a page's area (frontend/src/data/census.json,
+// scripts/generate_census_data.py). Percentages of occupied households.
+export interface CensusShare { label: string; pct: number }
+export interface CensusFigures { homes: number; small_areas: number; built: CensusShare[]; heat: CensusShare[] }
+export interface CensusHomes { place: CensusFigures; national: CensusFigures; source: string; source_url: string }

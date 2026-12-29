@@ -161,7 +161,7 @@
       "address": "329 TRIMBLESTON, GOATSTOWN ROAD, GOATSTOWN",
       "price": 600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14XN61"
     },
     {
@@ -289,7 +289,7 @@
       "address": "137 TRIMBLESTON, GOATSTOWN RD, DUBLIN 14",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14W566"
     },
     {
@@ -297,7 +297,7 @@
       "address": "152 TRIMBLESTON, GOATSTOWN RD, DUBLIN",
       "price": 475770,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "164 TRIMBLESTON, GOATSTOWN RD, GOATSTOWN DUBLIN 14",
       "price": 691500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14Y584"
     },
     {
@@ -313,7 +313,7 @@
       "address": "117 TRIMBLESTON, GOATSTOWN RD, DUBLIN 14",
       "price": 552000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14NX27"
     },
     {
@@ -321,7 +321,7 @@
       "address": "101 TRIMBLESTON, GOATSTOWN RD, DUBLIN 14",
       "price": 635000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14K124"
     },
     {
@@ -329,7 +329,7 @@
       "address": "160 TRIMBLESTON, GOATSTOWN RD, CLONSKEAGH DUBLIN 14",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14DD43"
     },
     {
@@ -337,7 +337,7 @@
       "address": "33 TRIMBLESTON, GOATSTOWN RD, GOATSTOWN DUBLIN 14",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14X585"
     },
     {
@@ -345,7 +345,7 @@
       "address": "162 TRIMBLESTON, GOATSTOWN RD, GOATSTOWN DUBLIN 14",
       "price": 637000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14X2W6"
     },
     {
@@ -353,7 +353,7 @@
       "address": "125 TRIMBLESTON, GOATSTOWN RD, DUBLIN 14",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14HC65"
     },
     {
@@ -377,7 +377,7 @@
       "address": "113 TRIMBLESTON, GOATSTOWN RD, CLONSKEAGH DUBLIN 14",
       "price": 467000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14PK80"
     },
     {
@@ -393,7 +393,7 @@
       "address": "223 Trimbleston, Goatstown Road, Dublin 14",
       "price": 1167401,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "238 Trimbleston, Goatstown Road, Goatstown",
       "price": 991189,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "239 TRIMBLESTON, GOATSTOWN ROAD, GOATSTOWN",
       "price": 1079295,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "228 Trimbleston, Goatstown Road, Goatstown",
       "price": 1013216,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "240 Trimbleston, Goatstown Road",
       "price": 1101322,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "147 TRIMBLESTON, GOATSTOWN ROAD, DUBLIN 14",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "97 TRIMBLESTON, GOATSTOWN RD, DUBLIN",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "234 Trimbleston, Goatstown Road, Goatstown",
       "price": 969163,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "236 Trimbleston, Goatstown Road, Goatstown",
       "price": 876652,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "235 Trimbleston, Goatstown Road, Goatstown",
       "price": 876652,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "233 Trimbleston, Goatstown Road, Goatstown",
       "price": 969163,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "227 TRIMBLESTON, GOATSTOWN ROAD, DUBLIN 14",
       "price": 792952,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14T6C3"
     },
     {
@@ -497,7 +497,7 @@
       "address": "229 Trimbleston, Goatstown Road, Dublin 14",
       "price": 955947,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "182 TRIMBLESTON, GOATSTOWN RD, GOATSTOWN DUBLIN 14",
       "price": 598000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14HN73"
     },
     {
@@ -513,7 +513,7 @@
       "address": "230 Trimbleston, Goatstown Road, Dublin 14",
       "price": 969163,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "185 TRIMBLESTON, GOATSTOWN RD, CLONSKEAGH DUBLIN 14",
       "price": 630000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14DY80"
     },
     {
@@ -537,7 +537,7 @@
       "address": "224 Trimbleston, Goatstown Road, Dublin 14",
       "price": 907489,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

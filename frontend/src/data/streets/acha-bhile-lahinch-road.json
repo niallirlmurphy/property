@@ -185,39 +185,15 @@
       "address": "72 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95Y2TK"
-    },
-    {
-      "date": "2024-10-03",
-      "address": "107 Acha Bhile, Lahinch Road, Ennis",
-      "price": 333000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-10-03",
-      "address": "108 Acha Bhile, Lahinch Road, Ennis",
-      "price": 333000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     },
     {
       "date": "2024-10-03",
       "address": "124 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-10-03",
-      "address": "105 Acha Bhile, Lahinch Road, Ennis",
-      "price": 333000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +201,23 @@
       "address": "106 Acha Bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-10-03",
+      "address": "107 Acha Bhile, Lahinch Road, Ennis",
+      "price": 333000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-10-03",
+      "address": "108 Acha Bhile, Lahinch Road, Ennis",
+      "price": 333000,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +225,7 @@
       "address": "109 Acha Bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +233,7 @@
       "address": "110 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +241,7 @@
       "address": "111 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +249,7 @@
       "address": "112 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +257,7 @@
       "address": "123 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +265,15 @@
       "address": "125 Acha bhile, Lahinch Road, Ennis",
       "price": 333000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-10-03",
+      "address": "105 Acha Bhile, Lahinch Road, Ennis",
+      "price": 333000,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "54 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95HHP3"
     },
     {
@@ -297,7 +297,7 @@
       "address": "38 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 218000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95W57C"
     },
     {
@@ -305,7 +305,7 @@
       "address": "56 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 268000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95X2P6"
     },
     {
@@ -321,7 +321,7 @@
       "address": "65 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95CXC5"
     },
     {
@@ -337,7 +337,7 @@
       "address": "26 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 241000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95XE9H"
     },
     {
@@ -345,7 +345,7 @@
       "address": "36 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95DRC6"
     },
     {
@@ -369,7 +369,7 @@
       "address": "58 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95CDK7"
     },
     {
@@ -393,7 +393,7 @@
       "address": "4 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95T2XH"
     },
     {
@@ -401,7 +401,7 @@
       "address": "47 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 215000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95C58P"
     },
     {
@@ -409,7 +409,7 @@
       "address": "32 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95P89C"
     },
     {
@@ -425,7 +425,7 @@
       "address": "27 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95NF8Y"
     },
     {
@@ -433,7 +433,7 @@
       "address": "50 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 80659,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95NX3E"
     },
     {
@@ -441,7 +441,7 @@
       "address": "60 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 175500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95F9DN"
     },
     {
@@ -457,7 +457,7 @@
       "address": "44 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 178000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95PK3V"
     },
     {
@@ -473,7 +473,7 @@
       "address": "34 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 169000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95XAC1"
     },
     {
@@ -481,7 +481,7 @@
       "address": "38 ACHA BHILE, LAHINCH RD, ENNIS",
       "price": 38554,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95W57C"
     },
     {
@@ -497,7 +497,7 @@
       "address": "34 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 133000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95XAC1"
     },
     {
@@ -505,7 +505,7 @@
       "address": "60 ACHA BHILE, LAHINCH ROAD, ENNIS",
       "price": 175500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V95F9DN"
     },
     {

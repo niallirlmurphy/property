@@ -73,7 +73,7 @@
       "address": "9 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -81,7 +81,7 @@
       "address": "5 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "2 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "16 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "29 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "17 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 2225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "20 ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "23A ROSTREVOR RD, RATHGAR, DUBLIN 6",
       "price": 1060000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

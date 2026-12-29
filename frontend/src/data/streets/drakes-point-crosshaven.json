@@ -113,16 +113,8 @@
       "address": "127 DRAKES POINT, CROSSHAVEN, P43 NN67",
       "price": 575000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43NN67"
-    },
-    {
-      "date": "2026-08-21",
-      "address": "22  DRAKES POINT, CROSSHAVEN, CORK",
-      "price": 420000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "P43DH59"
     },
     {
       "date": "2026-08-21",
@@ -133,11 +125,19 @@
       "eircode": "P43W598"
     },
     {
+      "date": "2026-08-21",
+      "address": "22  DRAKES POINT, CROSSHAVEN, CORK",
+      "price": 420000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "P43DH59"
+    },
+    {
       "date": "2026-05-22",
       "address": "165 DRAKES POINT, CROSSHAVEN, CO CORK",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43VC42"
     },
     {
@@ -177,7 +177,7 @@
       "address": "139 DRAKES POINT, CROSSHAVEN, CO. CORK",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43YV99"
     },
     {
@@ -185,7 +185,7 @@
       "address": "135 DRAKES POINT, CROSSHAVEN, CO CORK",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43EE70"
     },
     {
@@ -193,7 +193,7 @@
       "address": "16 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43T256"
     },
     {
@@ -201,7 +201,7 @@
       "address": "4  DRAKES POINT, CROSSHAVEN, CORK",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43F589"
     },
     {
@@ -209,7 +209,7 @@
       "address": "62 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43K120"
     },
     {
@@ -217,7 +217,7 @@
       "address": "117 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43WF40"
     },
     {
@@ -225,7 +225,7 @@
       "address": "176 DRAKES POINT, CROSSHAVEN, CO CORK",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43DW67"
     },
     {
@@ -233,7 +233,7 @@
       "address": "82 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43YK54"
     },
     {
@@ -241,7 +241,7 @@
       "address": "120 Drakes Point, Crosshaven",
       "price": 436123,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "119 Drakes Point, Crosshaven",
       "price": 431718,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "117 Drakes Point, Crosshaven, Co. Cork",
       "price": 431717,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "118 Drakes Point, Crosshaven",
       "price": 431718,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "163 DRAKES POINT, CROSSHAVEN, CO. CORK",
       "price": 235280,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "115 Drakes Point, Crosshaven",
       "price": 496476,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "116 Drakes Point, Crosshaven, Co. Cork",
       "price": 431718,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "88 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43HD52"
     },
     {
@@ -305,7 +305,7 @@
       "address": "171 Drakes Point, Crosshaven, Cork",
       "price": 288987,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "170 Drakes Point, Crosshaven, Co. Cork",
       "price": 231276,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "169 Drakes Point, Crosshaven, Co. Cork",
       "price": 237885,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "105 Drakes Point, Crosshaven, Cork",
       "price": 542000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "167 Drakes Point, Crosshaven",
       "price": 229075,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "114 Drakes Point, Crosshaven, Co. Cork",
       "price": 427311,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "165 DRAKES POINT, CROSSHAVEN, CORK",
       "price": 270925,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "168 Drakes Point, Crosshaven, Co. Cork",
       "price": 273127,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "166 Drakes Point, Crosshaven, Co. Cork",
       "price": 229075,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "162 Drakes Point, Crosshaven",
       "price": 226872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "157 Drakes Point, Crosshaven, Cork",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,23 +393,23 @@
       "address": "87  DRAKES  POINT, CROSSHAVEN, COUNTY CORK",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43DH24"
-    },
-    {
-      "date": "2021-12-21",
-      "address": "123 Drakes Point, Crosshaven",
-      "price": 301762,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     },
     {
       "date": "2021-12-21",
       "address": "122 Drakes Point, Crosshaven",
       "price": 264317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2021-12-21",
+      "address": "123 Drakes Point, Crosshaven",
+      "price": 301762,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "164 DRAKES POINT, Crosshaven, Co. Cork",
       "price": 268722,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "158 Drakes Point, Crosshaven, Cork",
       "price": 224670,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "113 Drakes Point, Crosshaven, Co. Cork",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "159 Drakes Point, Crosshaven",
       "price": 224671,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "112 Drakes Point, Crosshaven, Co. Cork",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "111 Drakes Point, Crosshaven, County Cork",
       "price": 414096,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "185 drakes point, crosshaven",
       "price": 281939,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "184 Drakes Point, Crosshaven",
       "price": 226872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "151 Drakes Point, Crosshaven",
       "price": 220263,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P43FH56"
     },
     {
@@ -489,7 +489,7 @@
       "address": "179 Drakes Point, Crosshaven",
       "price": 268722,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "155 Drakes Point, Crosshaven, Co. Cork",
       "price": 222466,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "180  Drakes Point, Crosshaven, Co Cork",
       "price": 224670,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -153,7 +153,7 @@
       "address": "46 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67YN26"
     },
     {
@@ -201,7 +201,7 @@
       "address": "31 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67AX21"
     },
     {
@@ -209,7 +209,7 @@
       "address": "37 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67H303"
     },
     {
@@ -233,7 +233,7 @@
       "address": "27 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67K2F8"
     },
     {
@@ -241,7 +241,7 @@
       "address": "99 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67PX97"
     },
     {
@@ -249,7 +249,7 @@
       "address": "22 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67K6D0"
     },
     {
@@ -257,7 +257,7 @@
       "address": "NO1 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67A020"
     },
     {
@@ -265,7 +265,7 @@
       "address": "84 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67KH57"
     },
     {
@@ -273,7 +273,7 @@
       "address": "45 CEDAR PLACE, RIDGEWOOD, FORREST RD SWORDS",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67HV26"
     },
     {
@@ -281,7 +281,7 @@
       "address": "101 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 261000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67HD73"
     },
     {
@@ -289,32 +289,8 @@
       "address": "88 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 283000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67TH77"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "79 CEDAR PLACE, RIDGEWOOD, SWORDS",
-      "price": 334197,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K67FT89"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "78 CEDAR PLACE, RIDGEWOOD, SWORDS",
-      "price": 316091,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K67XD28"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "139 Cedar Place, Ridgewood, Swords",
-      "price": 362154,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     },
     {
       "date": "2020-10-02",
@@ -334,82 +310,10 @@
     },
     {
       "date": "2020-10-02",
-      "address": "148 Cedar Place, Ridgewood, Swords",
-      "price": 332564,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "107 Cedar Place, Ridgewood, Swords",
-      "price": 362154,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "108 Cedar Place, Ridgewood, Swords",
-      "price": 342427,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "110 Cedar Place, Ridgewood, Swords",
-      "price": 342427,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "112 Cedar Place, Ridgewood, Swords",
-      "price": 342427,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "113 Cedar Place, Ridgewood, Swords",
-      "price": 342427,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "114 Cedar Place, Ridgewood, Swords",
-      "price": 332564,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "133 Cedar Place, Ridgewood, Swords",
-      "price": 332564,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
-      "address": "135 Cedar Place, Ridgewood, Swords",
-      "price": 362154,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-10-02",
       "address": "56 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67C440"
     },
     {
@@ -417,8 +321,24 @@
       "address": "74 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67VE80"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "82 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 316091,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67EY92"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "83 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 316091,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67RW30"
     },
     {
       "date": "2020-10-02",
@@ -441,7 +361,7 @@
       "address": "55 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 334197,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67VW90"
     },
     {
@@ -449,7 +369,7 @@
       "address": "57 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 307039,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67FA44"
     },
     {
@@ -457,7 +377,7 @@
       "address": "59 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 334197,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67AY63"
     },
     {
@@ -465,7 +385,7 @@
       "address": "58 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67AH68"
     },
     {
@@ -473,7 +393,7 @@
       "address": "63 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 334197,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67E048"
     },
     {
@@ -481,7 +401,7 @@
       "address": "60 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67H977"
     },
     {
@@ -489,7 +409,7 @@
       "address": "62 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67K8N9"
     },
     {
@@ -497,48 +417,128 @@
       "address": "64 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 316091,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67YN51"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "66 CEDAR PLACE, RIDGEWOOD, SWORDS",
-      "price": 307039,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K67VK24"
     },
     {
       "date": "2020-10-02",
       "address": "65 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 307039,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67K224"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "66 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 307039,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67VK24"
     },
     {
       "date": "2020-10-02",
       "address": "67 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 307039,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67NH04"
-    },
-    {
-      "date": "2020-10-02",
-      "address": "71 CEDAR PLACE, RIDGEWOOD, SWORDS",
-      "price": 334197,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "K67C580"
     },
     {
       "date": "2020-10-02",
       "address": "68 CEDAR PLACE, RIDGEWOOD, SWORDS",
       "price": 334197,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K67D344"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "69 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 307039,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67W967"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "70 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 316091,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67NH30"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "71 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 334197,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67C580"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "72 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 316091,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67W672"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "73 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 307039,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67KC78"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "76 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 316091,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67DX70"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "77 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 307039,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67T253"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "81 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 334197,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67XH33"
+    },
+    {
+      "date": "2020-10-02",
+      "address": "157 Cedar Place, Ridgewood, Swords",
+      "price": 332564,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2020-10-02",
+      "address": "153 Cedar Place, Ridgewood, Swords",
+      "price": 342427,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2020-10-02",
+      "address": "75 CEDAR PLACE, RIDGEWOOD, SWORDS",
+      "price": 334197,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "K67FF96"
     }
   ],
   "totalTransactions": 129

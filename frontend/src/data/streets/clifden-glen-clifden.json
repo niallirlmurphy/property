@@ -145,7 +145,7 @@
       "address": "90 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 117000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71T042"
     },
     {
@@ -217,7 +217,7 @@
       "address": "34 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 166000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71YR90"
     },
     {
@@ -225,7 +225,7 @@
       "address": "31 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 165000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71WV76"
     },
     {
@@ -233,7 +233,7 @@
       "address": "15 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71HK74"
     },
     {
@@ -241,7 +241,7 @@
       "address": "44 CLIFDEN GLEN, CLIFDEN, CO GALWAY",
       "price": 178000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71R226"
     },
     {
@@ -249,7 +249,7 @@
       "address": "122 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 141000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71CR94"
     },
     {
@@ -257,7 +257,7 @@
       "address": "123 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 141000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71DD54"
     },
     {
@@ -265,7 +265,7 @@
       "address": "88 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 170000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71YW81"
     },
     {
@@ -273,7 +273,7 @@
       "address": "126 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 60000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71DP86"
     },
     {
@@ -281,7 +281,7 @@
       "address": "127 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 60000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71H348"
     },
     {
@@ -297,7 +297,7 @@
       "address": "49 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 147500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71A253"
     },
     {
@@ -305,7 +305,7 @@
       "address": "84 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 104000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71YW97"
     },
     {
@@ -313,7 +313,7 @@
       "address": "94 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 122000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71H320"
     },
     {
@@ -321,7 +321,7 @@
       "address": "121 CLIFDEN GLEN, CLIFDEN, COUNTY GALWAY",
       "price": 60000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71ED27"
     },
     {
@@ -329,7 +329,7 @@
       "address": "75 CLIFDEN GLEN, CLIFDEN, CO GALWAY",
       "price": 150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71WN47"
     },
     {
@@ -337,7 +337,7 @@
       "address": "1 CLIFDEN GLEN, CLIFDEN, CO GALWAY",
       "price": 96000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71VY36"
     },
     {
@@ -345,7 +345,7 @@
       "address": "22 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 90000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71KW31"
     },
     {
@@ -353,7 +353,7 @@
       "address": "40 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 170000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71FX07"
     },
     {
@@ -361,7 +361,7 @@
       "address": "45 CLIFDEN GLEN, CLIFDEN, CO GALWAY",
       "price": 146000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71F640"
     },
     {
@@ -385,7 +385,7 @@
       "address": "13 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 89000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71N528"
     },
     {
@@ -393,7 +393,7 @@
       "address": "54 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 125000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71V227"
     },
     {
@@ -401,7 +401,7 @@
       "address": "77 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 82000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71AW88"
     },
     {
@@ -409,7 +409,7 @@
       "address": "98 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 88000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71CF97"
     },
     {
@@ -417,7 +417,7 @@
       "address": "80 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 85000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71KN80"
     },
     {
@@ -489,7 +489,7 @@
       "address": "40 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 25000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H71FX07"
     },
     {
@@ -529,7 +529,7 @@
       "address": "12 CLIFDEN GLEN, CLIFDEN, GALWAY",
       "price": 90000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

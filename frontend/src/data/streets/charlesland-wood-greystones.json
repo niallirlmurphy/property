@@ -1,9 +1,9 @@
 {
   "slug": "charlesland-wood-greystones",
   "stats": {
-    "count": 147,
-    "median": 330000,
-    "avg": 339182,
+    "count": 148,
+    "median": 332500,
+    "avg": 339661,
     "min": 120000,
     "max": 580000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 5,
-      "median_price": 455000,
-      "avg_price": 482000,
+      "count": 6,
+      "median_price": 442500,
+      "avg_price": 470000,
       "min_price": 375000,
       "max_price": 580000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-12",
+      "address": "181 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
+      "price": 410000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "A63FW72"
+    },
     {
       "date": "2026-06-25",
       "address": "255 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
@@ -297,7 +305,7 @@
       "address": "271 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63PK60"
     },
     {
@@ -321,7 +329,7 @@
       "address": "177 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63T252"
     },
     {
@@ -329,7 +337,7 @@
       "address": "183 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 408000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63TW20"
     },
     {
@@ -393,7 +401,7 @@
       "address": "170 CHARLESLAND WOOD, GREYSTONES, CO WICKLOW",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63CX39"
     },
     {
@@ -425,7 +433,7 @@
       "address": "271 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63PK60"
     },
     {
@@ -449,7 +457,7 @@
       "address": "184 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 555000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DW92"
     },
     {
@@ -465,7 +473,7 @@
       "address": "155 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 517000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63HT91"
     },
     {
@@ -489,7 +497,7 @@
       "address": "180 CHARLESLAND WOOD, GREYSTONES, CO. WICKLOW",
       "price": 421000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YX85"
     },
     {
@@ -521,7 +529,7 @@
       "address": "138 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DD80"
     },
     {
@@ -537,17 +545,9 @@
       "address": "194 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63R762"
-    },
-    {
-      "date": "2022-06-24",
-      "address": "161 CHARLESLAND WOOD, GREYSTONES, WICKLOW",
-      "price": 451000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "A63R257"
     }
   ],
-  "totalTransactions": 147
+  "totalTransactions": 148
 }

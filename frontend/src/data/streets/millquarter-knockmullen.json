@@ -81,7 +81,7 @@
       "address": "154 MILLQUARTER, KNOCKMULLEN, GOREY",
       "price": 557500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y25N4V9"
     },
     {
@@ -89,7 +89,7 @@
       "address": "77 MILLQUARTER, KNOCKMULLEN, GOREY",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y25K7W7"
     },
     {
@@ -121,7 +121,7 @@
       "address": "274b, Millquarter, knockmullen",
       "price": 238238,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "207 Millquarter, Knockmullen, Gorey",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "171 MILLQUARTER, KNOCKMULLEN, GOREY",
       "price": 440529,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y25X3X6"
     },
     {
@@ -342,6 +342,14 @@
     },
     {
       "date": "2025-07-22",
+      "address": "281 Millquarter, Knockmullen, Gorey",
+      "price": 348000,
+      "bedrooms": 5,
+      "propertyType": "semi-detached",
+      "eircode": null
+    },
+    {
+      "date": "2025-07-22",
       "address": "209 Millquarter, Knockmullen, Gorey",
       "price": 330300,
       "bedrooms": 5,
@@ -352,14 +360,6 @@
       "date": "2025-07-22",
       "address": "231 Millquarter, Knockmullen, Gorey",
       "price": 405200,
-      "bedrooms": 5,
-      "propertyType": "semi-detached",
-      "eircode": null
-    },
-    {
-      "date": "2025-07-22",
-      "address": "281 Millquarter, Knockmullen, Gorey",
-      "price": 348000,
       "bedrooms": 5,
       "propertyType": "semi-detached",
       "eircode": null
@@ -385,13 +385,21 @@
       "address": "284 Millquarter, Knockmullen, Gorey",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y25H2W9"
     },
     {
       "date": "2025-07-11",
       "address": "211 Millquarter, Knockmullen, Gorey",
       "price": 383259,
+      "bedrooms": 5,
+      "propertyType": "semi-detached",
+      "eircode": null
+    },
+    {
+      "date": "2025-07-04",
+      "address": "285 Millquarter, Knockmullen, Gorey",
+      "price": 334802,
       "bedrooms": 5,
       "propertyType": "semi-detached",
       "eircode": null
@@ -405,12 +413,12 @@
       "eircode": null
     },
     {
-      "date": "2025-07-04",
-      "address": "285 Millquarter, Knockmullen, Gorey",
-      "price": 334802,
-      "bedrooms": 5,
+      "date": "2025-07-03",
+      "address": "16 MILLQUARTER, KNOCKMULLEN, GOREY",
+      "price": 406000,
+      "bedrooms": 4,
       "propertyType": "semi-detached",
-      "eircode": null
+      "eircode": "Y25E6F3"
     },
     {
       "date": "2025-07-03",
@@ -419,14 +427,6 @@
       "bedrooms": 5,
       "propertyType": "semi-detached",
       "eircode": null
-    },
-    {
-      "date": "2025-07-03",
-      "address": "16 MILLQUARTER, KNOCKMULLEN, GOREY",
-      "price": 406000,
-      "bedrooms": 4,
-      "propertyType": "semi-detached",
-      "eircode": "Y25E6F3"
     },
     {
       "date": "2025-06-27",

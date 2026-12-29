@@ -94,7 +94,7 @@
     },
     {
       "date": "2026-09-28",
-      "address": "52 CRIEVE MOR AVENUE, CRIEVESMITH, LETTERKENNY",
+      "address": "51 CRIEVE MOR AVENUE, CRIEVESMITH, LETTERKENNY",
       "price": 360792,
       "bedrooms": 4,
       "propertyType": "semi-detached",
@@ -102,7 +102,7 @@
     },
     {
       "date": "2026-09-28",
-      "address": "51 CRIEVE MOR AVENUE, CRIEVESMITH, LETTERKENNY",
+      "address": "52 CRIEVE MOR AVENUE, CRIEVESMITH, LETTERKENNY",
       "price": 360792,
       "bedrooms": 4,
       "propertyType": "semi-detached",
@@ -417,15 +417,7 @@
       "address": "128 Crieve Mor Avenue, Crievesmith, Letterkenny",
       "price": 303524,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-12-10",
-      "address": "67 Crieve Mor Avenue, Crievesmith, Letterkenny",
-      "price": 245000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,15 +425,23 @@
       "address": "62 CRIEVE MOR AVENUE, CRIEVESMITH, LETTERKENNY",
       "price": 342000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "F92A8PE"
+    },
+    {
+      "date": "2024-12-10",
+      "address": "67 Crieve Mor Avenue, Crievesmith, Letterkenny",
+      "price": 245000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
     },
     {
       "date": "2024-12-06",
       "address": "152 Crieve Mor Avenue, CRIEVESMITH, LETTERKENNY",
       "price": 307930,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "150 Crieve Mor Avenue, CRIEVESMITH, LETTERKENNY",
       "price": 307930,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "153 Crieve Mor Avenue, Crievesmith, Letterkenny",
       "price": 277093,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "178 Crieve Mor Avenue, Crievesmith, Letterkenny",
       "price": 259067,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "F92A31N"
     }
   ],

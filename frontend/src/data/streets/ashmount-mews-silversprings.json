@@ -1,9 +1,9 @@
 {
   "slug": "ashmount-mews-silversprings",
   "stats": {
-    "count": 124,
-    "median": 162998,
-    "avg": 180690,
+    "count": 125,
+    "median": 163000,
+    "avg": 181044,
     "min": 88758,
     "max": 390000,
     "firstYear": 2011,
@@ -124,14 +124,22 @@
     },
     {
       "year": 2026,
-      "count": 4,
-      "median_price": 365000,
-      "avg_price": 353125,
-      "min_price": 292500,
+      "count": 5,
+      "median_price": 345000,
+      "avg_price": 327500,
+      "min_price": 225000,
       "max_price": 390000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-18",
+      "address": "27 ASHMOUNT MEWS, SILVERSPRINGS, CORK",
+      "price": 225000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "T23KR77"
+    },
     {
       "date": "2026-10-12",
       "address": "64 ASHMOUNT MEWS, SILVERSPRINGS, CORK",
@@ -321,7 +329,7 @@
       "address": "41 ASHMOUNT MEWS, SILVERSPRINGS, TIVOLI",
       "price": 193000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +393,7 @@
       "address": "68  ASHMOUNT MEWS, SILVERSPRINGS, TIVOLI",
       "price": 247500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -454,22 +462,6 @@
     },
     {
       "date": "2017-02-17",
-      "address": "103 Ashmount Mews, Silversprings",
-      "price": 158590,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-02-17",
-      "address": "105 Ashmount Mews, Silversprings",
-      "price": 162996,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-02-17",
       "address": "99 Ashmount Mews, Silversprings",
       "price": 158590,
       "bedrooms": null,
@@ -487,6 +479,22 @@
     {
       "date": "2017-02-17",
       "address": "100 Ashmount Mews, Silversprings",
+      "price": 162996,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2017-02-17",
+      "address": "103 Ashmount Mews, Silversprings",
+      "price": 158590,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2017-02-17",
+      "address": "105 Ashmount Mews, Silversprings",
       "price": 162996,
       "bedrooms": null,
       "propertyType": null,
@@ -523,15 +531,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2016-11-02",
-      "address": "86 Ashmount Mews, Silversprings, Tivoli",
-      "price": 155700,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 124
+  "totalTransactions": 125
 }

@@ -89,7 +89,7 @@
       "address": "11 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15R9YE"
     },
     {
@@ -97,7 +97,7 @@
       "address": "2 DEERPARK LAWN, CASTLEKNOCK, DUBLIN",
       "price": 1475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15EE9N"
     },
     {
@@ -105,7 +105,7 @@
       "address": "10 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "18 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "19 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "12 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "9 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "11 Deerpark Lawn, Castleknock, Co Dublin",
       "price": 1230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "12 DEERPARK LAWN, CASTLEKNOCK, DUBLIN 15",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

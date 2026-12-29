@@ -57,7 +57,7 @@
       "address": "40 AVOCA AVENUE, BLACKROCK, CO DUBLIN",
       "price": 909500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94W211"
     },
     {
@@ -65,7 +65,7 @@
       "address": "42 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 1335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -73,7 +73,7 @@
       "address": "38 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 1530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -81,7 +81,7 @@
       "address": "14 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 4355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "31 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 2000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "17B AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 2125000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "3 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "23 AVOCA AVE, BLACKROCK, DUBLIN",
       "price": 3400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "7 Avoca Avenue, Blackrock",
       "price": 975000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

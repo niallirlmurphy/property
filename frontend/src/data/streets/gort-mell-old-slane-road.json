@@ -1,11 +1,11 @@
 {
   "slug": "gort-mell-old-slane-road",
   "stats": {
-    "count": 157,
+    "count": 165,
     "median": 399950,
-    "avg": 401360,
+    "avg": 401991,
     "min": 233480,
-    "max": 440088,
+    "max": 440528,
     "firstYear": 2024,
     "lastYear": 2026
   },
@@ -28,14 +28,78 @@
     },
     {
       "year": 2026,
-      "count": 70,
+      "count": 78,
       "median_price": 415000,
-      "avg_price": 403531,
+      "avg_price": 404643,
       "min_price": 233480,
-      "max_price": 440088
+      "max_price": 440528
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-14",
+      "address": "258 Gort Mell, Old Slane Road, Tullyallen",
+      "price": 325991,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2026-12-14",
+      "address": "285 Gort Mell, Old Slane Road, Drogheda",
+      "price": 440528,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2026-12-11",
+      "address": "264 Gort Mell, Old Slane Road, Drogheda",
+      "price": 325991,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2026-12-10",
+      "address": "279 Gort Mell, Old Slane Road, Drogheda",
+      "price": 372247,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2026-12-04",
+      "address": "267 Gort Mell, Old Slane Road, Tullyallen",
+      "price": 374449,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2026-12-03",
+      "address": "241 Gort Mell, Old Slane Road, Drogheda",
+      "price": 378855,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2026-12-03",
+      "address": "261 Gort Mell, Old Slane Road, DROGHEDA",
+      "price": 328194,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2026-12-03",
+      "address": "263 Gort Mell, Old Slane Road, Drogheda",
+      "price": 374449,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
     {
       "date": "2026-12-03",
       "address": "259 Gort Mell, Old Slane Road, Drogheda",
@@ -49,7 +113,7 @@
       "address": "255 Gort Mell, Old Slane Road, Tullyallen",
       "price": 370044,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -81,21 +145,21 @@
       "address": "244 Gort Mell, Old Slane Road, Tullyallen",
       "price": 374449,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92NNF8"
     },
     {
       "date": "2026-10-23",
-      "address": "250 Gort Mell, Old Slane Road, Drogheda",
-      "price": 325992,
+      "address": "253 Gort Mell, Old Slane Road, Drogheda",
+      "price": 378855,
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2026-10-23",
-      "address": "253 Gort Mell, Old Slane Road, Drogheda",
-      "price": 378855,
+      "address": "250 Gort Mell, Old Slane Road, Drogheda",
+      "price": 325992,
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
@@ -113,7 +177,7 @@
       "address": "254 Gort Mell, Old Slane Road, Tullyallen",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92YHR2"
     },
     {
@@ -126,7 +190,7 @@
     },
     {
       "date": "2026-10-20",
-      "address": "252 Gort Mell, Old Slane Road, Tullyallen",
+      "address": "239 Gort Mell, Old Slane Road, Tullyallen",
       "price": 378854,
       "bedrooms": 4,
       "propertyType": "detached",
@@ -134,7 +198,7 @@
     },
     {
       "date": "2026-10-20",
-      "address": "239 Gort Mell, Old Slane Road, Tullyallen",
+      "address": "252 Gort Mell, Old Slane Road, Tullyallen",
       "price": 378854,
       "bedrooms": 4,
       "propertyType": "detached",
@@ -230,16 +294,16 @@
     },
     {
       "date": "2026-08-31",
-      "address": "88 Gort Mell, Old Slane Road, Drogheda",
-      "price": 374449,
+      "address": "152 Gort Mell, Old Slane Road, Drogheda",
+      "price": 233480,
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2026-08-31",
-      "address": "152 Gort Mell, Old Slane Road, Drogheda",
-      "price": 233480,
+      "address": "88 Gort Mell, Old Slane Road, Drogheda",
+      "price": 374449,
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
@@ -262,14 +326,6 @@
     },
     {
       "date": "2026-08-27",
-      "address": "70 Gort Mell, Old Slane Road, Tullyallen",
-      "price": 374449,
-      "bedrooms": 4,
-      "propertyType": "detached",
-      "eircode": null
-    },
-    {
-      "date": "2026-08-27",
       "address": "89 Gort Mell, Old Slane Road, Tullyallen",
       "price": 365638,
       "bedrooms": 4,
@@ -277,18 +333,18 @@
       "eircode": null
     },
     {
+      "date": "2026-08-27",
+      "address": "70 Gort Mell, Old Slane Road, Tullyallen",
+      "price": 374449,
+      "bedrooms": 4,
+      "propertyType": "detached",
+      "eircode": null
+    },
+    {
       "date": "2026-08-25",
       "address": "87 Gort Mell, Old Slane Road, Drogheda",
       "price": 374449,
       "bedrooms": 4,
-      "propertyType": "house",
-      "eircode": null
-    },
-    {
-      "date": "2026-08-24",
-      "address": "62 Gort Mell, Old Slane Road, Tullyallen",
-      "price": 374449,
-      "bedrooms": null,
       "propertyType": "house",
       "eircode": null
     },
@@ -305,6 +361,14 @@
       "address": "73 Gort Mell, Old Slane Road, Drogheda",
       "price": 323789,
       "bedrooms": 4,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2026-08-24",
+      "address": "62 Gort Mell, Old Slane Road, Tullyallen",
+      "price": 374449,
+      "bedrooms": null,
       "propertyType": "house",
       "eircode": null
     },
@@ -371,71 +435,7 @@
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
-    },
-    {
-      "date": "2026-07-14",
-      "address": "83 Gort Mell, Old Slane Road, Drogheda",
-      "price": 438326,
-      "bedrooms": 4,
-      "propertyType": "house",
-      "eircode": null
-    },
-    {
-      "date": "2026-07-13",
-      "address": "85 Gort Mell, Old Slane Road, Tullyallen",
-      "price": 361233,
-      "bedrooms": 4,
-      "propertyType": "house",
-      "eircode": null
-    },
-    {
-      "date": "2026-07-08",
-      "address": "101 Gort Mell, Old Slane Road, Drogheda",
-      "price": 370044,
-      "bedrooms": 4,
-      "propertyType": "house",
-      "eircode": null
-    },
-    {
-      "date": "2026-07-07",
-      "address": "84 Gort Mell, Old Slane Road, Tullyallen",
-      "price": 438326,
-      "bedrooms": 4,
-      "propertyType": "detached",
-      "eircode": null
-    },
-    {
-      "date": "2026-07-01",
-      "address": "86 Gort Mell, Old Slane Road, Drogheda",
-      "price": 361233,
-      "bedrooms": 4,
-      "propertyType": "terraced",
-      "eircode": null
-    },
-    {
-      "date": "2026-06-04",
-      "address": "104 Gort Mell, Old Slane Road, Tullyallen",
-      "price": 363436,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2026-05-27",
-      "address": "109 Gort Mell, Old Slane Road, Drogheda",
-      "price": 436123,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2026-05-21",
-      "address": "55 Gort Mell, Old Slane Road, Drogheda",
-      "price": 365639,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 157
+  "totalTransactions": 165
 }

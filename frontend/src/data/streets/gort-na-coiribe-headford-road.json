@@ -177,7 +177,7 @@
       "address": "174 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 2270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91N152"
     },
     {
@@ -249,7 +249,7 @@
       "address": "107 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91RKC3"
     },
     {
@@ -265,7 +265,7 @@
       "address": "13 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91DX65"
     },
     {
@@ -289,7 +289,7 @@
       "address": "68 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91K7FC"
     },
     {
@@ -305,7 +305,7 @@
       "address": "78 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 345050,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91C960"
     },
     {
@@ -329,7 +329,7 @@
       "address": "102 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91Y6EX"
     },
     {
@@ -425,7 +425,7 @@
       "address": "13 GORT NA COIRIBE, HEADFORD RD, GALWAY",
       "price": 200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91DX65"
     },
     {

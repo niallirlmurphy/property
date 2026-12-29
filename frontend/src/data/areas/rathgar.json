@@ -8,10 +8,29 @@
   "radius_km": 1.0,
   "total_count": 10,
   "median_price": 1017000.0,
-  "avg_price": 1226081,
+  "avg_price": 1227381,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 825753,
+      "sale_date": "2026-12-09",
+      "address": "8 ST ENDAS RD, TERENURE, DUBLIN 6W",
+      "county": "Dublin",
+      "eircode": "D06E951",
+      "price": 678000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.313667,
+      "longitude": -6.281353,
+      "routing_key": "D06",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 678000.0,
+      "distance_m": 555.90200989
+    },
     {
       "id": 824259,
       "sale_date": "2026-12-08",
@@ -84,7 +103,7 @@
       "longitude": -6.273753,
       "routing_key": "D06",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 2300000.0,
       "distance_m": 602.29847826
     },
@@ -182,25 +201,6 @@
       "property_type": "apartment",
       "price_incl_vat": 575000.0,
       "distance_m": 64.70260632
-    },
-    {
-      "id": 821911,
-      "sale_date": "2026-11-26",
-      "address": "5 GARVILLE MEWS, RATHGAR RD, RATHGAR DUBLIN 6",
-      "county": "Dublin",
-      "eircode": "D06W957",
-      "price": 665000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.314979,
-      "longitude": -6.272513,
-      "routing_key": "D06",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 665000.0,
-      "distance_m": 232.6489159
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 153,
+      "count": 155,
       "median_price": 1017000.0,
-      "avg_price": 1259345.0,
+      "avg_price": 1254889.0,
       "min_price": 15000.0,
       "max_price": 4500000.0
     }

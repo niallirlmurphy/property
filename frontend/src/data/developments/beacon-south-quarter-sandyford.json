@@ -1,15 +1,15 @@
 {
   "slug": "beacon-south-quarter-sandyford",
   "stats": {
-    "count": 601,
+    "count": 602,
     "median": 327479,
-    "avg": 322102,
+    "avg": 322206,
     "min": 95000,
     "max": 1405000,
     "firstYear": 2010,
     "lastYear": 2026,
-    "recentMedian": 421000,
-    "recentCount": 59
+    "recentMedian": 425000,
+    "recentCount": 57
   },
   "trends": [
     {
@@ -134,9 +134,9 @@
     },
     {
       "year": 2026,
-      "count": 20,
-      "median_price": 441175,
-      "avg_price": 431742,
+      "count": 21,
+      "median_price": 440350,
+      "avg_price": 429517,
       "min_price": 232500,
       "max_price": 604000
     }
@@ -158,15 +158,15 @@
   "types": [
     {
       "type": "Apartment",
-      "count": 468,
+      "count": 598,
       "median": 327479,
-      "avg": 321865
+      "avg": 322524
     }
   ],
   "development": {
     "firstSaleYear": 2010,
     "newHomeSales": 279,
-    "resales": 322,
+    "resales": 323,
     "bedroomsKnown": 51
   },
   "bulkSales": [
@@ -265,11 +265,19 @@
   },
   "transactions": [
     {
+      "date": "2026-12-11",
+      "address": "APT 307 CUBES 3, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
+      "price": 385000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": false
+    },
+    {
       "date": "2026-11-24",
       "address": "106 THE EDGES 3, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
       "price": 544000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -349,7 +357,7 @@
       "address": "APARTMENT 107, THE CUBES 2, BEACON SOUTH QUARTER",
       "price": 452000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -357,7 +365,7 @@
       "address": "APT 400 CUBES 3, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
       "price": 356000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -541,7 +549,7 @@
       "address": "509 THE EDGES TWO, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -557,7 +565,7 @@
       "address": "403 THE EDGES, BEACON SOUTH QUARTER, SANDYFORD",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -629,7 +637,7 @@
       "address": "109 CUBES 1, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -655,15 +663,7 @@
       "bedrooms": 2,
       "propertyType": "apartment",
       "newHome": false
-    },
-    {
-      "date": "2025-04-14",
-      "address": "602 THE CUBES 6, BEACON SOUTH QUARTER, SANDYFORD DUBLIN 18",
-      "price": 430000,
-      "bedrooms": 2,
-      "propertyType": "apartment",
-      "newHome": false
     }
   ],
-  "totalTransactions": 601
+  "totalTransactions": 602
 }

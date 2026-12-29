@@ -81,7 +81,7 @@
       "address": "5 The Avenue, Marianella, Rathgar",
       "price": 1321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "1 The Avenue, Marianella, Rathgar",
       "price": 1286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "8 THE AVENUE, MARIANELLA, RATHGAR",
       "price": 1480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "4 The Avenue, Marianella, Rathgar",
       "price": 1321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "11 The Avenue, Marianella, Rathgar",
       "price": 1382604,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "2 THE AVENUE, MARIANELLA, ORWELL ROAD",
       "price": 1409692,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "9 The Avenue, Marianella, Rathgar",
       "price": 1382604,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "3 The Avenue, Marianella, Rathgar",
       "price": 1321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "7 The Avenue, Marianella, Orwell Road",
       "price": 1321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "8 The Avenue, Marianella, Rathgar",
       "price": 1321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "12 The Avenue, Marianella, Rathgar",
       "price": 1387665,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

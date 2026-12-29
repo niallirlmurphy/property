@@ -193,7 +193,7 @@
       "address": "22 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94YE81"
     },
     {
@@ -217,7 +217,7 @@
       "address": "34 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94A6K2"
     },
     {
@@ -241,7 +241,7 @@
       "address": "2 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94VW59"
     },
     {
@@ -265,7 +265,7 @@
       "address": "52 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94K4V8"
     },
     {
@@ -289,7 +289,7 @@
       "address": "28 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94Y159"
     },
     {
@@ -297,7 +297,7 @@
       "address": "55 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94X88D"
     },
     {
@@ -337,7 +337,7 @@
       "address": "35 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "42 THE STRAND, OCALLAGHAN STRAND, LIMERICK",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

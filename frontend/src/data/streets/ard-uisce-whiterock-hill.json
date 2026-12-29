@@ -1,9 +1,9 @@
 {
   "slug": "ard-uisce-whiterock-hill",
   "stats": {
-    "count": 196,
-    "median": 289712,
-    "avg": 263385,
+    "count": 197,
+    "median": 289999,
+    "avg": 263698,
     "min": 105000,
     "max": 365000,
     "firstYear": 2010,
@@ -140,9 +140,9 @@
     },
     {
       "year": 2026,
-      "count": 25,
+      "count": 26,
       "median_price": 335000,
-      "avg_price": 335546,
+      "avg_price": 335140,
       "min_price": 274000,
       "max_price": 365000
     }
@@ -153,7 +153,7 @@
       "address": "341 ARD UISCE, WHITEROCK HILL, WEXFORD",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35DK8P"
     },
     {
@@ -161,7 +161,7 @@
       "address": "388 ARD UISCE, WHITEROCK HILL, WEXFORD",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "387 Ard Uisce, WHITEROCK HILL, Wexford",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,15 +177,23 @@
       "address": "337 ARD ÚISCE, WHITEROCK HILL, WEXFORD TOWN",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35Y49R"
+    },
+    {
+      "date": "2026-11-11",
+      "address": "390 Ard Uisce, Whiterock Hill",
+      "price": 286343,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
     },
     {
       "date": "2026-10-30",
       "address": "389 Ard Uisce, Whiterock Hill, Wexford",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35EC2X"
     },
     {
@@ -193,7 +201,7 @@
       "address": "392 Ard Uisce, Whiterock Hill, Wexford",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35YEX8"
     },
     {
@@ -230,18 +238,18 @@
     },
     {
       "date": "2026-07-02",
-      "address": "398 Ard Uisce, Whiterock Hill, Wexford",
+      "address": "397 Ard Uisce, Whiterock Hill, Wexford",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2026-07-02",
-      "address": "397 Ard Uisce, Whiterock Hill, Wexford",
+      "address": "398 Ard Uisce, Whiterock Hill, Wexford",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +305,7 @@
       "address": "478 Ard Uisce, Whiterock Hill, Wexford",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35EP4F"
     },
     {
@@ -449,7 +457,7 @@
       "address": "406 Ard Uisce, Whiterock Hill",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35AX6X"
     },
     {
@@ -457,7 +465,7 @@
       "address": "419 Ard Uisce, Whiterock Hill",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35A03R"
     },
     {
@@ -489,7 +497,7 @@
       "address": "404 Ard Uisce, Whiterock Hill",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35K44V"
     },
     {
@@ -513,7 +521,7 @@
       "address": "472 Ard Uisce, Whiterock Hill, Wexford",
       "price": 273128,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "Y35Y9WT"
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": "semi-detached",
       "eircode": null
-    },
-    {
-      "date": "2025-01-29",
-      "address": "471 Ard Uisce, Whiterock Hill, Wexford",
-      "price": 273128,
-      "bedrooms": null,
-      "propertyType": "semi-detached",
-      "eircode": null
     }
   ],
-  "totalTransactions": 196
+  "totalTransactions": 197
 }

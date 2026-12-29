@@ -201,7 +201,7 @@
       "address": "217 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V942E24"
     },
     {
@@ -209,7 +209,7 @@
       "address": "198 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V9471X9"
     },
     {
@@ -225,7 +225,7 @@
       "address": "115 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94HRR0"
     },
     {
@@ -233,15 +233,7 @@
       "address": "106 KYLEMORE, Schoolhouse Road, Castletroy",
       "price": 422907,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-12-10",
-      "address": "13 KYLEMORE, Schoolhouse Road, Castletroy",
-      "price": 453745,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +241,7 @@
       "address": "18 Kylemore, Schoolhouse Road, Castletroy",
       "price": 537445,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +249,7 @@
       "address": "197 Kylemore, Schoolhouse Road, Castletroy",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +257,15 @@
       "address": "214 Kylemore, Schoolhouse Road, Castletroy",
       "price": 436123,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-12-10",
+      "address": "13 KYLEMORE, Schoolhouse Road, Castletroy",
+      "price": 453745,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "11 Kylemore, Schoolhouse Road, Castletroy",
       "price": 544581,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "12 Kylemore, Schoolhouse Road, Castletroy",
       "price": 544581,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "41 KYLEMORE, SCHOOLHOUSE RD, CASTLETROY",
       "price": 610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94D77P"
     },
     {
@@ -297,7 +297,7 @@
       "address": "208 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 407000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V9426F5"
     },
     {
@@ -305,7 +305,7 @@
       "address": "232 KYLEMORE, SCHOOLHOUSE ROAD, Castletroy",
       "price": 375771,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "230 KYLEMORE, SCHOOLHOUSE ROAD, Castletroy",
       "price": 492511,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "251 Kylemore, Schoolhouse Road, Castletroy",
       "price": 425639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "15 Kylemore, Schoolhouse Road, Limerick",
       "price": 386784,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "260 Kylemore, Schoolhouse Road, Castletroy",
       "price": 390396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "16 Kylemore, Schoolhouse Road, Castletroy",
       "price": 393920,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "270 Kylemore, Schoolhouse Road, Castletroy",
       "price": 411542,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "258 Kylemore, Schoolhouse Road, Castletroy",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "264 Kylemore, Schoolhouse Road, Castletroy",
       "price": 383259,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "267 Kylemore, Schoolhouse Road, Castletroy",
       "price": 459000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "273 Kylemore, Schoolhouse Road, Castletroy",
       "price": 383259,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "276 Kylemore, Schoolhouse Road, Castletroy",
       "price": 328722,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "274 Kylemore, Schoolhouse Road, Castletroy",
       "price": 342731,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "271 Kylemore, Schoolhouse Road, Castletroy",
       "price": 404405,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "275 Kylemore, Schoolhouse Road, Castletroy",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "277 Kylemore, Schoolhouse Road, Limerick County",
       "price": 342731,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "282 Kylemore, Schoolhouse Road, Castletroy",
       "price": 321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "257 Kylemore, Schoolhouse Road, Castletroy",
       "price": 342760,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "283 Kylemore, Schoolhouse Road, Castletroy",
       "price": 349868,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "281 Kylemore, Schoolhouse Road, Castletroy",
       "price": 316260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "38 KYLEMORE, SCHOOLHOUSE RD, CASTLETROY",
       "price": 423500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94VYK5"
     },
     {
@@ -481,7 +481,7 @@
       "address": "280 Kylemore, Schoolhouse Road, Castletroy",
       "price": 342731,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "123 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94YDT0"
     },
     {
@@ -497,7 +497,7 @@
       "address": "255 Kylemore, Schoolhouse Road, Monaleen",
       "price": 333128,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "256 KYLEMORE, SCHOOLHOUSE ROAD, CASTLETROY",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "252 Kylemore, Schoolhouse Road",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "253 Kylemore, Schoolhouse Road, Monaleen",
       "price": 337778,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "158 KYLEMORE, SCHOOLHOUSE ROAD, MONALEEN",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "66 KYLEMORE, SCHOOLHOUSE RD, CASTLETROY",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

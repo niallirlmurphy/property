@@ -1,9 +1,9 @@
 {
   "slug": "ivy-court-beaumont-woods",
   "stats": {
-    "count": 103,
-    "median": 265000,
-    "avg": 262868,
+    "count": 105,
+    "median": 265500,
+    "avg": 265833,
     "min": 75000,
     "max": 490000,
     "firstYear": 2010,
@@ -132,20 +132,36 @@
     },
     {
       "year": 2026,
-      "count": 10,
-      "median_price": 392500,
-      "avg_price": 369500,
+      "count": 12,
+      "median_price": 396000,
+      "avg_price": 377667,
       "min_price": 265000,
       "max_price": 490000
     }
   ],
   "transactions": [
     {
+      "date": "2026-12-14",
+      "address": "43 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
+      "price": 445000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D09K7C6"
+    },
+    {
+      "date": "2026-12-14",
+      "address": "88 IVY COURT, BEAUMONT WOODS, BEAUMONT DUBLIN 9",
+      "price": 392000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D09DF86"
+    },
+    {
       "date": "2026-11-24",
       "address": "160 IVY COURT, BEAUMONT WOODS, DUBLIN 5",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09KP48"
     },
     {
@@ -297,7 +313,7 @@
       "address": "147 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
       "price": 241000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09HP68"
     },
     {
@@ -321,7 +337,7 @@
       "address": "165 IVY COURT, BEAUMONT WOODS, BEAUMONT",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09T621"
     },
     {
@@ -361,7 +377,7 @@
       "address": "132 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09VF43"
     },
     {
@@ -369,7 +385,7 @@
       "address": "129 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
       "price": 265500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09WP98"
     },
     {
@@ -401,7 +417,7 @@
       "address": "122 IVY COURT, BEAUMONT WOODS, BEAUMONT DUBLIN 9",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09RF30"
     },
     {
@@ -441,7 +457,7 @@
       "address": "155 IVY COURT, BEAUMONT WOODS, BEAUMONT DUBLIN 9",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09DH26"
     },
     {
@@ -465,7 +481,7 @@
       "address": "122 IVY COURT, BEAUMONT WOODS, BEAUMONT DUBLIN 9",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09RF30"
     },
     {
@@ -473,7 +489,7 @@
       "address": "134 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
       "price": 336000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D09EC42"
     },
     {
@@ -481,7 +497,7 @@
       "address": "133 IVY COURT, BEAUMONT WOODS, DUBLIN 9",
       "price": 338000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -523,23 +539,7 @@
       "bedrooms": 2,
       "propertyType": "terraced",
       "eircode": "D09EA09"
-    },
-    {
-      "date": "2020-02-12",
-      "address": "81 IVY COURT, BEAUMONT WOODS, BEAUMONT",
-      "price": 208000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-01-17",
-      "address": "44 IVY COURT, BEAUMONT WOODS, BEAUMONT DUBLIN 9",
-      "price": 294750,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 103
+  "totalTransactions": 105
 }

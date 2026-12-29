@@ -153,7 +153,7 @@
       "address": "188 CLONMORE, BALLYVINITER, MALLOW",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51W1CC"
     },
     {
@@ -169,7 +169,7 @@
       "address": "108 CLONMORE, BALLYVINITER, MALLOW",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51H7XD"
     },
     {
@@ -225,7 +225,7 @@
       "address": "147 CLONMORE, BALLYVINITER, MALLOW",
       "price": 320050,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51WT1D"
     },
     {
@@ -241,7 +241,7 @@
       "address": "146 CLONMORE, BALLYVINITER, MALLOW",
       "price": 320050,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51Y038"
     },
     {
@@ -257,7 +257,7 @@
       "address": "148 CLONMORE, BALLYVINITER, MALLOW",
       "price": 325991,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51X52X"
     },
     {
@@ -265,7 +265,7 @@
       "address": "180 CLONMORE, BALLYVINITER, MALLOW",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51TKF5"
     },
     {
@@ -273,7 +273,7 @@
       "address": "183 CLONMORE, BALLYVINITER, MALLOW",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "58 CLONMORE, BALLYVINITER, MALLOW",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51Y47N"
     },
     {
@@ -297,7 +297,7 @@
       "address": "74 CLONMORE, BALLYVINITER, MALLOW",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51HRF1"
     },
     {
@@ -305,7 +305,7 @@
       "address": "103 Clonmore, Ballyviniter, Mallow",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "106  Clonmore, Ballyviniter, Mallow",
       "price": 321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "155 Clonmore, Ballyviniter, Mallow",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "168 Clonmore, Ballyviniter, Mallow",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "104 CLONMORE, BALLYVINITER, MALLOW",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "178 Clonmore, Ballyviniter, Mallow",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "111 Clonmore, Ballyviniter, Mallow",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "194 Clonmore, Ballyviniter, Mallow",
       "price": 321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "163 Clonmore, Ballyviniter, Mallow",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "105 Clonmore, Ballyviniter, Mallow",
       "price": 321585,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -390,10 +390,10 @@
     },
     {
       "date": "2023-12-15",
-      "address": "131 Clonmore, Ballyviniter, Mallow",
-      "price": 312775,
-      "bedrooms": 4,
-      "propertyType": "semi-detached",
+      "address": "109 Clonmore, Ballyviniter, Mallow",
+      "price": 300226,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,13 +401,21 @@
       "address": "125 Clonmore, Ballyviniter, Mallow",
       "price": 300226,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P15KV4Y"
     },
     {
       "date": "2023-12-15",
       "address": "126 Clonmore, Ballyviniter, Mallow",
       "price": 300226,
+      "bedrooms": 4,
+      "propertyType": "semi-detached",
+      "eircode": null
+    },
+    {
+      "date": "2023-12-15",
+      "address": "131 Clonmore, Ballyviniter, Mallow",
+      "price": 312775,
       "bedrooms": 4,
       "propertyType": "semi-detached",
       "eircode": null
@@ -430,10 +438,18 @@
     },
     {
       "date": "2023-12-15",
+      "address": "146 Clonmore, Ballyviniter, Mallow",
+      "price": 312775,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "P51Y038"
+    },
+    {
+      "date": "2023-12-15",
       "address": "147 Clonmore, Ballyviniter, Mallow",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51WT1D"
     },
     {
@@ -441,16 +457,8 @@
       "address": "148 Clonmore, Ballyviniter, Mallow",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P51X52X"
-    },
-    {
-      "date": "2023-12-15",
-      "address": "188 Clonmore, Ballyviniter, Mallow",
-      "price": 312775,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "P51W1CC"
     },
     {
       "date": "2023-12-15",
@@ -462,19 +470,35 @@
     },
     {
       "date": "2023-12-15",
+      "address": "182 Clonmore, Ballyviniter, Mallow",
+      "price": 300226,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "P51XDT8"
+    },
+    {
+      "date": "2023-12-15",
       "address": "183 Clonmore, Ballyviniter, Mallow",
       "price": 300226,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2023-12-15",
-      "address": "182 Clonmore, Ballyviniter, Mallow",
-      "price": 300226,
+      "address": "184 Clonmore, Ballyviniter, Mallow",
+      "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": "P51XDT8"
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2023-12-15",
+      "address": "185 Clonmore, Ballyviniter, Mallow",
+      "price": 312775,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
     },
     {
       "date": "2023-12-15",
@@ -486,34 +510,18 @@
     },
     {
       "date": "2023-12-15",
-      "address": "184 Clonmore, Ballyviniter, Mallow",
+      "address": "188 Clonmore, Ballyviniter, Mallow",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-12-15",
-      "address": "185 Clonmore, Ballyviniter, Mallow",
-      "price": 312775,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-12-15",
-      "address": "109 Clonmore, Ballyviniter, Mallow",
-      "price": 300226,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
+      "propertyType": "house",
+      "eircode": "P51W1CC"
     },
     {
       "date": "2023-12-15",
       "address": "149 Clonmore, Ballyviniter, Mallow",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,15 +529,7 @@
       "address": "187 Clonmore, Ballyviniter, Mallow",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-12-15",
-      "address": "189 Clonmore, Ballyviniter, Mallow",
-      "price": 312775,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

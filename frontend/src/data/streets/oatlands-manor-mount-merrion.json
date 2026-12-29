@@ -49,7 +49,7 @@
       "address": "7 Oatlands Manor, Mount Merrion",
       "price": 1255507,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -81,7 +81,7 @@
       "address": "3 Oatlands Manor, Mount Merrion, County Dublin",
       "price": 1128318,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "1 OATLANDS MANOR, MOUNT MERRION",
       "price": 1123348,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

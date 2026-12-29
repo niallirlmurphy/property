@@ -12,7 +12,7 @@
 import type { LoaderFunctionArgs } from "react-router-dom";
 import { AREAS, COUNTIES, areaFromSlug, countySlug } from "./areas";
 import type {
-  AreaSummary, CountySummary, CsoRegion, CsoRollingFigures, CsoSlice, DevelopmentData, EircodePageData, StreetData, TrendPoint,
+  AreaSummary, CensusFigures, CensusHomes, CountySummary, CsoRegion, CsoRollingFigures, CsoSlice, DevelopmentData, EircodePageData, StreetData, TrendPoint,
 } from "./types";
 import type { DevelopmentConfig } from "./developmentRegistry";
 import type { StreetConfig } from "./streetRegistry";
@@ -72,6 +72,17 @@ function csoCounty(slug: string) {
   });
 }
 
+// Census 2022 age of homes / heating (data/census.json, scripts/generate_census_data.py).
+interface CensusFile {
+  source: string; source_url: string; national: CensusFigures;
+  areas: Record<string, CensusFigures>; routing_keys: Record<string, CensusFigures>; counties: Record<string, CensusFigures>;
+}
+async function census(kind: "areas" | "routing_keys" | "counties", key: string): Promise<CensusHomes | undefined> {
+  const c = (await import("./data/census.json")).default as unknown as CensusFile;
+  const place = c[kind][key];
+  return place ? { place, national: c.national, source: c.source, source_url: c.source_url } : undefined;
+}
+
 async function read<T>(load: (() => Promise<{ default: T }>) | undefined | null | false): Promise<T | null> {
   return load ? (await load()).default : null;
 }
@@ -85,6 +96,7 @@ export async function areaLoader({ params }: LoaderFunctionArgs): Promise<AreaSu
   return {
     ...data,
     cso: await csoRoutingKeys(config.routing_keys ?? []),
+    census: await census("areas", config.slug),
     county_trends: county?.trends,
     nearby: await nearestAreas(config.slug, data.center),
   };
@@ -109,20 +121,20 @@ async function nearestAreas(slug: string, center: { lat: number; lon: number }, 
 export async function countyLoader({ params }: LoaderFunctionArgs): Promise<CountySummary | null> {
   if (!import.meta.env.SSR) return null;
   const data = await read(COUNTY_DATA[`./data/counties/${params.slug ?? ""}.json`]);
-  return data ? { ...data, cso: await csoCounty(params.slug ?? "") } : data;
+  return data ? { ...data, cso: await csoCounty(params.slug ?? ""), census: await census("counties", params.slug ?? "") } : data;
 }
 
 // /county/dublin has its own page (no PPR summary), just the CSO figures.
-export async function dublinCountyLoader(): Promise<{ cso: CsoSlice } | null> {
+export async function dublinCountyLoader(): Promise<{ cso: CsoSlice; census?: CensusHomes } | null> {
   if (!import.meta.env.SSR) return null;
-  return { cso: await csoCounty("dublin") };
+  return { cso: await csoCounty("dublin"), census: await census("counties", "dublin") };
 }
 
 export async function eircodeLoader({ params }: LoaderFunctionArgs): Promise<EircodePageData | null> {
   if (!import.meta.env.SSR) return null;
   const code = (params.code ?? "").toUpperCase();
   const data = await read(EIRCODE_DATA[`./data/eircodes/${code}.json`]);
-  return data ? { ...data, cso: await csoRoutingKeys([code]) } : data;
+  return data ? { ...data, cso: await csoRoutingKeys([code]), census: await census("routing_keys", code) } : data;
 }
 
 export interface StreetPageData {

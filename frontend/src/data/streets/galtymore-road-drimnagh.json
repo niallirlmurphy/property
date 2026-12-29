@@ -1,9 +1,9 @@
 {
   "slug": "galtymore-road-drimnagh",
   "stats": {
-    "count": 133,
-    "median": 290000,
-    "avg": 286145,
+    "count": 134,
+    "median": 292000,
+    "avg": 287629,
     "min": 58500,
     "max": 690000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 13,
+      "count": 14,
       "median_price": 435000,
-      "avg_price": 444808,
+      "avg_price": 447679,
       "min_price": 355000,
       "max_price": 690000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-15",
+      "address": "466 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
+      "price": 485000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D12T288"
+    },
     {
       "date": "2026-10-21",
       "address": "230 GALTYMORE ROAD, DRIMNAGH, DUBLIN 12",
@@ -217,7 +225,7 @@
       "address": "103 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y320"
     },
     {
@@ -337,7 +345,7 @@
       "address": "114 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12KR88"
     },
     {
@@ -345,7 +353,7 @@
       "address": "56 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 461000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12A314"
     },
     {
@@ -353,7 +361,7 @@
       "address": "200 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DH72"
     },
     {
@@ -361,7 +369,7 @@
       "address": "53 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E448"
     },
     {
@@ -369,7 +377,7 @@
       "address": "59 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12RY67"
     },
     {
@@ -377,7 +385,7 @@
       "address": "254 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12NY89"
     },
     {
@@ -385,7 +393,7 @@
       "address": "498 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12H527"
     },
     {
@@ -393,7 +401,7 @@
       "address": "158 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 490000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12YW81"
     },
     {
@@ -401,7 +409,7 @@
       "address": "397 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 408000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DF83"
     },
     {
@@ -409,7 +417,7 @@
       "address": "159 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 349000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12XC96"
     },
     {
@@ -417,7 +425,7 @@
       "address": "281 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y895"
     },
     {
@@ -425,7 +433,7 @@
       "address": "92 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 387000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y684"
     },
     {
@@ -433,7 +441,7 @@
       "address": "155 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12K251"
     },
     {
@@ -441,7 +449,7 @@
       "address": "122 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y434"
     },
     {
@@ -449,7 +457,7 @@
       "address": "24 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 327000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12K308"
     },
     {
@@ -457,7 +465,7 @@
       "address": "7 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12RK72"
     },
     {
@@ -465,7 +473,7 @@
       "address": "310 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 318000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P663"
     },
     {
@@ -473,7 +481,7 @@
       "address": "58 GALTYMORE RD, DRIMINAGH, DUBLIN 12",
       "price": 404000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12XR70"
     },
     {
@@ -481,7 +489,7 @@
       "address": "78 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 302000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12KF97"
     },
     {
@@ -489,7 +497,7 @@
       "address": "280 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12XF85"
     },
     {
@@ -497,7 +505,7 @@
       "address": "380 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 266000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12VY58"
     },
     {
@@ -513,7 +521,7 @@
       "address": "260 GALTYMORE RD, DRIMNAGH, DUBLIN CITY",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12V573"
     },
     {
@@ -521,7 +529,7 @@
       "address": "422 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12HW82"
     },
     {
@@ -529,7 +537,7 @@
       "address": "13 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12HK79"
     },
     {
@@ -537,17 +545,9 @@
       "address": "386 GALTYMORE ROAD, DRIMNAGH, DUBLIN 12",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12YY17"
-    },
-    {
-      "date": "2022-08-04",
-      "address": "34 GALTYMORE RD, DRIMNAGH, DUBLIN 12",
-      "price": 385000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D12CD71"
     }
   ],
-  "totalTransactions": 133
+  "totalTransactions": 134
 }

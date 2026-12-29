@@ -113,7 +113,7 @@
       "address": "8 ALBERT RD LOWER, SANDYCOVE, DUBLIN",
       "price": 1230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96K8N3"
     },
     {
@@ -129,7 +129,7 @@
       "address": "53 ALBERT RD LOWER, SANDYCOVE, DUBLIN",
       "price": 765000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "28 ALBERT ROAD LOWER, SANDYCOVE, COUNTY DUBLIN",
       "price": 1285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "28 ALBERT RD LOWER, SANDYCOVE, DUBLIN",
       "price": 1325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "58b albert road lower, sandycove",
       "price": 493000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

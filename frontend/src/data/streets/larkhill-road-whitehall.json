@@ -1,9 +1,9 @@
 {
   "slug": "larkhill-road-whitehall",
   "stats": {
-    "count": 102,
+    "count": 103,
     "median": 322000,
-    "avg": 314777,
+    "avg": 315964,
     "min": 77500,
     "max": 556000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 390000,
-      "avg_price": 417667,
+      "count": 4,
+      "median_price": 413500,
+      "avg_price": 422500,
       "min_price": 375000,
       "max_price": 488000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-07",
+      "address": "19 LARKHILL RD, WHITEHALL, DUBLIN 9",
+      "price": 437000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D09XC58"
+    },
     {
       "date": "2026-06-10",
       "address": "93 LARKHILL RD, WHITEHALL, DUBLIN 9",
@@ -161,7 +169,7 @@
       "address": "170 LARKHILL ROAD, WHITEHALL, DUBLIN 9",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09V970"
     },
     {
@@ -241,7 +249,7 @@
       "address": "74 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09XF20"
     },
     {
@@ -281,7 +289,7 @@
       "address": "50 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09VY13"
     },
     {
@@ -289,7 +297,7 @@
       "address": "268 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09DH02"
     },
     {
@@ -297,7 +305,7 @@
       "address": "91 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 398000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09X091"
     },
     {
@@ -305,7 +313,7 @@
       "address": "105 LARKHILL RD, WHITEHALL, DUBLIN",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09P448"
     },
     {
@@ -313,7 +321,7 @@
       "address": "106 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09DE44"
     },
     {
@@ -321,7 +329,7 @@
       "address": "103 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 378000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y189"
     },
     {
@@ -329,7 +337,7 @@
       "address": "42 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 339250,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09RY24"
     },
     {
@@ -337,7 +345,7 @@
       "address": "49 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 312000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09F795"
     },
     {
@@ -345,7 +353,7 @@
       "address": "55 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 342000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09FE80"
     },
     {
@@ -353,7 +361,7 @@
       "address": "53 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09WD26"
     },
     {
@@ -361,7 +369,7 @@
       "address": "243 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 367000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09R205"
     },
     {
@@ -369,7 +377,7 @@
       "address": "248 LARKHILL ROAD, WHITEHALL, DUBLIN 9",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09HR26"
     },
     {
@@ -377,7 +385,7 @@
       "address": "234 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09W227"
     },
     {
@@ -385,7 +393,7 @@
       "address": "133 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09A312"
     },
     {
@@ -393,7 +401,7 @@
       "address": "167 LARKHILL ROAD, WHITEHALL, DUBLIN 9",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09VN84"
     },
     {
@@ -401,7 +409,7 @@
       "address": "260 LARKHILL RD, WHITEHALL, DUBLIN CITY",
       "price": 390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09PR88"
     },
     {
@@ -409,7 +417,7 @@
       "address": "173 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 378000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09XY23"
     },
     {
@@ -417,7 +425,7 @@
       "address": "10 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09NA07"
     },
     {
@@ -425,7 +433,7 @@
       "address": "227 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 322000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09A527"
     },
     {
@@ -441,7 +449,7 @@
       "address": "109 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09YH58"
     },
     {
@@ -449,7 +457,7 @@
       "address": "149 LARKHILL RD, WHITEHALL, DUBLIN",
       "price": 323000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09WP68"
     },
     {
@@ -457,7 +465,7 @@
       "address": "153 LARKHILL ROAD, WHITEHALL, DUBLIN 9",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09A211"
     },
     {
@@ -465,7 +473,7 @@
       "address": "56 LARKHILL RD, WHITEHALL, DUBLIN 11",
       "price": 341500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09XV05"
     },
     {
@@ -473,7 +481,7 @@
       "address": "100 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y893"
     },
     {
@@ -481,7 +489,7 @@
       "address": "68 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N763"
     },
     {
@@ -489,7 +497,7 @@
       "address": "187 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 298500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y9E2"
     },
     {
@@ -497,7 +505,7 @@
       "address": "115 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 332000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09TC59"
     },
     {
@@ -505,7 +513,7 @@
       "address": "266 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 337000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09FW26"
     },
     {
@@ -513,7 +521,7 @@
       "address": "83 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09FF24"
     },
     {
@@ -529,7 +537,7 @@
       "address": "52 LARKHILL RD, WHITEHALL, DUBLIN 9",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09X942"
     },
     {
@@ -537,17 +545,9 @@
       "address": "111 LARKHILL RD, WHITEHALL, DUBLIN",
       "price": 556000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09VY62"
-    },
-    {
-      "date": "2021-08-18",
-      "address": "225 LARKHILL RD, WHITEHALL, DUBLIN 9",
-      "price": 370000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D09CX93"
     }
   ],
-  "totalTransactions": 102
+  "totalTransactions": 103
 }

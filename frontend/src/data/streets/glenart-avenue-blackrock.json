@@ -97,7 +97,7 @@
       "address": "2 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 1640000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94X6E4"
     },
     {
@@ -121,7 +121,7 @@
       "address": "1 GLENART AVENUE, BLACKROCK, CO DUBLIN",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94C6A2"
     },
     {
@@ -129,7 +129,7 @@
       "address": "3 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 1525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "24 Glenart Avenue, Blackrock",
       "price": 1894273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "20 Glenart Avenue, Blackrock",
       "price": 1806168,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "22 glenart avenue, blackrock",
       "price": 2050000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "17 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 1382500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "6 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 1900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "4 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 2026432,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "10 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 915000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "4 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 805000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "31 GLENART AVE, BLACKROCK, DUBLIN",
       "price": 2150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "12 Glenart Avenue, Blackrock, Dun Laoghaire",
       "price": 625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "27 Glenart Avenue, Blackrock",
       "price": 1025000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -1,9 +1,9 @@
 {
   "slug": "kildare-road-crumlin",
   "stats": {
-    "count": 162,
+    "count": 163,
     "median": 275000,
-    "avg": 270617,
+    "avg": 271625,
     "min": 70000,
     "max": 530000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 12,
-      "median_price": 440000,
-      "avg_price": 417375,
+      "count": 13,
+      "median_price": 435000,
+      "avg_price": 418731,
       "min_price": 250000,
       "max_price": 530000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-02",
+      "address": "231 KILDARE ROAD, CRUMLIN, DUBLIN 12",
+      "price": 435000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D12V6Y7"
+    },
     {
       "date": "2026-09-17",
       "address": "372 KILDARE RD, CRUMLIN, DUBLIN 12",
@@ -225,7 +233,7 @@
       "address": "203 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12T8X6"
     },
     {
@@ -273,7 +281,7 @@
       "address": "334A KILDARE ROAD, CRUMLIN, DUBLIN 12",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E2V9"
     },
     {
@@ -313,7 +321,7 @@
       "address": "310 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12X9F8"
     },
     {
@@ -321,7 +329,7 @@
       "address": "385 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 400000,
       "bedrooms": 2,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12X0P4"
     },
     {
@@ -337,7 +345,7 @@
       "address": "55 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C6P8"
     },
     {
@@ -345,7 +353,7 @@
       "address": "107 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 321000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P5N0"
     },
     {
@@ -353,7 +361,7 @@
       "address": "145 KILDARE ROAD, CRUMLIN, DUBLIN 12",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P6P3"
     },
     {
@@ -361,7 +369,7 @@
       "address": "220 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DRN3"
     },
     {
@@ -369,7 +377,7 @@
       "address": "191 KILDARE RD, CRUMLIN, DUBLIN",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12X6Y2"
     },
     {
@@ -377,7 +385,7 @@
       "address": "54 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12H7XC"
     },
     {
@@ -385,7 +393,7 @@
       "address": "258 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12H2W5"
     },
     {
@@ -393,7 +401,7 @@
       "address": "309 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y7W4"
     },
     {
@@ -401,7 +409,7 @@
       "address": "147 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E7P2"
     },
     {
@@ -409,7 +417,7 @@
       "address": "93 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12H5K6"
     },
     {
@@ -417,7 +425,7 @@
       "address": "9A KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 327000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12VW80"
     },
     {
@@ -425,7 +433,7 @@
       "address": "300 KILDARE ROAD, CRUMLIN, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12FC2P"
     },
     {
@@ -433,7 +441,7 @@
       "address": "17 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 241000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12W5P1"
     },
     {
@@ -441,7 +449,7 @@
       "address": "3 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 392501,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12W8H1"
     },
     {
@@ -449,7 +457,7 @@
       "address": "85 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12R7F6"
     },
     {
@@ -457,7 +465,7 @@
       "address": "90 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E4C6"
     },
     {
@@ -465,7 +473,7 @@
       "address": "158 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12NA7N"
     },
     {
@@ -473,7 +481,7 @@
       "address": "9 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12YK4K"
     },
     {
@@ -481,7 +489,7 @@
       "address": "11 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P8Y4"
     },
     {
@@ -489,7 +497,7 @@
       "address": "380 KILDARE RD, CRUMLIN, DUBLIN",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12X6V3"
     },
     {
@@ -497,7 +505,7 @@
       "address": "95 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 338000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y5V2"
     },
     {
@@ -505,7 +513,7 @@
       "address": "115 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y7P8"
     },
     {
@@ -513,7 +521,7 @@
       "address": "1 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C8W2"
     },
     {
@@ -521,7 +529,7 @@
       "address": "165 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12W1X2"
     },
     {
@@ -529,7 +537,7 @@
       "address": "374 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 301000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12H2YD"
     },
     {
@@ -537,17 +545,9 @@
       "address": "137 KILDARE RD, CRUMLIN, DUBLIN 12",
       "price": 486000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C2Y3"
-    },
-    {
-      "date": "2022-04-07",
-      "address": "317 KILDARE ROAD, CRUMLIN, DUBLIN 12",
-      "price": 262000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D12Y7Y3"
     }
   ],
-  "totalTransactions": 162
+  "totalTransactions": 163
 }

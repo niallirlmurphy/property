@@ -158,17 +158,17 @@
     },
     {
       "date": "2025-04-09",
-      "address": "93 The Elms, Lakeview, Midleton",
-      "price": 387665,
-      "bedrooms": 4,
+      "address": "90 The Elms, Lakeview, Midleton",
+      "price": 279866,
+      "bedrooms": 3,
       "propertyType": "semi-detached",
       "eircode": null
     },
     {
       "date": "2025-04-09",
-      "address": "90 The Elms, Lakeview, Midleton",
-      "price": 279866,
-      "bedrooms": 3,
+      "address": "93 The Elms, Lakeview, Midleton",
+      "price": 387665,
+      "bedrooms": 4,
       "propertyType": "semi-detached",
       "eircode": null
     },
@@ -185,7 +185,7 @@
       "address": "95 The Elms, Lakeview, Castleredmond",
       "price": 370134,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P25Y1Y2"
     },
     {
@@ -265,7 +265,7 @@
       "address": "75 The Elms, Lakeview, Midleton",
       "price": 292249,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,15 +273,7 @@
       "address": "77 The Elms, Lakeview, Midleton",
       "price": 305507,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-12-17",
-      "address": "74 The Elms, Lakeview, Middleton",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +281,15 @@
       "address": "33 The Elms, Lakeview, Midleton",
       "price": 378854,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-12-17",
+      "address": "74 The Elms, Lakeview, Middleton",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "79 The Elms, Lakeview, Castleredmond",
       "price": 299560,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "76 The Elms, Lakeview, Castleredmond",
       "price": 356828,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "64  The Elms, Lakeview, Midleton",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "35 The Elms, Lakeview, Midleton",
       "price": 378854,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "63 The Elms, Lakeview, Midleton",
       "price": 462555,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "73 The Elms, Lakeview, Midleton",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "65 The Elms, Lakeview, Midleton",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "67 The Elms, Lakeview, Castleredmond",
       "price": 367775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "68 The Elms, Lakeview, Midleton",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "70 The Elms, Lakeview, Castleredmond",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "71 The Elms, Lakeview, Castleredmond",
       "price": 336938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "69 The Elms, Lakeview, Midleton",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "72 The Elms, Lakeview, Castleredmond",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "66  The Elms, Lakeview, Castleredmond",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "49  The Elms, Lakeview, Midleton",
       "price": 350219,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "53 The Elms, Lakeview, Midleton",
       "price": 350220,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,15 +425,15 @@
       "address": "55  The Elms, Lakeview, Midleton",
       "price": 318722,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2024-09-27",
-      "address": "48 The Elms, Lakeview, Midleton",
-      "price": 317181,
+      "address": "58 The Elms, Lakeview, Midleton",
+      "price": 312774,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

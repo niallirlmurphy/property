@@ -8,10 +8,29 @@
   "radius_km": 2.0,
   "total_count": 10,
   "median_price": 360000.0,
-  "avg_price": 395100,
+  "avg_price": 348100,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 826362,
+      "sale_date": "2026-12-14",
+      "address": "18 MARINEGATE, EAST HILL, COBH",
+      "county": "Cork",
+      "eircode": "P24TR50",
+      "price": 370000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 51.852387,
+      "longitude": -8.28075,
+      "routing_key": "P24",
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 370000.0,
+      "distance_m": 1662.35910268
+    },
     {
       "id": 824554,
       "sale_date": "2026-12-09",
@@ -65,7 +84,7 @@
       "longitude": -8.321765,
       "routing_key": "P24",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 247500.0,
       "distance_m": 1184.09315545
     },
@@ -89,6 +108,25 @@
       "distance_m": 432.00529135
     },
     {
+      "id": 825247,
+      "sale_date": "2026-12-02",
+      "address": "27 ELMWOOD GROVE, COBH, CORK",
+      "county": "Cork",
+      "eircode": "P24P860",
+      "price": 340000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 51.852775,
+      "longitude": -8.3101,
+      "routing_key": "P24",
+      "bedrooms": null,
+      "property_type": null,
+      "price_incl_vat": 340000.0,
+      "distance_m": 404.00972002
+    },
+    {
       "id": 822685,
       "sale_date": "2026-12-02",
       "address": "WILMOUNT HOUSE, WILMOUNT AVE, COBH",
@@ -103,7 +141,7 @@
       "longitude": -8.283368,
       "routing_key": "P24",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 565000.0,
       "distance_m": 1482.40213631
     },
@@ -122,7 +160,7 @@
       "longitude": -8.317232,
       "routing_key": "P24",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 328500.0,
       "distance_m": 897.66449662
     },
@@ -141,7 +179,7 @@
       "longitude": -8.312966,
       "routing_key": "P24",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 420000.0,
       "distance_m": 670.33305448
     },
@@ -163,44 +201,6 @@
       "property_type": null,
       "price_incl_vat": 210000.0,
       "distance_m": 1131.44613026
-    },
-    {
-      "id": 821514,
-      "sale_date": "2026-11-24",
-      "address": "5 COOLINE DR, BALLYVOLOON, COBH",
-      "county": "Cork",
-      "eircode": "P24N934",
-      "price": 500000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 51.857254,
-      "longitude": -8.303606,
-      "routing_key": "P24",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 500000.0,
-      "distance_m": 349.14792872
-    },
-    {
-      "id": 821015,
-      "sale_date": "2026-11-20",
-      "address": "10 THE CRESCENT, COBH, CORK",
-      "county": "Cork",
-      "eircode": "P24CE85",
-      "price": 680000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 51.850513,
-      "longitude": -8.296853,
-      "routing_key": "P24",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 680000.0,
-      "distance_m": 678.02804197
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 135,
+      "count": 137,
       "median_price": 360000.0,
-      "avg_price": 373410.0,
+      "avg_price": 373142.0,
       "min_price": 21629.24,
       "max_price": 905000.0
     }

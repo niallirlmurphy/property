@@ -1,9 +1,9 @@
 {
   "slug": "carton-wood-dublin-road",
   "stats": {
-    "count": 127,
+    "count": 128,
     "median": 420000,
-    "avg": 430466,
+    "avg": 432571,
     "min": 160000,
     "max": 760000,
     "firstYear": 2017,
@@ -84,14 +84,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 500000,
-      "avg_price": 500000,
+      "count": 2,
+      "median_price": 600000,
+      "avg_price": 600000,
       "min_price": 500000,
-      "max_price": 500000
+      "max_price": 700000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-10",
+      "address": "81 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
+      "price": 700000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "W23F6YN"
+    },
     {
       "date": "2026-08-20",
       "address": "95 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
@@ -137,7 +145,7 @@
       "address": "98 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 497000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23E0E0"
     },
     {
@@ -145,7 +153,7 @@
       "address": "127 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23VR6A"
     },
     {
@@ -153,7 +161,7 @@
       "address": "26 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23WF43"
     },
     {
@@ -161,7 +169,7 @@
       "address": "51 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 655000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23H9V3"
     },
     {
@@ -169,7 +177,7 @@
       "address": "21 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 454000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23CF76"
     },
     {
@@ -177,7 +185,7 @@
       "address": "100 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23Y6K3"
     },
     {
@@ -185,7 +193,7 @@
       "address": "17 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23N5X0"
     },
     {
@@ -193,7 +201,7 @@
       "address": "33  CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23X022"
     },
     {
@@ -201,7 +209,7 @@
       "address": "41 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 536550,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23R3H0"
     },
     {
@@ -209,7 +217,7 @@
       "address": "97 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23V6F5"
     },
     {
@@ -217,7 +225,7 @@
       "address": "135 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23X5CR"
     },
     {
@@ -225,7 +233,7 @@
       "address": "67 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 645000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23N6X3"
     },
     {
@@ -233,7 +241,7 @@
       "address": "35 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 512500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23YW30"
     },
     {
@@ -241,7 +249,7 @@
       "address": "68 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 632268,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23N8R9"
     },
     {
@@ -249,7 +257,7 @@
       "address": "56 CARTON WOOD, DUBLIN ROAD, MAYNOOTH",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23V6W8"
     },
     {
@@ -425,7 +433,7 @@
       "address": "24 Carton Wood, Dublin Road, Maynooth",
       "price": 382378,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23Y152"
     },
     {
@@ -483,15 +491,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-03-27",
-      "address": "132 Carton Wood, Dublin Road, Maynooth",
-      "price": 400881,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 127
+  "totalTransactions": 128
 }

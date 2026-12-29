@@ -201,7 +201,7 @@
       "address": "167 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91W65P"
     },
     {
@@ -254,19 +254,19 @@
     },
     {
       "date": "2025-08-21",
-      "address": "182 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
-      "price": 340000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "H91C9VE"
-    },
-    {
-      "date": "2025-08-21",
       "address": "48 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 362500,
       "bedrooms": 4,
       "propertyType": "semi-detached",
       "eircode": "H91W7TE"
+    },
+    {
+      "date": "2025-08-21",
+      "address": "182 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
+      "price": 340000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "H91C9VE"
     },
     {
       "date": "2025-02-05",
@@ -281,7 +281,7 @@
       "address": "5 TIRELLAN HEIGHTS, HEADFORD ROAD, GALWAY",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91DWP0"
     },
     {
@@ -297,7 +297,7 @@
       "address": "338 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91Y3YT"
     },
     {
@@ -313,7 +313,7 @@
       "address": "463 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91A4A9"
     },
     {
@@ -321,7 +321,7 @@
       "address": "366 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91DP7V"
     },
     {
@@ -329,7 +329,7 @@
       "address": "314 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 343500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91K7YK"
     },
     {
@@ -345,7 +345,7 @@
       "address": "206 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 277000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91T8KK"
     },
     {
@@ -353,7 +353,7 @@
       "address": "399 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91XTH2"
     },
     {
@@ -361,7 +361,7 @@
       "address": "377 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91A40E"
     },
     {
@@ -369,7 +369,7 @@
       "address": "219 TIRELLAN HEIGHTS, HEADFORD ROAD, GALWAY",
       "price": 342000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91WT3F"
     },
     {
@@ -377,7 +377,7 @@
       "address": "438 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91ENR1"
     },
     {
@@ -385,7 +385,7 @@
       "address": "444 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91X9YT"
     },
     {
@@ -393,7 +393,7 @@
       "address": "412 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91FN2P"
     },
     {
@@ -401,7 +401,7 @@
       "address": "393 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91R8RH"
     },
     {
@@ -409,7 +409,7 @@
       "address": "90 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 369000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91R7YY"
     },
     {
@@ -417,7 +417,7 @@
       "address": "337 TIRELLAN HEIGHTS, HEADFORD ROAD, GALWAY",
       "price": 283000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HTD1"
     },
     {
@@ -425,7 +425,7 @@
       "address": "86 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91TR0X"
     },
     {
@@ -433,7 +433,7 @@
       "address": "318 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 232500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91AVH5"
     },
     {
@@ -441,7 +441,7 @@
       "address": "335 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91KW0D"
     },
     {
@@ -449,7 +449,7 @@
       "address": "316 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91Y4AY"
     },
     {
@@ -457,7 +457,7 @@
       "address": "18 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 277500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91VWC7"
     },
     {
@@ -465,7 +465,7 @@
       "address": "144A TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 324000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HNX6"
     },
     {
@@ -473,7 +473,7 @@
       "address": "177 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91YX0F"
     },
     {
@@ -481,7 +481,7 @@
       "address": "292 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 262000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91NXP6"
     },
     {
@@ -489,7 +489,7 @@
       "address": "107 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "387 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 224000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "5 TIRELLAN HEIGHTS, HEADFORD ROAD, GALWAY",
       "price": 160000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91DWP0"
     },
     {
@@ -529,7 +529,7 @@
       "address": "401 TIRELLAN HEIGHTS, HEADFORD RD, GALWAY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "122 TIRELLAN HEIGHTS, HEADFORD ROAD, GALWAY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

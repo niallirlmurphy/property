@@ -1,9 +1,9 @@
 {
   "slug": "collins-avenue-whitehall",
   "stats": {
-    "count": 102,
-    "median": 444000,
-    "avg": 461825,
+    "count": 103,
+    "median": 450000,
+    "avg": 463166,
     "min": 10000,
     "max": 900000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 8,
-      "median_price": 685000,
-      "avg_price": 676756,
+      "count": 9,
+      "median_price": 680000,
+      "avg_price": 668228,
       "min_price": 462000,
       "max_price": 850000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-11",
+      "address": "210 COLLINS AVE, WHITEHALL, DUBLIN 9",
+      "price": 600000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D09P6R0"
+    },
     {
       "date": "2026-09-30",
       "address": "467 COLLINS AVE, WHITEHALL, DUBLIN 9",
@@ -241,7 +249,7 @@
       "address": "586 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09PD70"
     },
     {
@@ -281,7 +289,7 @@
       "address": "516 COLLINS AVE, WHITEHALL, DUBLIN",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09WY04"
     },
     {
@@ -289,7 +297,7 @@
       "address": "658 COLLINS AVENUE, WHITEHALL, DUBLIN 9",
       "price": 665000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09E8Y4"
     },
     {
@@ -305,7 +313,7 @@
       "address": "510 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09EP99"
     },
     {
@@ -313,7 +321,7 @@
       "address": "552 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 680000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09WV12"
     },
     {
@@ -321,7 +329,7 @@
       "address": "384 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 491000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09A8N3"
     },
     {
@@ -329,7 +337,7 @@
       "address": "712 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09P4F3"
     },
     {
@@ -337,7 +345,7 @@
       "address": "493 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N125"
     },
     {
@@ -353,7 +361,7 @@
       "address": "478 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09FD43"
     },
     {
@@ -361,7 +369,7 @@
       "address": "479 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 695000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09RP02"
     },
     {
@@ -369,7 +377,7 @@
       "address": "495 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09F961"
     },
     {
@@ -377,7 +385,7 @@
       "address": "182 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 551000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09XC53"
     },
     {
@@ -393,7 +401,7 @@
       "address": "315 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09VP76"
     },
     {
@@ -401,7 +409,7 @@
       "address": "596 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 438000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09A028"
     },
     {
@@ -409,7 +417,7 @@
       "address": "428 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09YD42"
     },
     {
@@ -417,7 +425,7 @@
       "address": "269 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 717000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09XE82"
     },
     {
@@ -425,7 +433,7 @@
       "address": "416 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09AW80"
     },
     {
@@ -449,7 +457,7 @@
       "address": "522 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09V659"
     },
     {
@@ -457,7 +465,7 @@
       "address": "506 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09RF98"
     },
     {
@@ -481,7 +489,7 @@
       "address": "418 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09YW29"
     },
     {
@@ -489,7 +497,7 @@
       "address": "662 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +521,7 @@
       "address": "540 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N821"
     },
     {
@@ -521,7 +529,7 @@
       "address": "463 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09TY83"
     },
     {
@@ -529,7 +537,7 @@
       "address": "651 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N8P3"
     },
     {
@@ -537,17 +545,9 @@
       "address": "602 COLLINS AVE, WHITEHALL, DUBLIN 9",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2021-03-09",
-      "address": "175 COLLINS AVENUE, WHITEHALL, DUBLIN 9",
-      "price": 650000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 102
+  "totalTransactions": 103
 }

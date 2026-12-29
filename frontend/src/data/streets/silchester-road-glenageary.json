@@ -97,7 +97,7 @@
       "address": "10 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96H2X3"
     },
     {
@@ -121,7 +121,7 @@
       "address": "12 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 2100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96A3C6"
     },
     {
@@ -137,7 +137,7 @@
       "address": "43 SILCHESTER ROAD, GLENAGEARY, CO DUBLIN",
       "price": 1380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96C8P2"
     },
     {
@@ -145,7 +145,7 @@
       "address": "3 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 1550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96V9P0"
     },
     {
@@ -153,7 +153,7 @@
       "address": "5 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 1525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96Y2T9"
     },
     {
@@ -161,7 +161,7 @@
       "address": "13 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 1270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "11 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 1370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "45 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 1205000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "33 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 2175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "11 SILCHESTER RD, GLENAGEARY, DUBLIN",
       "price": 20000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -249,7 +249,7 @@
       "address": "434 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 820000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03VP21"
     },
     {
@@ -281,7 +281,7 @@
       "address": "405 CLONTARF ROAD, CLONTARF, DUBLIN 3",
       "price": 855000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03P932"
     },
     {
@@ -321,7 +321,7 @@
       "address": "406 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 1315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03K281"
     },
     {
@@ -337,7 +337,7 @@
       "address": "416 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 1125000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03T270"
     },
     {
@@ -361,7 +361,7 @@
       "address": "399 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 672000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "419 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "419 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 1255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "418 CLONTARF RD, CLONTARF, DUBLIN 3",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

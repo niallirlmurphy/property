@@ -1,9 +1,9 @@
 {
   "slug": "the-gallery-turvey-walk",
   "stats": {
-    "count": 95,
-    "median": 290500,
-    "avg": 286539,
+    "count": 96,
+    "median": 292750,
+    "avg": 287460,
     "min": 130000,
     "max": 550000,
     "firstYear": 2011,
@@ -124,9 +124,9 @@
     },
     {
       "year": 2026,
-      "count": 10,
-      "median_price": 360000,
-      "avg_price": 373456,
+      "count": 11,
+      "median_price": 365000,
+      "avg_price": 373596,
       "min_price": 310000,
       "max_price": 550000
     }
@@ -141,11 +141,19 @@
       "eircode": "K36X928"
     },
     {
+      "date": "2026-11-03",
+      "address": "11 THE GALLERY, TURVEY WALK, DONABATE",
+      "price": 375000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "K36HT98"
+    },
+    {
       "date": "2026-10-21",
       "address": "7 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36K094"
     },
     {
@@ -241,7 +249,7 @@
       "address": "180 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36KC78"
     },
     {
@@ -281,7 +289,7 @@
       "address": "114 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36F254"
     },
     {
@@ -289,7 +297,7 @@
       "address": "80 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36T278"
     },
     {
@@ -297,7 +305,7 @@
       "address": "101 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 317000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36X504"
     },
     {
@@ -305,7 +313,7 @@
       "address": "62 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 307000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36N767"
     },
     {
@@ -329,7 +337,7 @@
       "address": "68 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36R673"
     },
     {
@@ -337,7 +345,7 @@
       "address": "121 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 234000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36PY09"
     },
     {
@@ -361,7 +369,7 @@
       "address": "179 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36N220"
     },
     {
@@ -369,7 +377,7 @@
       "address": "95 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36YA78"
     },
     {
@@ -377,7 +385,7 @@
       "address": "167 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36RW98"
     },
     {
@@ -385,7 +393,7 @@
       "address": "130 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 323000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36P407"
     },
     {
@@ -393,7 +401,7 @@
       "address": "141 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36V590"
     },
     {
@@ -409,7 +417,7 @@
       "address": "88 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36YP83"
     },
     {
@@ -417,7 +425,7 @@
       "address": "102 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36HD43"
     },
     {
@@ -457,7 +465,7 @@
       "address": "100 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 290500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36E862"
     },
     {
@@ -481,7 +489,7 @@
       "address": "105 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36D732"
     },
     {
@@ -489,7 +497,7 @@
       "address": "164 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36VK49"
     },
     {
@@ -497,7 +505,7 @@
       "address": "184 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36XW96"
     },
     {
@@ -521,17 +529,9 @@
       "address": "151 THE GALLERY, TURVEY WALK, DONABATE",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "K36Y295"
-    },
-    {
-      "date": "2021-03-11",
-      "address": "137 THE GALLERY, TURVEY WALK, DONABATE",
-      "price": 300000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 95
+  "totalTransactions": 96
 }

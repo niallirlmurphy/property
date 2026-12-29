@@ -169,7 +169,7 @@
       "address": "73 WALTHAM TERRACE, BLACKROCK, CO DUBLIN",
       "price": 1399000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94Y0H6"
     },
     {
@@ -193,7 +193,7 @@
       "address": "20 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "37 WALTHAM TERRACE, BLACKROCK, CO DUBLIN",
       "price": 1920000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "28 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 1875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "63 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 1495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "6 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 2275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "52 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 1463000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "57 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 975000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "69 WALTHAM TERRACE, BLACKROCK, DUBLIN",
       "price": 1715000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "22 Waltham Terrace, Blackrock",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "16 Waltham Terrace, Blackrock",
       "price": 2225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "6 Waltham Terrace, Blackrock",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "44 waltham terrace, blackrock",
       "price": 565000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "26 WALTHAM TERRACE, BLACKROCK, CO. DUBLIN",
       "price": 1640000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

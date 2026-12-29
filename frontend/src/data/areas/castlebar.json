@@ -8,10 +8,29 @@
   "radius_km": 2.0,
   "total_count": 10,
   "median_price": 290000.0,
-  "avg_price": 285872,
+  "avg_price": 267965,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 825858,
+      "sale_date": "2026-12-10",
+      "address": "22 VICTORIA PLACE, GARRYDUFF, CASTLEBAR",
+      "county": "Mayo",
+      "eircode": "F23V384",
+      "price": 318000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.860511,
+      "longitude": -9.315205,
+      "routing_key": "F23",
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 318000.0,
+      "distance_m": 1239.46360097
+    },
     {
       "id": 824529,
       "sale_date": "2026-12-09",
@@ -27,7 +46,7 @@
       "longitude": -9.317653,
       "routing_key": "F23",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 305000.0,
       "distance_m": 1370.87843594
     },
@@ -46,7 +65,7 @@
       "longitude": -9.289588,
       "routing_key": "F23",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 228000.0,
       "distance_m": 630.86041822
     },
@@ -68,6 +87,25 @@
       "property_type": null,
       "price_incl_vat": 215000.0,
       "distance_m": 1436.47207486
+    },
+    {
+      "id": 825043,
+      "sale_date": "2026-11-23",
+      "address": "MARYVILLE, STATION RD, CASTLEBAR",
+      "county": "Mayo",
+      "eircode": "F23C620",
+      "price": 237000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.851053,
+      "longitude": -9.292322,
+      "routing_key": "F23",
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 237000.0,
+      "distance_m": 827.70448057
     },
     {
       "id": 821086,
@@ -103,7 +141,7 @@
       "longitude": -9.3061,
       "routing_key": "F23",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 200000.0,
       "distance_m": 650.27401742
     },
@@ -122,7 +160,7 @@
       "longitude": -9.298227,
       "routing_key": null,
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 549999.44,
       "distance_m": 762.37460095
     },
@@ -163,44 +201,6 @@
       "property_type": null,
       "price_incl_vat": 150000.0,
       "distance_m": 213.77801367
-    },
-    {
-      "id": 820787,
-      "sale_date": "2026-11-18",
-      "address": "33 LIOS MOR, RATHBAWN ROAD, CASTLEBAR",
-      "county": "Mayo",
-      "eircode": null,
-      "price": 392070.49,
-      "not_full_market_price": false,
-      "vat_exclusive": true,
-      "description": "New Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.861316,
-      "longitude": -9.302328,
-      "routing_key": null,
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 445000.01,
-      "distance_m": 516.41624397
-    },
-    {
-      "id": 819472,
-      "sale_date": "2026-11-16",
-      "address": "25 CARROWBEG, NEWPORT RD, CASTLEBAR MAYO",
-      "county": "Mayo",
-      "eircode": "F23WY27",
-      "price": 342000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.8553,
-      "longitude": -9.3156,
-      "routing_key": "F23",
-      "bedrooms": 3,
-      "property_type": "semi-detached",
-      "price_incl_vat": 342000.0,
-      "distance_m": 1269.14655212
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 131,
+      "count": 133,
       "median_price": 290000.0,
-      "avg_price": 326951.0,
+      "avg_price": 326207.0,
       "min_price": 78000.0,
       "max_price": 2200000.0
     }

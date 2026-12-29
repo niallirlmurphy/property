@@ -81,7 +81,7 @@
       "address": "67 MERRION SQUARE, DUBLIN 2",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D02CK11"
     },
     {
@@ -89,7 +89,7 @@
       "address": "71 MERRION SQ, DUBLIN 2, DUBLIN",
       "price": 9246550,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D02K223"
     },
     {
@@ -105,7 +105,7 @@
       "address": "6 MERRION SQ, DUBLIN 2, DUBLIN",
       "price": 266666,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "31 MERRION SQ, DUBLIN 2, DUBLIN",
       "price": 2200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "14 Merrion Square, Dublin 2",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "4 Merrion Square, Dublin 2",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "13 Merrion Square, Dublin 2",
       "price": 760000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "52 Merrion Square, Dublin 2",
       "price": 2900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "31 Merrion Square, Dublin 2",
       "price": 1735000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

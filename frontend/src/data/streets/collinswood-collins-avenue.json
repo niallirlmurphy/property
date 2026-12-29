@@ -153,7 +153,7 @@
       "address": "68 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 725000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y1Y2"
     },
     {
@@ -273,7 +273,7 @@
       "address": "235 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09P9T3"
     },
     {
@@ -281,7 +281,7 @@
       "address": "231 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 497000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09V6X0"
     },
     {
@@ -289,7 +289,7 @@
       "address": "110 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 710000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N4T2"
     },
     {
@@ -305,7 +305,7 @@
       "address": "369 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 529000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09X9C3"
     },
     {
@@ -313,7 +313,7 @@
       "address": "148 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 498000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09T2C9"
     },
     {
@@ -321,7 +321,7 @@
       "address": "57 COLLINSWOOD, COLLINS AVENUE, DUBLIN 9",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09K2H3"
     },
     {
@@ -329,7 +329,7 @@
       "address": "223 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y5P2"
     },
     {
@@ -345,7 +345,7 @@
       "address": "339 COLLINSWOOD, COLLINS AVENUE, DUBLIN 9",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09Y2N0"
     },
     {
@@ -353,7 +353,7 @@
       "address": "214 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N9Y0"
     },
     {
@@ -361,7 +361,7 @@
       "address": "46 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09T9Y7"
     },
     {
@@ -369,7 +369,7 @@
       "address": "384 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 501000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09K6X4"
     },
     {
@@ -385,7 +385,7 @@
       "address": "60 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09R6K3"
     },
     {
@@ -409,7 +409,7 @@
       "address": "57 COLLINSWOOD, COLLINS AVENUE, DUBLIN 9",
       "price": 422000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09K2H3"
     },
     {
@@ -417,7 +417,7 @@
       "address": "386 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09C8Y2"
     },
     {
@@ -441,7 +441,7 @@
       "address": "70 COLLINSWOOD, COLLINS AVENUE, DUBLIN 9",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09N5K3"
     },
     {
@@ -457,7 +457,7 @@
       "address": "287 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D09P2F7"
     },
     {
@@ -465,7 +465,7 @@
       "address": "59 COLLINSWOOD, COLLINS AVE, WHITEHALL DUBLIN 9",
       "price": 386000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "164 COLLINSWOOD, COLLINS AVE, DUBLIN",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "293 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 366000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "391 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "377 COLLINSWOOD, COLLINS AVE, BEAUMOUNT DUBLIN 9",
       "price": 384000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "357 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "354 COLLINSWOOD, COLLINS AVE, DUBLIN 9",
       "price": 390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -545,7 +545,7 @@
       "address": "380 COLLINSWOOD, COLLINS AVE, SANTRY DUBLIN 9",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

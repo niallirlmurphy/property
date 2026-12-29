@@ -209,7 +209,7 @@
       "address": "1 BELGRAVE RD, RATHMINES, DUBLIN 6",
       "price": 1450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "9 Belgrave Road, Rathmines",
       "price": 880000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

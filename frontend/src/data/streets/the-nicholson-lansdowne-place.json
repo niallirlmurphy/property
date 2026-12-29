@@ -121,7 +121,7 @@
       "address": "45 THE NICHOLSON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 726872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X7K7"
     },
     {
@@ -137,7 +137,7 @@
       "address": "20 THE NICHOLSON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 726872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04T8X6"
     },
     {
@@ -201,7 +201,7 @@
       "address": "8 THE NICHOLSON, LANDSDOWNE PLACE, BALLSBRIDGE",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04H7P3"
     },
     {
@@ -209,7 +209,7 @@
       "address": "37 The Nicholson, Lansdowne Place, Ballsbridge",
       "price": 1045425,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "23 The Nicholson, Lansdowne Place, Ballsbridge",
       "price": 748899,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "32 The Nicholson, Lansdowne Place, Lansdowne Road",
       "price": 837004,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "8 The Nicholson, Landsdowne Place, Ballsbridge",
       "price": 814978,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D04H7P3"
     },
     {
@@ -257,7 +257,7 @@
       "address": "14  The Nicholson, Landsdowne Place, Ballsbridge",
       "price": 859031,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04P0K1"
     },
     {
@@ -273,7 +273,7 @@
       "address": "9 The Nicholson, Lansdowne Place, Lansdowne Road",
       "price": 991189,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     }
   ],

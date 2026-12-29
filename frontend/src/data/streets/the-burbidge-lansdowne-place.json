@@ -105,7 +105,7 @@
       "address": "7 THE BURBIDGE, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1365639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04P6Y7"
     },
     {
@@ -113,7 +113,7 @@
       "address": "24 THE BURBIDGE, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 6167400,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04T3C3"
     },
     {
@@ -121,7 +121,7 @@
       "address": "22 THE BURBIDGE, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 3524229,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04R9W2"
     },
     {
@@ -145,7 +145,7 @@
       "address": "23 THE BURBIDGE, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1982379,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y5R6"
     },
     {
@@ -161,7 +161,7 @@
       "address": "16 The Burbidge, Lansdowne Place, Lansdowne Road",
       "price": 1651982,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

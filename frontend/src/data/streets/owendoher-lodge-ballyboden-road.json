@@ -137,7 +137,7 @@
       "address": "22 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 459000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16C9V6"
     },
     {
@@ -145,31 +145,31 @@
       "address": "19 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16R9F4"
-    },
-    {
-      "date": "2024-10-25",
-      "address": "29 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
-      "price": 546000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D16HC58"
     },
     {
       "date": "2024-10-25",
       "address": "66 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 555000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16VX70"
+    },
+    {
+      "date": "2024-10-25",
+      "address": "29 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
+      "price": 546000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D16HC58"
     },
     {
       "date": "2024-10-09",
       "address": "48 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 431000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16PT66"
     },
     {
@@ -177,7 +177,7 @@
       "address": "44 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16F5X6"
     },
     {
@@ -185,7 +185,7 @@
       "address": "8 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16EY77"
     },
     {
@@ -193,7 +193,7 @@
       "address": "65 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16E540"
     },
     {
@@ -201,7 +201,7 @@
       "address": "41 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 422000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16T191"
     },
     {
@@ -209,7 +209,7 @@
       "address": "3 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16X4K2"
     },
     {
@@ -217,7 +217,7 @@
       "address": "56 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16AE38"
     },
     {
@@ -225,7 +225,7 @@
       "address": "67 OWENDOHER LODGE, BALLYBODEN ROAD, RATHFARNHAM",
       "price": 528000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16YX91"
     },
     {
@@ -233,7 +233,7 @@
       "address": "19 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16R9F4"
     },
     {
@@ -241,7 +241,7 @@
       "address": "2 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16KR26"
     },
     {
@@ -249,7 +249,7 @@
       "address": "37 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 132687,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16NC97"
     },
     {
@@ -257,7 +257,7 @@
       "address": "20 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16H0C9"
     },
     {
@@ -265,7 +265,7 @@
       "address": "53 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16A3P1"
     },
     {
@@ -273,7 +273,7 @@
       "address": "15 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 378000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16F671"
     },
     {
@@ -281,7 +281,7 @@
       "address": "27 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 362000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "1 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 448000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "31 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 313000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "38 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "25 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 412000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "39 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "12 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "35 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 326000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "33 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "32 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "16 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "36 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "65 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16E540"
     },
     {
@@ -393,7 +393,7 @@
       "address": "31 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 237885,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "37 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16NC97"
     },
     {
@@ -409,7 +409,7 @@
       "address": "34 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "35 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 262000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "28 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "64 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 233480,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "67 OWENDOHER LODGE, BALLYBODEN ROAD, RATHFARNHAM",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16YX91"
     },
     {
@@ -449,7 +449,7 @@
       "address": "39 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "59 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "11 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "20 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D16H0C9"
     },
     {
@@ -489,7 +489,7 @@
       "address": "30 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "68 OWENDOHER LODGE, BALLYBODEN RD, RATHFARNHAM DUBLIN 16",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

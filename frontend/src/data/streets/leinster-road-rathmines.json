@@ -297,7 +297,7 @@
       "address": "118 LEINSTER RD, RATHMINES, DUBLIN 6",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06N5N0"
     },
     {
@@ -353,7 +353,7 @@
       "address": "1A LEINSTER RD, RATHMINES, DUBLIN 6",
       "price": 1010000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "10 LEINSTER ROAD, RATHMINES",
       "price": 800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "11 LEINSTER RD, RATHMINES, DUBLIN 6",
       "price": 2243648,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "11 LEINSTER RD, RATHMINES, DUBLIN 6",
       "price": 860000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {

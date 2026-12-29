@@ -51,3 +51,6 @@ Thumbs.db
 # Archived one-off pipeline scripts (contain old hardcoded tokens, not for git)
 archive_local/
 logs/
+
+# Census 2022 SAPS + Small Area boundaries (CSO / Tailte, CC BY 4.0) - 40MB, re-downloadable
+data/census/

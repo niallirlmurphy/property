@@ -73,7 +73,7 @@
       "address": "28 PARK DRIVE, RANELAGH, DUBLIN 6",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06Y0A6"
     },
     {
@@ -129,7 +129,7 @@
       "address": "44 Park Drive, Ranelagh, Dublin 6",
       "price": 999990,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

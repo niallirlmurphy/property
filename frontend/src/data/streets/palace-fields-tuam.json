@@ -1,9 +1,9 @@
 {
   "slug": "palace-fields-tuam",
   "stats": {
-    "count": 136,
-    "median": 205000,
-    "avg": 211596,
+    "count": 138,
+    "median": 210000,
+    "avg": 213204,
     "min": 105000,
     "max": 490000,
     "firstYear": 2010,
@@ -140,21 +140,37 @@
     },
     {
       "year": 2026,
-      "count": 7,
+      "count": 9,
       "median_price": 365000,
-      "avg_price": 366857,
-      "min_price": 285000,
+      "avg_price": 357000,
+      "min_price": 275000,
       "max_price": 490000
     }
   ],
   "transactions": [
     {
+      "date": "2026-12-01",
+      "address": "158 PALACE FIELDS, TUAM, GALWAY",
+      "price": 275000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "H54D281"
+    },
+    {
       "date": "2026-11-18",
       "address": "186 PALACE FIELDS, TUAM, GALWAY",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54KF90"
+    },
+    {
+      "date": "2026-10-29",
+      "address": "140 PALACE FIELDS, TUAM, GALWAY",
+      "price": 370000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "H54EE76"
     },
     {
       "date": "2026-09-18",
@@ -233,7 +249,7 @@
       "address": "236 PALACE FIELDS, TUAM, GALWAY",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HW24"
     },
     {
@@ -241,7 +257,7 @@
       "address": "16 PALACE FIELDS, TUAM, GALWAY",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54XV24"
     },
     {
@@ -249,7 +265,7 @@
       "address": "174 PALACE FIELDS, TUAM, GALWAY",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54TD36"
     },
     {
@@ -257,7 +273,7 @@
       "address": "116 PALACE FIELDS, TUAM, GALWAY",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54NX98"
     },
     {
@@ -265,7 +281,7 @@
       "address": "248 PALACE FIELDS, TUAM, GALWAY",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54AT04"
     },
     {
@@ -273,7 +289,7 @@
       "address": "113 PALACE FIELDS, TUAM, GALWAY",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54XF95"
     },
     {
@@ -281,7 +297,7 @@
       "address": "225 PALACE FIELDS, TUAM, GALWAY",
       "price": 210000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54PD25"
     },
     {
@@ -289,7 +305,7 @@
       "address": "108 PALACE FIELDS, TUAM, GALWAY",
       "price": 292000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54C990"
     },
     {
@@ -297,7 +313,7 @@
       "address": "257 PALACE FIELDS, TUAM, GALWAY",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54DF24"
     },
     {
@@ -305,7 +321,7 @@
       "address": "164 PALACE FIELDS, TUAM, GALWAY",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54KC82"
     },
     {
@@ -313,7 +329,7 @@
       "address": "100 PALACE FIELDS, TUAM, GALWAY",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54XE78"
     },
     {
@@ -321,7 +337,7 @@
       "address": "168 PALACE FIELDS, TUAM, GALWAY",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54DR76"
     },
     {
@@ -329,7 +345,7 @@
       "address": "93 PALACE FIELDS, TUAM, COUNTY GALWAY",
       "price": 186500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54K576"
     },
     {
@@ -337,7 +353,7 @@
       "address": "118 PALACE FIELDS, TUAM, GALWAY",
       "price": 267000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HH67"
     },
     {
@@ -345,7 +361,7 @@
       "address": "192 PALACE FIELDS, TUAM, GALWAY",
       "price": 132000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54YH52"
     },
     {
@@ -353,7 +369,7 @@
       "address": "262 PALACE FIELDS, TUAM, GALWAY",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54RK25"
     },
     {
@@ -361,7 +377,7 @@
       "address": "74 PALACE FIELDS, TUAM, GALWAY",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54PF99"
     },
     {
@@ -369,7 +385,7 @@
       "address": "32 PALACE FIELDS, TUAM, GALWAY",
       "price": 222500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54CR94"
     },
     {
@@ -377,7 +393,7 @@
       "address": "52 PALACE FIELDS, TUAM, GALWAY",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54P049"
     },
     {
@@ -385,7 +401,7 @@
       "address": "69 PALACE FIELDS, TUAM, GALWAY",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54EV80"
     },
     {
@@ -393,7 +409,7 @@
       "address": "114 PALACE FIELDS, TUAM, GALWAY",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HN84"
     },
     {
@@ -401,7 +417,7 @@
       "address": "205 PALACE FIELDS, TUAM, GALWAY",
       "price": 279000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54DY04"
     },
     {
@@ -409,7 +425,7 @@
       "address": "3 PALACE FIELDS, TUAM, GALWAY",
       "price": 307000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54CH22"
     },
     {
@@ -425,7 +441,7 @@
       "address": "137 PALACE FIELDS, TUAM, GALWAY",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54K889"
     },
     {
@@ -433,7 +449,7 @@
       "address": "236 PALACE FIELDS, TUAM, GALWAY",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HW24"
     },
     {
@@ -441,7 +457,7 @@
       "address": "167 PALACE FIELDS, TUAM, GALWAY",
       "price": 235000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54E168"
     },
     {
@@ -449,7 +465,7 @@
       "address": "237 PALACE FIELDS, TUAM, GALWAY",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54VW73"
     },
     {
@@ -457,7 +473,7 @@
       "address": "83 PALACE FIELDS, TUAM, CO GALWAY",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HX93"
     },
     {
@@ -465,7 +481,7 @@
       "address": "47 PALACE FIELDS, TUAM, CO GALWAY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54PY91"
     },
     {
@@ -473,7 +489,7 @@
       "address": "22 PALACE FIELDS, TUAM, GALWAY",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54HY40"
     },
     {
@@ -481,7 +497,7 @@
       "address": "232 PALACE FIELDS, TUAM, COUNTY GALWAY",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54RT99"
     },
     {
@@ -489,7 +505,7 @@
       "address": "228 PALACE FIELDS, TUAM, GALWAY",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54WP23"
     },
     {
@@ -497,7 +513,7 @@
       "address": "254 PALACE FIELDS, TUAM, GALWAY",
       "price": 271000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54FY58"
     },
     {
@@ -505,7 +521,7 @@
       "address": "48 PALACE FIELDS, TUAM, GALWAY",
       "price": 298000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54TY07"
     },
     {
@@ -513,7 +529,7 @@
       "address": "256 PALACE FIELDS, TUAM, GALWAY",
       "price": 258000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54AE16"
     },
     {
@@ -521,7 +537,7 @@
       "address": "178 PALACE FIELDS, TUAM, CO GALWAY",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54E540"
     },
     {
@@ -529,25 +545,9 @@
       "address": "173 PALACE FIELDS, TUAM, GALWAY",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H54XE17"
-    },
-    {
-      "date": "2021-06-04",
-      "address": "55 PALACE FIELDS, TUAM, GALWAY",
-      "price": 267000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "H54DC90"
-    },
-    {
-      "date": "2021-05-11",
-      "address": "230 PALACE FIELDS, TUAM, COUNTY GALWAY",
-      "price": 237000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "H54W983"
     }
   ],
-  "totalTransactions": 136
+  "totalTransactions": 138
 }

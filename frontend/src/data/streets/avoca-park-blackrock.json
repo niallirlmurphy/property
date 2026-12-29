@@ -137,7 +137,7 @@
       "address": "16 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94XT97"
     },
     {
@@ -233,7 +233,7 @@
       "address": "49 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94P9E8"
     },
     {
@@ -241,7 +241,7 @@
       "address": "102 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 2000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94R7Y4"
     },
     {
@@ -249,7 +249,7 @@
       "address": "38 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94HW13"
     },
     {
@@ -257,7 +257,7 @@
       "address": "4 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1080000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94DX25"
     },
     {
@@ -265,7 +265,7 @@
       "address": "82 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94ER25"
     },
     {
@@ -273,7 +273,7 @@
       "address": "30 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94DX06"
     },
     {
@@ -281,7 +281,7 @@
       "address": "34 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94D998"
     },
     {
@@ -289,7 +289,7 @@
       "address": "85 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94HX09"
     },
     {
@@ -297,7 +297,7 @@
       "address": "7 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94EA26"
     },
     {
@@ -305,7 +305,7 @@
       "address": "50 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94P9X2"
     },
     {
@@ -313,7 +313,7 @@
       "address": "58 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94Y6F5"
     },
     {
@@ -321,7 +321,7 @@
       "address": "101 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1780000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94W7P9"
     },
     {
@@ -329,7 +329,7 @@
       "address": "77 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 820000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94WF78"
     },
     {
@@ -337,7 +337,7 @@
       "address": "91 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 965000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "65 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1112500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "62 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 985000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "102 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94R7Y4"
     },
     {
@@ -377,7 +377,7 @@
       "address": "3 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "18 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1342500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "34 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1017500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94D998"
     },
     {
@@ -401,7 +401,7 @@
       "address": "99 Avoca Park, Blackrock",
       "price": 1550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "50 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94P9X2"
     },
     {
@@ -417,7 +417,7 @@
       "address": "11 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1020000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "102 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94R7Y4"
     },
     {
@@ -433,7 +433,7 @@
       "address": "68 AVOCA PARK, BLACKROCK, DUBLIN",
       "price": 1500050,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "72 Avoca Park, Blackrock",
       "price": 975000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "37 Avoca Park, Blackrock",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "51 Avoca Park, Blackrock",
       "price": 895000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "47 Avoca Park, Blackrock, County Dublin",
       "price": 800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "81 Avoca Park, Blackrock",
       "price": 810000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

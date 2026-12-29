@@ -65,7 +65,7 @@
       "address": "17 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 1625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36DA56"
     },
     {
@@ -73,7 +73,7 @@
       "address": "7 THE OLD GOLF LINKS, MALAHIDE, CO DUBLIN",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -81,7 +81,7 @@
       "address": "14 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 1680000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "53 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 1270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "52 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "19 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 920000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "15 THE OLD GOLF LINKS, MALAHIDE, DUBLIN",
       "price": 1125000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "17 The old golf links, Malahide, Co. Dublin",
       "price": 815000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

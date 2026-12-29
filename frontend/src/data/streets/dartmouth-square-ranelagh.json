@@ -121,7 +121,7 @@
       "address": "3 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
       "price": 2500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06VY84"
     },
     {
@@ -161,7 +161,7 @@
       "address": "56 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
       "price": 1940000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06RH94"
     },
     {
@@ -177,7 +177,7 @@
       "address": "61 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "50 DARTMOUTH SQUARE, RANELAGH, DUBLIN 6",
       "price": 1505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "58 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
       "price": 1617000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "63 DARTMOUTH SQUARE, RANELAGH, DUBLIN 6",
       "price": 1920000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "34 DARTMOUTH SQ, RANELAGH, DUBLIN 6",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "61 Dartmouth Square, Ranelagh",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "24 Dartmouth Square, Ranelagh",
       "price": 1210000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "64 Dartmouth Square, Ranelagh",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "51 Dartmouth Square, Ranelagh",
       "price": 1175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

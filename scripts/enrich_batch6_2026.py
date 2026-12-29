@@ -10,6 +10,7 @@ import functools
 import psycopg2
 import requests
 import time
+import random
 import re
 import json
 from datetime import datetime
@@ -175,9 +176,15 @@ ENGINES = [
     ('duckduckgo', 'https://html.duckduckgo.com/html/', 'q', '.result__body'),
     ('brave', 'https://search.brave.com/search', 'q', 'div.snippet'),
 ]
-ENGINE_COOLDOWN = 3600
+ENGINE_COOLDOWN = 3600          # first block: skip the engine this long (--cooldown)
+ENGINE_COOLDOWN_MAX = 8 * 3600  # repeated blocks double it, up to this
 _engine_blocked_until = {}
+_engine_strikes = {}            # blocks in a row per engine; reset on a good answer
 ENGINE_USED = {}
+# --single-request: make exactly one HTTP request to this engine, no retries,
+# no waiting. A blocked answer ends the run without marking the row attempted.
+SINGLE_REQUEST_ENGINE = None
+BLOCKED = 'blocked'
 
 
 def _search_engine(name, url, param, selector, search_query):
@@ -193,10 +200,14 @@ def _search_engine(name, url, param, selector, search_query):
     blocks = soup.select(selector) if soup else []
     if not blocks:
         # 202 bot-check, 429, or an empty/captcha page: treat as blocked
-        _engine_blocked_until[name] = time.time() + ENGINE_COOLDOWN
+        strikes = _engine_strikes.get(name, 0)
+        cooldown = min(ENGINE_COOLDOWN * 2 ** strikes, ENGINE_COOLDOWN_MAX)
+        _engine_strikes[name] = strikes + 1
+        _engine_blocked_until[name] = time.time() + cooldown
         print(f"  ⚠️  {name} blocked/empty (HTTP {response.status_code}); "
-              f"skipping it for {ENGINE_COOLDOWN // 60} min")
+              f"skipping it for {cooldown // 60} min (block #{strikes + 1})")
         return None
+    _engine_strikes[name] = 0
     for b in blocks:
         b['class'] = list(b.get('class', [])) + ['result__body']
     return soup
@@ -205,6 +216,18 @@ def _search_engine(name, url, param, selector, search_query):
 def search_web_for_property(address, county, max_retries=2, eircode=None):
     """Search the web for property details: DuckDuckGo, else Brave."""
     search_query = f"{address} {county} Ireland property"
+    if SINGLE_REQUEST_ENGINE:
+        name, url, param, selector = next(e for e in ENGINES if e[0] == SINGLE_REQUEST_ENGINE)
+        try:
+            soup = _search_engine(name, url, param, selector, search_query)
+        except Exception as e:
+            print(f"  ⚠️  {name} search failed: {e}")
+            soup = None
+        if soup is None:
+            return BLOCKED, BLOCKED
+        ENGINE_USED[name] = ENGINE_USED.get(name, 0) + 1
+        text_content = _focused_result_text(soup, address, county, eircode).lower()
+        return extract_bedrooms(text_content), extract_property_type(text_content)
     while all(_engine_blocked_until.get(n, 0) > time.time() for n, *_ in ENGINES):
         # Wait for the first cooldown to end rather than marking this
         # address attempted on an empty answer.
@@ -252,6 +275,8 @@ def fetch_properties_to_enrich(conn, limit=100, year=2026, since=None, ids=None)
     #   0  never attempted        (untyped, source NULL)        -> biggest info gain
     #   1  low-confidence guess   (source 'address_house_guess') -> upgrade to real data
     #   2  attempted, found empty (untyped, source 'web_enrichment') -> lowest yield, retry last
+    # Census area guesses (scripts/census_property_types.py) keep this order: 'census_sa' was
+    # never scraped (tier 0), 'census_sa_tried' was scraped empty before the guess (tier 2).
     # Within a tier, most-recent sales first.
     # Sargable date RANGE keeps properties_sale_date_idx usable.
     if ids:
@@ -266,13 +291,15 @@ def fetch_properties_to_enrich(conn, limit=100, year=2026, since=None, ids=None)
           AND (
               (bedrooms IS NULL AND property_type IS NULL)
               OR property_type_source = 'address_house_guess'
+              OR (bedrooms IS NULL AND property_type_source IN ('census_sa', 'census_sa_tried'))
           )
         ORDER BY
             CASE
                 WHEN bedrooms IS NULL AND property_type IS NULL
                      AND property_type_source IS NULL           THEN 0
+                WHEN property_type_source = 'census_sa'         THEN 0   -- type is an area guess, never scraped
                 WHEN property_type_source = 'address_house_guess' THEN 1
-                ELSE 2   -- attempted but empty (source = 'web_enrichment')
+                ELSE 2   -- attempted but empty ('web_enrichment' / 'census_sa_tried')
             END,
             sale_date DESC
         LIMIT %s
@@ -362,7 +389,7 @@ def update_property_enrichment(property_id, address, bedrooms, property_type):
               AND (
                   bedrooms IS NULL
                   OR (property_type IS NULL AND {protect_type})
-                  OR property_type_source = 'address_house_guess'
+                  OR property_type_source IN ('address_house_guess', 'census_sa', 'census_sa_tried')
               )
             ORDER BY sale_date DESC
         """, select_params)
@@ -421,13 +448,20 @@ def mark_enrichment_attempted(address):
               AND bedrooms IS NULL
               AND property_type_source IS NULL
         """, (address,))
+        n = cur.rowcount
+        # Census-typed rows keep their area guess but move to the retry-last tier.
+        cur.execute("""
+            UPDATE properties SET property_type_source = 'census_sa_tried'
+            WHERE address = %s AND bedrooms IS NULL AND property_type_source = 'census_sa'
+        """, (address,))
         conn.commit()
-        return cur.rowcount
+        return n + cur.rowcount
     finally:
         conn.close()
 
 
-def run_enrichment_batch(batch_size=100, rate_limit_seconds=10, report_interval=5, year=2026, since=None, ids=None):
+def run_enrichment_batch(batch_size=100, rate_limit_seconds=10, report_interval=5, year=2026, since=None, ids=None,
+                         jitter_seconds=0):
     """Run batch enrichment process."""
     print("=" * 70)
     print(f"BATCH 6 ENRICHMENT: {year} Properties")
@@ -440,7 +474,8 @@ def run_enrichment_batch(batch_size=100, rate_limit_seconds=10, report_interval=
     else:
         print(f"Priority: December {year} → January {year} (most recent first)")
     print(f"Batch size: {batch_size}")
-    print(f"Rate limit: {rate_limit_seconds}s between requests")
+    print(f"Rate limit: {rate_limit_seconds}s + up to {jitter_seconds}s random between requests; "
+          f"block cooldown {ENGINE_COOLDOWN // 60} min, doubling to {ENGINE_COOLDOWN_MAX // 60} min")
     print(f"Progress reports: Every {report_interval} properties")
     print()
 
@@ -485,6 +520,9 @@ def run_enrichment_batch(batch_size=100, rate_limit_seconds=10, report_interval=
         # Search web for property details
         bedrooms, property_type = search_web_for_property(
             prop['address'], prop['county'], eircode=prop.get('eircode'))
+        if bedrooms == BLOCKED:
+            print("  ⏹  Engine blocked; stopping without marking this row attempted")
+            break
 
         # A dwelling with 4+ bedrooms is a house, not an apartment. Web results
         # for large properties sometimes still carry apartment boilerplate, so
@@ -548,7 +586,7 @@ def run_enrichment_batch(batch_size=100, rate_limit_seconds=10, report_interval=
 
         # Rate limiting
         if i < len(properties):
-            time.sleep(rate_limit_seconds)
+            time.sleep(rate_limit_seconds + random.uniform(0, jitter_seconds))
 
     # Save results to logs/enrichment_results/ (resolved relative to the
     # project root so it works regardless of the current working directory)
@@ -585,18 +623,30 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Batch 6: Enrich properties by sale year')
     parser.add_argument('--batch-size', type=int, default=100, help='Number of properties to process')
     parser.add_argument('--rate-limit', type=int, default=10, help='Seconds between requests')
+    parser.add_argument('--jitter', type=int, default=0, help='Extra random 0..N seconds added to each gap')
+    parser.add_argument('--cooldown', type=int, default=ENGINE_COOLDOWN // 60,
+                        help='Minutes to skip an engine after its first block (doubles on repeat blocks)')
     parser.add_argument('--report-interval', type=int, default=5, help='Progress report every N properties')
     parser.add_argument('--year', type=int, default=2026, help='Sale year to target (default: 2026)')
     parser.add_argument('--since', type=str, default=None,
                         help='Lower sale_date bound YYYY-MM-DD (overrides year start; e.g. a fresh import window)')
     parser.add_argument('--ids-file', type=str, default=None,
                         help='File of property ids (whitespace-separated) to enrich; overrides --year/--since')
+    parser.add_argument('--single-request', choices=[e[0] for e in ENGINES], default=None,
+                        help='Make exactly one request to this engine (no retries/waits) and enrich one row; '
+                             'for the once-a-day drip feed')
 
     args = parser.parse_args()
+    if args.single_request:
+        SINGLE_REQUEST_ENGINE = args.single_request
+        args.batch_size = 1
+    ENGINE_COOLDOWN = args.cooldown * 60
+    ENGINE_COOLDOWN_MAX = max(ENGINE_COOLDOWN_MAX, ENGINE_COOLDOWN)
 
     run_enrichment_batch(
         batch_size=args.batch_size,
         rate_limit_seconds=args.rate_limit,
+        jitter_seconds=args.jitter,
         report_interval=args.report_interval,
         year=args.year,
         since=args.since,

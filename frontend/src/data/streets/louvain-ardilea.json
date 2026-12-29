@@ -81,7 +81,7 @@
       "address": "27 LOUVAIN, ARDILEA, CLONSKEAGH",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14E263"
     },
     {
@@ -97,7 +97,7 @@
       "address": "29 LOUVAIN, ARDILEA, CLONSKEAGH DUBLIN 14",
       "price": 1120000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14XE81"
     },
     {
@@ -105,7 +105,7 @@
       "address": "35 LOUVAIN, ARDILEA, ROEBUCK",
       "price": 1360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14AX73"
     },
     {
@@ -121,7 +121,7 @@
       "address": "13 LOUVAIN, ARDILEA, CLONSKEAGH DUBLIN 14",
       "price": 950000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D14DF80"
     },
     {
@@ -185,7 +185,7 @@
       "address": "15 LOUVAIN, ARDILEA, ROEBUCK RD DUBLIN 14",
       "price": 840000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

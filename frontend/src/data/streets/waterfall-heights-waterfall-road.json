@@ -1,11 +1,11 @@
 {
   "slug": "waterfall-heights-waterfall-road",
   "stats": {
-    "count": 105,
+    "count": 106,
     "median": 499999,
-    "avg": 485001,
+    "avg": 486227,
     "min": 352422,
-    "max": 540000,
+    "max": 615000,
     "firstYear": 2024,
     "lastYear": 2026
   },
@@ -28,14 +28,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 540000,
-      "avg_price": 540000,
+      "count": 2,
+      "median_price": 577500,
+      "avg_price": 577500,
       "min_price": 540000,
-      "max_price": 540000
+      "max_price": 615000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-11",
+      "address": "134 WATERFALL HEIGHTS, WATERFALL ROAD, BISHOPSTOWN",
+      "price": 615000,
+      "bedrooms": 4,
+      "propertyType": "semi-detached",
+      "eircode": "T12CK3H"
+    },
     {
       "date": "2026-10-09",
       "address": "44, WATERFALL HEIGHTS, WATERFALL ROAD",
@@ -254,26 +262,18 @@
     },
     {
       "date": "2025-07-30",
-      "address": "87 Waterfall Heights, Waterfall Road, Bishopstown",
-      "price": 440529,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2025-07-30",
       "address": "100 WATERFALL HEIGHTS, WATERFALL ROAD, BISHOPSTOWN",
       "price": 497797,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T12RR2R"
     },
     {
-      "date": "2025-07-28",
-      "address": "91 Waterfall Heights, Waterfall Road, Bishopstown",
+      "date": "2025-07-30",
+      "address": "87 Waterfall Heights, Waterfall Road, Bishopstown",
       "price": 440529,
-      "bedrooms": 5,
-      "propertyType": "semi-detached",
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -282,6 +282,14 @@
       "price": 474339,
       "bedrooms": 4,
       "propertyType": "terraced",
+      "eircode": null
+    },
+    {
+      "date": "2025-07-28",
+      "address": "91 Waterfall Heights, Waterfall Road, Bishopstown",
+      "price": 440529,
+      "bedrooms": 5,
+      "propertyType": "semi-detached",
       "eircode": null
     },
     {
@@ -427,15 +435,7 @@
       "bedrooms": 4,
       "propertyType": "house",
       "eircode": null
-    },
-    {
-      "date": "2025-03-03",
-      "address": "120 Waterfall Heights, WATERFALL ROAD, Bishopstown",
-      "price": 427313,
-      "bedrooms": 5,
-      "propertyType": "semi-detached",
-      "eircode": null
     }
   ],
-  "totalTransactions": 105
+  "totalTransactions": 106
 }

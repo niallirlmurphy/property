@@ -105,7 +105,7 @@
       "address": "19 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 2050000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04H6E8"
     },
     {
@@ -121,7 +121,7 @@
       "address": "15 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04R9C2"
     },
     {
@@ -129,7 +129,7 @@
       "address": "5 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N1N2"
     },
     {
@@ -137,7 +137,7 @@
       "address": "13 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1072500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "3 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1522500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "17 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1545000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "22 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 910000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "33 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1035000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "33 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "4 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 980000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "21 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "15 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 1381889,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04R9C2"
     },
     {
@@ -209,7 +209,7 @@
       "address": "12 BELMONT GARDENS, DONNYBROOK, DUBLIN 4",
       "price": 900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "27 Belmont Gardens, Donnybrook, Dublin 4",
       "price": 640000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

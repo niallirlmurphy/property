@@ -241,7 +241,7 @@
       "address": "466 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 720000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05Y8R9"
     },
     {
@@ -289,7 +289,7 @@
       "address": "632 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 645000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05DP38"
     },
     {
@@ -305,7 +305,7 @@
       "address": "470 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 785000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05R9F7"
     },
     {
@@ -337,7 +337,7 @@
       "address": "806 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 960000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05A060"
     },
     {
@@ -345,7 +345,7 @@
       "address": "444 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 528500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05V2K5"
     },
     {
@@ -366,19 +366,19 @@
     },
     {
       "date": "2022-09-30",
+      "address": "798 HOWTH RD, RAHENY, DUBLIN 5",
+      "price": 1125000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D05RT99"
+    },
+    {
+      "date": "2022-09-30",
       "address": "503 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 809000,
       "bedrooms": null,
       "propertyType": null,
       "eircode": "D05P089"
-    },
-    {
-      "date": "2022-09-30",
-      "address": "798 HOWTH RD, RAHENY, DUBLIN 5",
-      "price": 1125000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D05RT99"
     },
     {
       "date": "2022-08-12",
@@ -417,7 +417,7 @@
       "address": "383 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 755000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05H688"
     },
     {
@@ -441,7 +441,7 @@
       "address": "588 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 860000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05WN35"
     },
     {
@@ -457,7 +457,7 @@
       "address": "389 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 825000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05H985"
     },
     {
@@ -481,7 +481,7 @@
       "address": "434 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D05W520"
     },
     {
@@ -505,7 +505,7 @@
       "address": "371 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 707000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "454 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 725000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "570A Howth Road, Raheny, Dublin 5",
       "price": 814978,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "570B Howth Road, Raheny",
       "price": 806867,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "462 HOWTH RD, RAHENY, DUBLIN 5",
       "price": 582500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

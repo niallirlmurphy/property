@@ -14,6 +14,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import MapSearchThumb from "../components/MapSearchThumb";
 import { developmentsForArea } from "../developments";
 import CsoFigures from "../components/CsoFigures";
+import CensusHomes from "../components/CensusHomes";
 import { AreaFaq, AreaYearTable, areaFacts } from "../components/AreaInsights";
 
 function formatPrice(n: number | null) {
@@ -147,6 +148,8 @@ export default function AreaPage() {
           )}
 
           {data.cso && <CsoFigures cso={data.cso} place={config.name} areaNote />}
+
+          {data.census && <CensusHomes census={data.census} place={config.name} scope={`within ${config.radius_km} km of ${config.name}`} />}
 
           {config.image2 && (
             <img

@@ -305,7 +305,7 @@
       "address": "106 THE OVAL, TULLYVALE, CABINTEELY",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D18CK76"
     },
     {
@@ -321,7 +321,7 @@
       "address": "114 THE OVAL, TULLYVALE, CHERRYWOOD DUBLIN 18",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18XT29"
     },
     {
@@ -369,7 +369,7 @@
       "address": "6 THE OVAL, TULLYVALE, CHERRYWOOD DUBLIN 18",
       "price": 466599,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18KP92"
     },
     {
@@ -537,7 +537,7 @@
       "address": "16 THE OVAL, TULLYVALE, CABINTEELEY",
       "price": 389000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18CR97"
     }
   ],

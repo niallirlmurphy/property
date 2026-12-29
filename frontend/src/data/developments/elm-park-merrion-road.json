@@ -8,8 +8,8 @@
     "max": 1400000,
     "firstYear": 2013,
     "lastYear": 2026,
-    "recentMedian": 701057,
-    "recentCount": 61
+    "recentMedian": 700529,
+    "recentCount": 60
   },
   "trends": [
     {
@@ -129,9 +129,9 @@
   "types": [
     {
       "type": "Apartment",
-      "count": 102,
-      "median": 668723,
-      "avg": 620921
+      "count": 107,
+      "median": 667445,
+      "avg": 624801
     },
     {
       "type": "House",
@@ -294,7 +294,7 @@
       "address": "APT 225, THE LINKS, ELM PARK",
       "price": 850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -310,7 +310,7 @@
       "address": "APT 74 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
       "price": 748898,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": true
     },
     {
@@ -318,7 +318,7 @@
       "address": "APT 53 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
       "price": 550661,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": true
     },
     {
@@ -326,7 +326,7 @@
       "address": "APT 76 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
       "price": 572687,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": true
     },
     {
@@ -358,7 +358,7 @@
       "address": "APT 54 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
       "price": 577092,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": true
     },
     {
@@ -555,19 +555,19 @@
     },
     {
       "date": "2025-07-24",
-      "address": "APT 23 - THE LINKS, ELM PARK, MERRION ROAD",
-      "price": 815000,
-      "bedrooms": 2,
-      "propertyType": "apartment",
-      "newHome": false
-    },
-    {
-      "date": "2025-07-24",
       "address": "APT.35 - THE GARDENS, ELMPARK GREEN, MERRION ROAD",
       "price": 612335,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
+    },
+    {
+      "date": "2025-07-24",
+      "address": "APT 23 - THE LINKS, ELM PARK, MERRION ROAD",
+      "price": 815000,
+      "bedrooms": 2,
+      "propertyType": "apartment",
+      "newHome": false
     },
     {
       "date": "2025-07-16",
@@ -635,17 +635,17 @@
     },
     {
       "date": "2025-05-16",
-      "address": "46 The Gardens Elmpark Green, Dublin 4",
-      "price": 616741,
-      "bedrooms": 3,
+      "address": "APT 24 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
+      "price": 572687,
+      "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
     },
     {
       "date": "2025-05-16",
-      "address": "APT 24 THE GARDENS AT ELMPARK GREEN, MERRION ROAD, DUBLIN 4",
-      "price": 572687,
-      "bedrooms": null,
+      "address": "46 The Gardens Elmpark Green, Dublin 4",
+      "price": 616741,
+      "bedrooms": 3,
       "propertyType": "apartment",
       "newHome": true
     }

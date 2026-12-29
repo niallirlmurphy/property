@@ -177,7 +177,7 @@
       "address": "53 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04V5Y3"
     },
     {
@@ -185,7 +185,7 @@
       "address": "5 NUTLEY ROAD, DONNYBROOK, DUBLIN 4",
       "price": 1775000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04W2P1"
     },
     {
@@ -225,7 +225,7 @@
       "address": "37 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "6 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A4A7"
     },
     {
@@ -241,7 +241,7 @@
       "address": "2A NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "43 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "6 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A4A7"
     },
     {
@@ -265,7 +265,7 @@
       "address": "46 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "55 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "53 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 1190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04V5Y3"
     },
     {
@@ -297,7 +297,7 @@
       "address": "63 NUTLEY RD, DONNYBROOK, DUBLIN 4",
       "price": 2150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "25 Nutley Road, Donnybrook, Dublin 4",
       "price": 1080000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "15 Nutley Road, Donnybrook",
       "price": 940000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "49 Nutley Road, Donnybrook",
       "price": 1209000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -89,7 +89,7 @@
       "address": "8 MARLBOROUGH RD, GLENAGEARY, DUBLIN",
       "price": 6500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96X2X3"
     },
     {
@@ -97,7 +97,7 @@
       "address": "23B Marlborough Road, Glenageary, County Dublin",
       "price": 1453744,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "27 MARLBOROUGH RD, GLENAGEARY, DUBLIN",
       "price": 1975000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "16 MARLBOROUGH RD, GLENAGEARY, DUN LAOGHAIRE",
       "price": 1580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "23 MARLBOROUGH RD, GLENAGEARY, DUBLIN",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "20 Marlborough Road, Glenageary, Co. Dublin",
       "price": 1700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

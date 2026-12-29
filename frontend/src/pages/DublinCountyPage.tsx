@@ -7,7 +7,8 @@ import ValuationCta from "../components/ValuationCta";
 import StreetLevelAnalysis from "../components/StreetLevelAnalysis";
 import { usePageMeta } from "../hooks/usePageMeta";
 import CsoFigures from "../components/CsoFigures";
-import type { CsoSlice } from "../types";
+import CensusHomes from "../components/CensusHomes";
+import type { CensusHomes as CensusHomesData, CsoSlice } from "../types";
 
 function formatPrice(n: number) {
   return "€" + Math.round(n).toLocaleString("en-IE");
@@ -55,7 +56,7 @@ const MOST_AFFORDABLE = [...POSTCODE_DATA].sort((a, b) => a.medianPrice - b.medi
 const MOST_ACTIVE = [...POSTCODE_DATA].sort((a, b) => b.txCount - a.txCount)[0];
 
 export default function DublinCountyPage() {
-  const baked = useLoaderData() as { cso: CsoSlice } | null;
+  const baked = useLoaderData() as { cso: CsoSlice; census?: CensusHomesData } | null;
   // SEO meta tags with breadcrumbs
   const meta = usePageMeta(
     "Dublin Property Prices by Postcode",
@@ -156,6 +157,7 @@ export default function DublinCountyPage() {
       </section>
 
       {baked?.cso && <CsoFigures cso={baked.cso} place="County Dublin" />}
+      {baked?.census && <CensusHomes census={baked.census} place="County Dublin" scope="in County Dublin" />}
 
       <ValuationCta place="Dublin" />
 

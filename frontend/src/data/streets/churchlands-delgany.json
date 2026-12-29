@@ -1,9 +1,9 @@
 {
   "slug": "churchlands-delgany",
   "stats": {
-    "count": 109,
+    "count": 111,
     "median": 574999,
-    "avg": 558844,
+    "avg": 558497,
     "min": 348100,
     "max": 925000,
     "firstYear": 2020,
@@ -60,9 +60,9 @@
     },
     {
       "year": 2026,
-      "count": 16,
+      "count": 18,
       "median_price": 554603,
-      "avg_price": 522808,
+      "avg_price": 524674,
       "min_price": 348100,
       "max_price": 750000
     }
@@ -73,7 +73,7 @@
       "address": "26 CHURCHLANDS, DELGANY, CO WICKLOW",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63TE28"
     },
     {
@@ -89,7 +89,7 @@
       "address": "118 Churchlands, Delgany",
       "price": 515418,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,8 +97,16 @@
       "address": "123 Churchlands, Delgany",
       "price": 435780,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
+    },
+    {
+      "date": "2026-11-06",
+      "address": "125 CHURCHLANDS, DELGANY, WICKLOW",
+      "price": 426605,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "A63H0V9"
     },
     {
       "date": "2026-11-05",
@@ -109,11 +117,19 @@
       "eircode": "A63C9W2"
     },
     {
+      "date": "2026-11-05",
+      "address": "121 CHURCHLANDS, DELGANY, WICKLOW",
+      "price": 524229,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "A63V4H7"
+    },
+    {
       "date": "2026-11-04",
       "address": "128 CHURCHLANDS, DELGANY, WICKLOW",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y9V4"
     },
     {
@@ -129,7 +145,7 @@
       "address": "51 CHURCHLANDS, DELGANY, CO. WICKLOW",
       "price": 506607,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YF30"
     },
     {
@@ -169,7 +185,7 @@
       "address": "131 Churchlands, Delgany",
       "price": 506607,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +209,7 @@
       "address": "135 Churchlands, Delgany",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +233,7 @@
       "address": "93 Churchlands, Delgany",
       "price": 550650,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +241,7 @@
       "address": "94 Churchlands, Delgany",
       "price": 528600,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +257,7 @@
       "address": "No 96, Churchlands, Delgany",
       "price": 550661,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +265,7 @@
       "address": "100 Churchlands, Delgany",
       "price": 528634,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +273,7 @@
       "address": "97 CHURCHLANDS, DELGANY",
       "price": 528634,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +289,7 @@
       "address": "102 Churchlands, Delgany",
       "price": 537444,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +297,7 @@
       "address": "99 Churchlands, Delgany",
       "price": 537444,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +313,7 @@
       "address": "103 Churchlands, Delgany",
       "price": 528634,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +321,7 @@
       "address": "104 Churchlands, Delgany",
       "price": 559471,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +329,7 @@
       "address": "101 Churchlands, Delgany, Co Wicklow",
       "price": 537445,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +337,7 @@
       "address": "21 CHURCHLANDS, DELGANY, CO. WICKLOW",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63FX43"
     },
     {
@@ -337,7 +353,7 @@
       "address": "1 Churchlands, Delgany",
       "price": 612334,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +361,7 @@
       "address": "55 Churchlands, Delgany",
       "price": 612335,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63VH30"
     },
     {
@@ -353,7 +369,7 @@
       "address": "67 CHURCHLANDS, DELGANY, CO WICKLOW",
       "price": 680000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X6R6"
     },
     {
@@ -361,7 +377,7 @@
       "address": "83 Churchlands, Delgany",
       "price": 559471,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +393,7 @@
       "address": "91 Churchlands, Delgany",
       "price": 528635,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +401,7 @@
       "address": "90 Churchlands, Delgany",
       "price": 524229,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,13 +409,21 @@
       "address": "89 Churchlands, Delgany",
       "price": 506607,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2023-10-27",
       "address": "88 Churchlands, Delgany",
       "price": 524229,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2023-10-19",
+      "address": "86 Churchlands, Delgany, Co. Wicklow",
+      "price": 537445,
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
@@ -413,19 +437,11 @@
       "eircode": null
     },
     {
-      "date": "2023-10-19",
-      "address": "86 Churchlands, Delgany, Co. Wicklow",
-      "price": 537445,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
       "date": "2023-09-27",
       "address": "87 Churchlands, Delgany",
       "price": 528635,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +449,7 @@
       "address": "82 Churchlands, Delgany",
       "price": 480176,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -451,23 +467,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2023-07-20",
-      "address": "77 Churchlands, Delgany, Wicklow",
-      "price": 475771,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "A63N2N0"
-    },
-    {
-      "date": "2023-07-18",
-      "address": "78 Churchlands, Delgany",
-      "price": 475770,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 109
+  "totalTransactions": 111
 }

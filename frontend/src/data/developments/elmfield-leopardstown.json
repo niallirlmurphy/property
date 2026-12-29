@@ -257,24 +257,8 @@
     },
     {
       "date": "2018-06-06",
-      "address": "Apartment 10 The Beeches, Elmfield, Leopardstown",
-      "price": 321302,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
       "address": "Apartment 13 The Beeches, Elmfield, Leopardstown",
       "price": 321296,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 41 The Sycamore, Elmfield, Leopardstown",
-      "price": 322224,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
@@ -289,64 +273,8 @@
     },
     {
       "date": "2018-06-06",
-      "address": "Apartment 1 The Beeches, Elmfield, Leopardstown",
-      "price": 264654,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 17 The Beeches, Elmfield, Leopardstown",
-      "price": 322593,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 18 The Beeches, Elmfield, Leopardstown",
-      "price": 320827,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 27 The Beeches, Elmfield, Leopardstown",
-      "price": 391956,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 6 The Beeches, Elmfield, Leopardstown",
-      "price": 322990,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 7 The Beeches, Elmfield, Leopardstown",
-      "price": 321296,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 7 The Sycamore, Elmfield, Leopardstown",
-      "price": 265217,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-06-06",
-      "address": "Apartment 14 The Sycamore, Elmfield, Leopardstown",
-      "price": 323034,
+      "address": "Apartment 10 The Beeches, Elmfield, Leopardstown",
+      "price": 321302,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
@@ -379,6 +307,14 @@
       "date": "2018-06-06",
       "address": "Apartment 14 The Beeches, Elmfield, Leopardstown",
       "price": 321485,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 14 The Sycamore, Elmfield, Leopardstown",
+      "price": 323034,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
@@ -537,8 +473,72 @@
     },
     {
       "date": "2018-06-06",
+      "address": "Apartment 41 The Sycamore, Elmfield, Leopardstown",
+      "price": 322224,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
       "address": "Apartment 5 The Beeches, Elmfield, Leopardstown",
       "price": 320827,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 1 The Beeches, Elmfield, Leopardstown",
+      "price": 264654,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 17 The Beeches, Elmfield, Leopardstown",
+      "price": 322593,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 18 The Beeches, Elmfield, Leopardstown",
+      "price": 320827,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 27 The Beeches, Elmfield, Leopardstown",
+      "price": 391956,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 6 The Beeches, Elmfield, Leopardstown",
+      "price": 322990,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 7 The Beeches, Elmfield, Leopardstown",
+      "price": 321296,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-06-06",
+      "address": "Apartment 7 The Sycamore, Elmfield, Leopardstown",
+      "price": 265217,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true

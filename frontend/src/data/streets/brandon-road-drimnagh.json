@@ -174,19 +174,19 @@
     },
     {
       "date": "2026-04-17",
-      "address": "257 BRANDON RD, DRIMNAGH, DUBLIN 12",
-      "price": 450000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D12Y045"
-    },
-    {
-      "date": "2026-04-17",
       "address": "184 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 455000,
       "bedrooms": 3,
       "propertyType": "terraced",
       "eircode": "D12KC60"
+    },
+    {
+      "date": "2026-04-17",
+      "address": "257 BRANDON RD, DRIMNAGH, DUBLIN 12",
+      "price": 450000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D12Y045"
     },
     {
       "date": "2026-03-09",
@@ -265,7 +265,7 @@
       "address": "30 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 473000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12X0K5"
     },
     {
@@ -281,7 +281,7 @@
       "address": "106 BRANDON RD, DRIMNAGH, DUBLIN CITY",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12V620"
     },
     {
@@ -289,7 +289,7 @@
       "address": "295 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12AK16"
     },
     {
@@ -297,7 +297,7 @@
       "address": "59 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 462500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12T6T0"
     },
     {
@@ -305,7 +305,7 @@
       "address": "33 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y8W3"
     },
     {
@@ -313,7 +313,7 @@
       "address": "136 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 328000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12WD39"
     },
     {
@@ -321,7 +321,7 @@
       "address": "48 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 378000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12T6Y7"
     },
     {
@@ -329,7 +329,7 @@
       "address": "190 BRANDON ROAD, DRIMNAGH, DUBLIN 12",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12R996"
     },
     {
@@ -353,7 +353,7 @@
       "address": "76 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E0H3"
     },
     {
@@ -361,7 +361,7 @@
       "address": "108 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12HC57"
     },
     {
@@ -369,7 +369,7 @@
       "address": "35 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C5R3"
     },
     {
@@ -385,7 +385,7 @@
       "address": "158 BRANDON ROAD, DRIMNAGH, DUBLIN 12",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12T638"
     },
     {
@@ -393,7 +393,7 @@
       "address": "29 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12PD7W"
     },
     {
@@ -433,7 +433,7 @@
       "address": "124 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E2AE"
     },
     {
@@ -441,7 +441,7 @@
       "address": "56 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12N978"
     },
     {
@@ -449,7 +449,7 @@
       "address": "25 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12W6F8"
     },
     {
@@ -465,7 +465,7 @@
       "address": "9 BRANDON ROAD, DRIMNAGH, DUBLIN 12",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12E2H6"
     },
     {
@@ -473,7 +473,7 @@
       "address": "2 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 195000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12W9N2"
     },
     {
@@ -481,7 +481,7 @@
       "address": "174 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "67 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "86 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "32 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 286000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "64 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "35 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 304000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C5R3"
     },
     {
@@ -545,7 +545,7 @@
       "address": "128 BRANDON RD, DRIMNAGH, DUBLIN 12",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

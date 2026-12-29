@@ -97,7 +97,7 @@
       "address": "12 ALBANY RD, RANELAGH, DUBLIN 6",
       "price": 1675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "9 ALBANY RD, RANELAGH, DUBLIN 6",
       "price": 1645000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "34 ALBANY RD, RANELAGH, DUBLIN 6",
       "price": 790000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "5 ALBANY RD, RANELAGH, DUBLIN 6",
       "price": 3100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "23  Albany Road, Ranelagh",
       "price": 850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "29 albany road, ranelagh",
       "price": 900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "28 Albany Road, Ranelagh, Dublin 6",
       "price": 1460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

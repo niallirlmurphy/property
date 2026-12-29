@@ -1,9 +1,9 @@
 {
   "slug": "strand-road-sandymount",
   "stats": {
-    "count": 51,
+    "count": 52,
     "median": 1275000,
-    "avg": 1333452,
+    "avg": 1329924,
     "min": 350000,
     "max": 3400000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 5,
-      "median_price": 1600000,
-      "avg_price": 1387382,
+      "count": 6,
+      "median_price": 1375000,
+      "avg_price": 1347819,
       "min_price": 500000,
       "max_price": 1960000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-04",
+      "address": "167B STRAND RD, SANDYMOUNT, STRAND RD DUBLIN 4",
+      "price": 1150000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D04V3Y4"
+    },
     {
       "date": "2026-10-02",
       "address": "79 STRAND ROAD, SANDYMOUNT, DUBLIN 4",
@@ -161,7 +169,7 @@
       "address": "91A STRAND RD, SANDYMOUNT, STRAND RD DUBLIN 4",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04KH72"
     },
     {
@@ -273,7 +281,7 @@
       "address": "77 STRAND ROAD, SANDYMOUNT, DUBLIN4",
       "price": 1675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04T6C1"
     },
     {
@@ -313,7 +321,7 @@
       "address": "83A STRAND RD, SANDYMOUNT, DUBLIN 4",
       "price": 825000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X2Y2"
     },
     {
@@ -345,7 +353,7 @@
       "address": "203 STRAND ROAD, SANDYMOUNT, DUBLIN 4",
       "price": 1410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E9R7"
     },
     {
@@ -353,7 +361,7 @@
       "address": "81A STRAND RD, SANDYMOUNT, DUBLIN 4",
       "price": 875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +377,7 @@
       "address": "169B STRAND RD, SANDYMOUNT, STRAND RD DUBLIN 4",
       "price": 1625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +417,7 @@
       "address": "77 Strand Road, Sandymount",
       "price": 975000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +449,7 @@
       "address": "81 STRAND RD, SANDYMOUNT, DUBLIN 4",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +489,7 @@
       "address": "155 STRAND RD, SANDYMOUNT, DUBLIN 4",
       "price": 1150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "12 Strand Road, Sandymount",
       "price": 1620000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +513,7 @@
       "address": "103 Strand Road, Sandymount, Dublin 4",
       "price": 1460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +521,7 @@
       "address": "85 Strand Road, Sandymount",
       "price": 935000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +537,7 @@
       "address": "107 Strand Road, Sandymount",
       "price": 1070000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,17 +545,9 @@
       "address": "1 Strand Road, Sandymount, Dublin 4",
       "price": 522500,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2011-11-09",
-      "address": "85A Strand Road, Sandymount, Dublin 4",
-      "price": 350000,
-      "bedrooms": 2,
-      "propertyType": "semi-detached",
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 51
+  "totalTransactions": 52
 }

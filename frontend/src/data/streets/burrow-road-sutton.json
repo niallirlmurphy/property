@@ -97,7 +97,7 @@
       "address": "5 BURROW RD, SUTTON, DUBLIN 13",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13Y7V0"
     },
     {
@@ -113,7 +113,7 @@
       "address": "17 BURROW RD, SUTTON, DUBLIN 13",
       "price": 1700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13Y5W4"
     },
     {
@@ -121,7 +121,7 @@
       "address": "19 BURROW RD, SUTTON, DUBLIN 13",
       "price": 1075000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "12 Burrow Road, Sutton",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "9a burrow rd, sutton",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

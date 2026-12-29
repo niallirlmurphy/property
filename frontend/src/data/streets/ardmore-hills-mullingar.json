@@ -1,9 +1,9 @@
 {
   "slug": "ardmore-hills-mullingar",
   "stats": {
-    "count": 111,
-    "median": 399950,
-    "avg": 390604,
+    "count": 113,
+    "median": 400000,
+    "avg": 391434,
     "min": 202643,
     "max": 550000,
     "firstYear": 2010,
@@ -108,20 +108,36 @@
     },
     {
       "year": 2026,
-      "count": 20,
-      "median_price": 485000,
-      "avg_price": 478675,
+      "count": 22,
+      "median_price": 477500,
+      "avg_price": 474932,
       "min_price": 352423,
       "max_price": 528634
     }
   ],
   "transactions": [
     {
+      "date": "2026-12-07",
+      "address": "226 Ardmore Hills, Mullingar",
+      "price": 387665,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2026-12-02",
       "address": "225 Ardmore Hills, Mullingar",
       "price": 370044,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2026-12-02",
+      "address": "223 Ardmore Hills, Mullingar, Co. Westmeath",
+      "price": 383260,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +153,7 @@
       "address": "133 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 497500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91E8DW"
     },
     {
@@ -145,7 +161,7 @@
       "address": "219 ARDMORE HILLS, MULLINGAR",
       "price": 414096,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +289,7 @@
       "address": "114 ARDMORE HILLS, MULLINGAR, CO WESTMEATH",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91THF6"
     },
     {
@@ -305,7 +321,7 @@
       "address": "95 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 518000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91D9C6"
     },
     {
@@ -313,7 +329,7 @@
       "address": "92 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91W1C5"
     },
     {
@@ -321,7 +337,7 @@
       "address": "137 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 361000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91AHW6"
     },
     {
@@ -337,7 +353,7 @@
       "address": "170 Ardmore Hills, Mullingar",
       "price": 380600,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +361,7 @@
       "address": "23 ARDMORE HILLS, MULLINGAR, CO WESTMEATH",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91A9W7"
     },
     {
@@ -353,7 +369,7 @@
       "address": "99 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91F4A3"
     },
     {
@@ -361,7 +377,7 @@
       "address": "123 ARDMORE HILLS, MULLINGAR, CO. WESTMEATH",
       "price": 337000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91CFN2"
     },
     {
@@ -369,7 +385,7 @@
       "address": "172 Ardmore Hills, Mullingar",
       "price": 354626,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +393,7 @@
       "address": "171 Ardmore Hills, Mullingar",
       "price": 372247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +409,7 @@
       "address": "175 Ardmore Hills, Mullingar",
       "price": 374450,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +417,7 @@
       "address": "173 Ardmore Hills, Mullingar",
       "price": 365639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +425,7 @@
       "address": "177 Ardmore Hills, Mullingar",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +433,7 @@
       "address": "178 Ardmore Hills, Mullingar",
       "price": 365639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +441,7 @@
       "address": "179 Ardmore Hills, Mullingar, Co Westmeath",
       "price": 365639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +449,7 @@
       "address": "180 Ardmore Hills, Mullingar",
       "price": 396476,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +457,7 @@
       "address": "182 Ardmore Hills, Mullingar",
       "price": 365640,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +465,7 @@
       "address": "181 Ardmore HIlls, Mullingar",
       "price": 365639,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +473,7 @@
       "address": "79 Ardmore Hills, Mullingar",
       "price": 513216,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +481,7 @@
       "address": "183 Ardmore Hills, Mullingar",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +489,7 @@
       "address": "29 ARDMORE HILLS, MULLINGAR, WESTMEATH",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "N91W3C6"
     },
     {
@@ -481,7 +497,7 @@
       "address": "80  Ardmore Hills, Mullingar",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +505,7 @@
       "address": "81 Ardmore hills, Mullingar, county Westmeath",
       "price": 475771,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,25 +513,9 @@
       "address": "82 ARDMORE HILLS, MULLINGAR",
       "price": 440088,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-07-13",
-      "address": "9 ARDMORE HILLS, MULLINGAR, WESTMEATH",
-      "price": 496000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "N91D9W2"
-    },
-    {
-      "date": "2022-06-10",
-      "address": "168 Ardmore Hills, Mullingar",
-      "price": 317181,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 111
+  "totalTransactions": 113
 }

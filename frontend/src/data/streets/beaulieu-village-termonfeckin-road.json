@@ -1,9 +1,9 @@
 {
   "slug": "beaulieu-village-termonfeckin-road",
   "stats": {
-    "count": 164,
+    "count": 165,
     "median": 269950,
-    "avg": 294956,
+    "avg": 294532,
     "min": 191629,
     "max": 449339,
     "firstYear": 2018,
@@ -76,14 +76,22 @@
     },
     {
       "year": 2026,
-      "count": 6,
-      "median_price": 403975,
-      "avg_price": 365483,
+      "count": 7,
+      "median_price": 388000,
+      "avg_price": 345414,
       "min_price": 198238,
       "max_price": 449339
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-04",
+      "address": "155 BEAULIEU VILLAGE, Termonfeckin Road, Drogheda",
+      "price": 198238,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
     {
       "date": "2026-10-14",
       "address": "68 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGHEDA",
@@ -249,7 +257,7 @@
       "address": "203  Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +265,7 @@
       "address": "204 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +273,7 @@
       "address": "171 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 272247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +281,7 @@
       "address": "169 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 314537,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +289,7 @@
       "address": "176 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 268700,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +297,7 @@
       "address": "174 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +305,7 @@
       "address": "178 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +313,7 @@
       "address": "170 BEAULIEU VILLAGE, TERMONFECKIN RD, DROGHEDA",
       "price": 272247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +321,7 @@
       "address": "179 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +329,7 @@
       "address": "175 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGHEDA",
       "price": 268722,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +337,7 @@
       "address": "38 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGHEDA",
       "price": 378000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92TXE4"
     },
     {
@@ -337,7 +345,7 @@
       "address": "194, Beaulieu Village, Termonfeckin Road",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +353,7 @@
       "address": "196 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +361,7 @@
       "address": "192 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +369,7 @@
       "address": "195 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 281938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +377,7 @@
       "address": "19 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGHEDA",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92NVY7"
     },
     {
@@ -377,7 +385,7 @@
       "address": "188 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 264273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +393,7 @@
       "address": "182 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGHEDA",
       "price": 281938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +401,7 @@
       "address": "189 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 281938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +409,7 @@
       "address": "9 BEAULIEU VILLAGE, TERMONFECKIN ROAD, NEWTOWNSTALABAN",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92X59C"
     },
     {
@@ -409,7 +417,7 @@
       "address": "191 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 306607,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +425,7 @@
       "address": "183 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 264273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +433,7 @@
       "address": "184 Beaulieu Village, Termonfeckin Rd, Drogheda",
       "price": 264273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,15 +441,7 @@
       "address": "187 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 256387,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-12-14",
-      "address": "180 beaulieu village, termonfeckin road, drogheda",
-      "price": 306608,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,15 @@
       "address": "190 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2023-12-14",
+      "address": "180 beaulieu village, termonfeckin road, drogheda",
+      "price": 306608,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +465,7 @@
       "address": "185 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 281938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "71 BEAULIEU VILLAGE, TERMONFECKIN ROAD, DROGEDA",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A92E93X"
     },
     {
@@ -473,17 +481,9 @@
       "address": "144 Beaulieu Village, Termonfeckin Road, Drogheda",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-08-18",
-      "address": "143 Beaulieu Village, Termonfeckin Road, Drogheda",
-      "price": 303964,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 164
+  "totalTransactions": 165
 }

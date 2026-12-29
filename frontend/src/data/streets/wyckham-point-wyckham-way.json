@@ -1,9 +1,9 @@
 {
   "slug": "wyckham-point-wyckham-way",
   "stats": {
-    "count": 120,
+    "count": 121,
     "median": 370000,
-    "avg": 388110,
+    "avg": 390027,
     "min": 84234,
     "max": 799000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 576000,
-      "avg_price": 576000,
+      "count": 3,
+      "median_price": 582000,
+      "avg_price": 590667,
       "min_price": 570000,
-      "max_price": 582000
+      "max_price": 620000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-07",
+      "address": "76 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 14",
+      "price": 620000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "D16T652"
+    },
     {
       "date": "2026-06-29",
       "address": "201 WYCKHAM POINT, WYCKHAM WAY, BALINTEER DUBLIN 14",
@@ -161,7 +169,7 @@
       "address": "55 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 582000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16YE68"
     },
     {
@@ -225,7 +233,7 @@
       "address": "146 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 14",
       "price": 208777,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16CE41"
     },
     {
@@ -233,7 +241,7 @@
       "address": "151 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 710000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16D9A8"
     },
     {
@@ -241,7 +249,7 @@
       "address": "153 WYCKHAM POINT, WYCKHAM WAY, DUBDRUM",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16HV41"
     },
     {
@@ -257,7 +265,7 @@
       "address": "127 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16X201"
     },
     {
@@ -273,7 +281,7 @@
       "address": "100 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16T382"
     },
     {
@@ -281,7 +289,7 @@
       "address": "173 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 421000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16AA01"
     },
     {
@@ -289,7 +297,7 @@
       "address": "299 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16WR91"
     },
     {
@@ -297,7 +305,7 @@
       "address": "143 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 545000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16RV69"
     },
     {
@@ -305,7 +313,7 @@
       "address": "225 WYCKHAM POINT, WYCKHAM WAY, DUBLIN 16",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16FD70"
     },
     {
@@ -313,7 +321,7 @@
       "address": "18 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16C925"
     },
     {
@@ -321,7 +329,7 @@
       "address": "42 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 443000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16TR96"
     },
     {
@@ -329,7 +337,7 @@
       "address": "101 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 490000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16P4A6"
     },
     {
@@ -337,7 +345,7 @@
       "address": "169 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16RN09"
     },
     {
@@ -353,7 +361,7 @@
       "address": "87 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16N573"
     },
     {
@@ -361,7 +369,7 @@
       "address": "139 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16FK02"
     },
     {
@@ -369,7 +377,7 @@
       "address": "140 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 620000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16E863"
     },
     {
@@ -401,7 +409,7 @@
       "address": "291 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 383000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -409,7 +417,7 @@
       "address": "280 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -417,7 +425,7 @@
       "address": "257 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -433,7 +441,7 @@
       "address": "49  WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 399000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -441,7 +449,7 @@
       "address": "184 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 452000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -449,7 +457,7 @@
       "address": "221 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -457,7 +465,7 @@
       "address": "91 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "15 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 372000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -473,7 +481,7 @@
       "address": "61 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -481,7 +489,7 @@
       "address": "68 WYCKHAM POINT, WYCKHAM WAY, BALLINTEER DUBLIN 16",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "229 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 342000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -505,7 +513,7 @@
       "address": "153 WYCKHAM POINT, WYCKHAM WAY, DUBDRUM",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D16HV41"
     },
     {
@@ -513,7 +521,7 @@
       "address": "37 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 397500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "108 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -529,7 +537,7 @@
       "address": "67 WYCKHAM POINT, WYCKHAM WAY, DUBLIN 16",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -537,17 +545,9 @@
       "address": "133 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
       "price": 490000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-04-20",
-      "address": "276 WYCKHAM POINT, WYCKHAM WAY, DUNDRUM DUBLIN 16",
-      "price": 476000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     }
   ],
-  "totalTransactions": 120
+  "totalTransactions": 121
 }

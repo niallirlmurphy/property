@@ -209,7 +209,7 @@
       "address": "272 BEECHPARK, LEIXLIP, COUNTY KILDARE",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23P029"
     },
     {
@@ -217,7 +217,7 @@
       "address": "122 BEECHPARK, LEIXLIP, KILDARE",
       "price": 140000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23N889"
     },
     {
@@ -273,7 +273,7 @@
       "address": "225 BEECHPARK, LEIXLIP, KILDARE",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "272 Beechpark, Leixlip, County Kildare",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W23P029"
     },
     {

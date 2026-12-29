@@ -8,10 +8,29 @@
   "radius_km": 2.0,
   "total_count": 10,
   "median_price": 296000.0,
-  "avg_price": 291612,
+  "avg_price": 297725,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 825924,
+      "sale_date": "2026-12-10",
+      "address": "7 Fionnán Mór, Coosan, Athlone",
+      "county": "Westmeath",
+      "eircode": null,
+      "price": 436123.35,
+      "not_full_market_price": false,
+      "vat_exclusive": true,
+      "description": "New Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.43357,
+      "longitude": -7.945543,
+      "routing_key": null,
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 495000.0,
+      "distance_m": 1329.45016909
+    },
     {
       "id": 824503,
       "sale_date": "2026-12-09",
@@ -27,7 +46,7 @@
       "longitude": -7.945543,
       "routing_key": null,
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 494999.61,
       "distance_m": 1329.45016909
     },
@@ -65,7 +84,7 @@
       "longitude": -7.942053,
       "routing_key": "N37",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 260000.0,
       "distance_m": 1527.70951049
     },
@@ -103,7 +122,7 @@
       "longitude": -7.917743,
       "routing_key": "N37",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 300000.0,
       "distance_m": 1128.93688909
     },
@@ -141,7 +160,7 @@
       "longitude": -7.934751,
       "routing_key": "N37",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "apartment",
       "price_incl_vat": 190000.0,
       "distance_m": 467.29822502
     },
@@ -182,25 +201,6 @@
       "property_type": null,
       "price_incl_vat": 250000.0,
       "distance_m": 1129.44693316
-    },
-    {
-      "id": 822073,
-      "sale_date": "2026-11-27",
-      "address": "38 DRUMACONN, CORNAMADDY, ATHLONE",
-      "county": "Westmeath",
-      "eircode": "N37P7N2",
-      "price": 375000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.435161,
-      "longitude": -7.906551,
-      "routing_key": "N37",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 375000.0,
-      "distance_m": 1899.84424101
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 182,
+      "count": 184,
       "median_price": 296000.0,
-      "avg_price": 301700.0,
+      "avg_price": 302562.0,
       "min_price": 60000.0,
       "max_price": 770000.0
     }

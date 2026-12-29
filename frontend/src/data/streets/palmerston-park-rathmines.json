@@ -65,7 +65,7 @@
       "address": "8 PALMERSTON PARK, RATHMINES, DUBLIN",
       "price": 3850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06F577"
     },
     {
@@ -81,7 +81,7 @@
       "address": "5 PALMERSTON PARK, RATHMINES, DUBLIN",
       "price": 2530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06FN20"
     },
     {
@@ -89,7 +89,7 @@
       "address": "7 PALMERSTON PARK, RATHMINES, DUBLIN",
       "price": 3100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "11 PALMERSTON PARK, RATHMINES, DUBLIN 6",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "8 Palmerston Park, Rathmines",
       "price": 1900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "7 Palmerston Park, Rathmines",
       "price": 1800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

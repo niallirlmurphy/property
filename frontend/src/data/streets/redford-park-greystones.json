@@ -177,7 +177,7 @@
       "address": "256 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 830000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63PF70"
     },
     {
@@ -193,7 +193,7 @@
       "address": "241 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DH98"
     },
     {
@@ -281,7 +281,7 @@
       "address": "98 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 546000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63R582"
     },
     {
@@ -297,7 +297,7 @@
       "address": "315 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 545000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63N840"
     },
     {
@@ -305,7 +305,7 @@
       "address": "161 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63HT02"
     },
     {
@@ -313,7 +313,7 @@
       "address": "311 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63KH57"
     },
     {
@@ -337,7 +337,7 @@
       "address": "314 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YC98"
     },
     {
@@ -345,7 +345,7 @@
       "address": "241 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DH98"
     },
     {
@@ -361,7 +361,7 @@
       "address": "195 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 448500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63PY19"
     },
     {
@@ -369,7 +369,7 @@
       "address": "105 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X393"
     },
     {
@@ -385,7 +385,7 @@
       "address": "134 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 770000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63CP46"
     },
     {
@@ -393,7 +393,7 @@
       "address": "156 REDFORD PARK, GREYSTONES, BRAY",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YR02"
     },
     {
@@ -401,7 +401,7 @@
       "address": "164 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y282"
     },
     {
@@ -409,7 +409,7 @@
       "address": "280 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63W327"
     },
     {
@@ -417,7 +417,7 @@
       "address": "235 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X296"
     },
     {
@@ -449,7 +449,7 @@
       "address": "96 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63WP66"
     },
     {
@@ -457,7 +457,7 @@
       "address": "185 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y067"
     },
     {
@@ -465,7 +465,7 @@
       "address": "113 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 448500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63FX44"
     },
     {
@@ -481,7 +481,7 @@
       "address": "317 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 376000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63XD81"
     },
     {
@@ -497,7 +497,7 @@
       "address": "127 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 570000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y864"
     },
     {
@@ -505,7 +505,7 @@
       "address": "321 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DN88"
     },
     {
@@ -513,7 +513,7 @@
       "address": "192 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63CF40"
     },
     {
@@ -521,7 +521,7 @@
       "address": "146 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63TW62"
     },
     {
@@ -529,7 +529,7 @@
       "address": "279 REDFORD PARK, GREYSTONES, WICKLOW",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "246 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 396200,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -545,7 +545,7 @@
       "address": "191 REDFORD PARK, GREYSTONES, CO WICKLOW",
       "price": 224000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

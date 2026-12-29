@@ -153,7 +153,7 @@
       "address": "186  CHURCHFIELDS, ASHBOURNE, CO. MEATH",
       "price": 517000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84X337"
     },
     {
@@ -201,7 +201,7 @@
       "address": "61 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84YX74"
     },
     {
@@ -209,7 +209,7 @@
       "address": "191 CHURCHFIELDS, ASHBOURNE, COUNTY MEATH",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84YY07"
     },
     {
@@ -217,7 +217,7 @@
       "address": "207 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 433750,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84Y902"
     },
     {
@@ -233,7 +233,7 @@
       "address": "127 CHURCHFIELDS, ASHBOURNE, COUNTY MEATH",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84RH70"
     },
     {
@@ -241,7 +241,7 @@
       "address": "50 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A84N289"
     },
     {
@@ -249,7 +249,7 @@
       "address": "180 CHURCHFIELDS, ASHBOURNE, CO. MEATH",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "203 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 278000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "155 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "39 CHURCHFIELDS, ASHBOURNE, CO MEATH",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "11 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 235500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "212 CHURCHFIELDS, ASHBOURNE, MEATH",
       "price": 343000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "2 Churchfields, Ashbourne",
       "price": 314079,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "113 Churchfields, Ashbourne",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "35 Churchfields, Ashbourne",
       "price": 261000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "13 Churchfields, Ashbourne",
       "price": 265621,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "97 Churchfields, Ashbourne, County Meath",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,15 +345,7 @@
       "address": "1 Churchfields, Ashbourne",
       "price": 314079,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-08-01",
-      "address": "104 CHURCHFIELDS, ASHBOURNE, CO MEATH",
-      "price": 299559,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +353,15 @@
       "address": "7 Churchfields, Ashbourne",
       "price": 422764,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2017-08-01",
+      "address": "104 CHURCHFIELDS, ASHBOURNE, CO MEATH",
+      "price": 299559,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "109 Churchfields, Ashbourne",
       "price": 305269,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "187 Churchfields, Ashbourne, Co. Meath",
       "price": 261215,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "119 Churchfields, Ashbourne",
       "price": 273127,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "130 Churchfields, Ashbourne, Co. Meath",
       "price": 239646,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,15 +409,7 @@
       "address": "189 Churchfields, Ashbourne",
       "price": 235280,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-06-27",
-      "address": "128 Churchfields, Ashbourne",
-      "price": 251524,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +417,15 @@
       "address": "183 Churchfields, Ashbourne",
       "price": 248000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2017-06-27",
+      "address": "128 Churchfields, Ashbourne",
+      "price": 251524,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "180 CHURCHFIELDS, ASHBOURNE, CO. MEATH",
       "price": 251100,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "105 Churchfields, Ashbourne",
       "price": 299560,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "126 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "131 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "184 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "181 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "192A Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "192B Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "188 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,15 +505,7 @@
       "address": "134 Churchfields, Ashbourne",
       "price": 212235,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-06-16",
-      "address": "Unit 122 Churchfields, Ashbourne",
-      "price": 259912,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +513,15 @@
       "address": "114 Churchfields, Ashbourne, Co Meath",
       "price": 396476,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2017-06-16",
+      "address": "Unit 122 Churchfields, Ashbourne",
+      "price": 259912,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "124 Churchfields, Ashbourne",
       "price": 274432,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "125 Churchfields, Ashbourne, Co Meath",
       "price": 248458,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -13,7 +13,8 @@ Two sales are the same dwelling when either
 In both cases the Eircodes must not conflict (both present and different).
 
 Safety:
-  - Only empty fields are filled; a 'address_house_guess' type may be upgraded.
+  - Only empty fields are filled; a 'address_house_guess' type may be upgraded, and a
+    Census area guess ('census_sa', 'census_sa_tried') is replaced by any real type.
   - Never touches 'address_apartment' types (high-confidence address rule).
   - Sources must agree: if a dwelling's sales disagree on bedrooms (e.g. an
     extension) or type, nothing is copied for that field.
@@ -46,7 +47,8 @@ from dotenv import load_dotenv
 
 MAX_DIST_M = 25.0
 TYPE_SOURCES_OK = {None, "web_enrichment"}          # trusted type provenance
-TYPE_TARGET_OK = {None, "address_house_guess"}      # may be (over)written
+CENSUS_GUESS = {"census_sa", "census_sa_tried"}    # area guesses (census_property_types.py)
+TYPE_TARGET_OK = {None, "address_house_guess"} | CENSUS_GUESS   # may be (over)written
 BED_SOURCES_OK = {None}                             # enrichment (legacy NULL tag)
 
 UNIT_RE = re.compile(r"^(apt|apartment|unit|flat|no|house|site)\b", re.I)
@@ -141,8 +143,8 @@ def propagate_from(conn, source_id):
             sets.append("bedrooms = %s, bedrooms_source = 'propagated'")
             params.append(beds)
         if ptype and ctsrc in TYPE_TARGET_OK and (
-                cptype is None or (ctsrc == "address_house_guess"
-                                   and ptype not in ("house", "apartment"))):
+                cptype is None or ctsrc in CENSUS_GUESS
+                or (ctsrc == "address_house_guess" and ptype not in ("house", "apartment"))):
             sets.append("property_type = %s, property_type_source = 'propagated'")
             params.append(ptype)
         if sets:
@@ -214,7 +216,7 @@ def main():
                 bed_upd[pid] = vals.pop()
             elif len(vals) > 1:
                 conflicts_b += 1
-        if r["tsrc"] in TYPE_TARGET_OK and (r["ptype"] is None or r["tsrc"] == "address_house_guess"):
+        if r["tsrc"] in TYPE_TARGET_OK and (r["ptype"] is None or r["tsrc"] is not None):
             vals = {rows[s]["ptype"] for s in sibs
                     if rows[s]["ptype"] and rows[s]["tsrc"] in TYPE_SOURCES_OK}
             # A house guess may only be upgraded to a more specific house type
@@ -254,7 +256,8 @@ def main():
         execute_values(w, """
             UPDATE properties p SET property_type = v.t, property_type_source = 'propagated'
             FROM (VALUES %s) v(id, t) WHERE p.id = v.id
-              AND (p.property_type IS NULL OR p.property_type_source = 'address_house_guess')
+              AND (p.property_type IS NULL
+                   OR p.property_type_source IN ('address_house_guess', 'census_sa', 'census_sa_tried'))
               AND p.property_type_source IS DISTINCT FROM 'address_apartment'
         """, items[i:i + 1000])
         conn.commit()

@@ -169,7 +169,7 @@
       "address": "35 BEECHWOOD COURT, STILLORGAN RD, BLACKROCK",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94PD1A"
     },
     {
@@ -185,7 +185,7 @@
       "address": "189 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A94NY71"
     },
     {
@@ -193,7 +193,7 @@
       "address": "210 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A94E272"
     },
     {
@@ -201,7 +201,7 @@
       "address": "16 BEECHWOOD COURT, STILLORGAN RD, DUBLIN",
       "price": 773000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94D210"
     },
     {
@@ -209,7 +209,7 @@
       "address": "87 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A94T7E0"
     },
     {
@@ -217,7 +217,7 @@
       "address": "204 BEECHWOOD COURT, STILLORGAN RD, DUBLIN",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "159 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 393000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "109 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "44 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "8 BEECHWOOD COURT, STILLORGAN RD, BLACKROCK",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "28 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 660000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "158 BEECHWOOD COURT, STILLORGAN RD, BLACKROCK",
       "price": 399000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "209 BEECHWOOD COURT, STILLORGAN RD, DUBLIN",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "173 BEECHWOOD COURT, STILLORGAN RD, DUBLIN",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "24 BEECHWOOD COURT, STILLORGAN RD, DUBLIN",
       "price": 560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "138 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,23 +313,7 @@
       "address": "22 BEECHWOOD COURT, STILLORGAN RD, STILLORGAN",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "177 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "179 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +321,7 @@
       "address": "217 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,39 +329,7 @@
       "address": "218 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "224 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "225 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "227 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "228 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,63 +337,7 @@
       "address": "229 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "230 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "231 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "237 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "238 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "239 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "240 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "241 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,31 +345,7 @@
       "address": "242 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "244 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "245 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "248 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,31 +353,7 @@
       "address": "250 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "251 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "253 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-04-15",
-      "address": "256 Beechwood Court, Stillorgan Road",
-      "price": 268329,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,12 +361,68 @@
       "address": "257 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "271 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "272 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "292 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "302 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "306 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "116 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "315 Beechwood Court, Stillorgan Road",
+      "price": 394601,
+      "bedrooms": null,
       "propertyType": null,
       "eircode": null
     },
     {
       "date": "2015-04-15",
-      "address": "258 Beechwood Court, Stillorgan Road",
+      "address": "289 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
       "propertyType": null,
@@ -526,10 +430,106 @@
     },
     {
       "date": "2015-04-15",
-      "address": "259 Beechwood Court, Stillorgan Road",
+      "address": "293 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "310 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "262 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "279 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "304 Beechwood Court, Stillorgan Road",
+      "price": 394601,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "266 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "222 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "303 Beechwood Court, Stillorgan Road",
       "price": 268329,
       "bedrooms": null,
       "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "274 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "142 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "309 Beechwood Court, Stillorgan Road",
+      "price": 185462,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "161 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-04-15",
+      "address": "300 Beechwood Court, Stillorgan Road",
+      "price": 268329,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

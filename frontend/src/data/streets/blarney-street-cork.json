@@ -1,9 +1,9 @@
 {
   "slug": "blarney-street-cork",
   "stats": {
-    "count": 136,
-    "median": 156250,
-    "avg": 164973,
+    "count": 137,
+    "median": 159000,
+    "avg": 166075,
     "min": 20500,
     "max": 415000,
     "firstYear": 2010,
@@ -140,11 +140,11 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 265000,
-      "avg_price": 214000,
+      "count": 4,
+      "median_price": 278500,
+      "avg_price": 239500,
       "min_price": 85000,
-      "max_price": 292000
+      "max_price": 316000
     }
   ],
   "transactions": [
@@ -155,6 +155,14 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "T23RPF7"
+    },
+    {
+      "date": "2026-11-10",
+      "address": "335 BLARNEY ST, CORK, CORK",
+      "price": 316000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "T23R3NC"
     },
     {
       "date": "2026-07-24",
@@ -257,7 +265,7 @@
       "address": "313 BLARNEY ST, CORK, CORK",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23KRA4"
     },
     {
@@ -289,7 +297,7 @@
       "address": "129 BLARNEY ST, CORK, CORK",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23P0A2"
     },
     {
@@ -297,7 +305,7 @@
       "address": "90 BLARNEY ST, CORK",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23XHR2"
     },
     {
@@ -329,7 +337,7 @@
       "address": "311 BLARNEY ST, CORK, CORK",
       "price": 153000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23XF7Y"
     },
     {
@@ -337,7 +345,7 @@
       "address": "170 BLARNEY ST, CORK, CORK",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23H0C5"
     },
     {
@@ -345,7 +353,7 @@
       "address": "302 BLARNEY ST, CORK, CORK",
       "price": 235000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23X0CT"
     },
     {
@@ -353,7 +361,7 @@
       "address": "111 BLARNEY ST, CORK, CORK",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23YF76"
     },
     {
@@ -377,7 +385,7 @@
       "address": "323 BLARNEY ST, CORK",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23E3VP"
     },
     {
@@ -385,7 +393,7 @@
       "address": "179 BLARNEY ST, CORK, CORK",
       "price": 272000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23Y9N6"
     },
     {
@@ -401,7 +409,7 @@
       "address": "336 BLARNEY ST, CORK, CORK",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23DR7V"
     },
     {
@@ -409,7 +417,7 @@
       "address": "153 BLARNEY ST, CORK, CORK",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23K5R3"
     },
     {
@@ -417,7 +425,7 @@
       "address": "273 BLARNEY ST, CORK, CORK",
       "price": 233000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23N6V2"
     },
     {
@@ -425,7 +433,7 @@
       "address": "183 BLARNEY ST, CORK, CORK",
       "price": 235000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23W6W8"
     },
     {
@@ -433,7 +441,7 @@
       "address": "299 BLARNEY ST, CORK",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23A8N9"
     },
     {
@@ -473,7 +481,7 @@
       "address": "297 BLARNEY STREET, CORK, CO CORK",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23K6C8"
     },
     {
@@ -481,7 +489,7 @@
       "address": "316 BLARNEY ST, CORK",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23A2HN"
     },
     {
@@ -489,7 +497,7 @@
       "address": "130 BLARNEY ST, CORK, CORK",
       "price": 206000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23N9C3"
     },
     {
@@ -513,7 +521,7 @@
       "address": "185 BLARNEY ST, CORK, CORK",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23H3C9"
     },
     {
@@ -529,7 +537,7 @@
       "address": "148 BLARNEY ST, CORK",
       "price": 283750,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T23E8C1"
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "T23V8N6"
-    },
-    {
-      "date": "2021-12-01",
-      "address": "283 BLARNEY ST, CORK",
-      "price": 205000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "T23E7K4"
     }
   ],
-  "totalTransactions": 136
+  "totalTransactions": 137
 }

@@ -7,11 +7,30 @@
   },
   "radius_km": 12.0,
   "total_count": 10,
-  "median_price": 337500.0,
-  "avg_price": 432000,
+  "median_price": 335000.0,
+  "avg_price": 419500,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 827302,
+      "sale_date": "2026-12-18",
+      "address": "24 ST FACHTNAS TERRACE, SKIBBEREEN, CO CORK",
+      "county": "Cork",
+      "eircode": "P81VW53",
+      "price": 285000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 51.549186,
+      "longitude": -9.258792,
+      "routing_key": "P81",
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 285000.0,
+      "distance_m": 516.96061148
+    },
     {
       "id": 824472,
       "sale_date": "2026-12-09",
@@ -27,7 +46,7 @@
       "longitude": -9.265739,
       "routing_key": null,
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "apartment",
       "price_incl_vat": 47500.0,
       "distance_m": 100.39256932
     },
@@ -84,7 +103,7 @@
       "longitude": -9.219404,
       "routing_key": "P81",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 490000.0,
       "distance_m": 7392.34737903
     },
@@ -103,7 +122,7 @@
       "longitude": -9.180934,
       "routing_key": "P81",
       "bedrooms": 3,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 495000.0,
       "distance_m": 6091.4705196
     },
@@ -182,25 +201,6 @@
       "property_type": "bungalow",
       "price_incl_vat": 400000.0,
       "distance_m": 518.91662779
-    },
-    {
-      "id": 817729,
-      "sale_date": "2026-10-22",
-      "address": "40 PAIRC NA FANA, UNION HALL, SKIBBEREEN",
-      "county": "Cork",
-      "eircode": "P81P732",
-      "price": 410000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 51.557743,
-      "longitude": -9.144212,
-      "routing_key": "P81",
-      "bedrooms": null,
-      "property_type": null,
-      "price_incl_vat": 410000.0,
-      "distance_m": 8520.81167731
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 70,
-      "median_price": 337500.0,
-      "avg_price": 385499.0,
+      "count": 71,
+      "median_price": 335000.0,
+      "avg_price": 384084.0,
       "min_price": 47500.0,
       "max_price": 1903404.49
     }

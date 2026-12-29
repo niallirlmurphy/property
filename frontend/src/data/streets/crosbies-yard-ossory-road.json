@@ -241,7 +241,7 @@
       "address": "43 CROSBIES YARD, OSSORY RD, NORTH STRAND DUBLIN 3",
       "price": 605000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03Y497"
     },
     {
@@ -257,7 +257,7 @@
       "address": "49 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03E2Y2"
     },
     {
@@ -273,7 +273,7 @@
       "address": "54 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 417000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03H226"
     },
     {
@@ -289,7 +289,7 @@
       "address": "30 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 362000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D03WP73"
     },
     {
@@ -305,7 +305,7 @@
       "address": "127 CROSBIES YARD, OSSORY RD, DUBLIN",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D03R585"
     },
     {
@@ -361,7 +361,7 @@
       "address": "60 CROSBIES YARD, OSSORY ROAD, EAST WALL",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D03A8P8"
     },
     {
@@ -369,7 +369,7 @@
       "address": "46 CROSBIES YARD, OSSORY RD, NORTH STRAND",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D03DV29"
     },
     {
@@ -393,7 +393,7 @@
       "address": "99 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03E780"
     },
     {
@@ -417,7 +417,7 @@
       "address": "42 CROSBIES YARD, OSSORY RD, NORTH STRAND DUBLIN 3",
       "price": 299000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03DD39"
     },
     {
@@ -425,7 +425,7 @@
       "address": "38 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03AP21"
     },
     {
@@ -537,7 +537,7 @@
       "address": "49 CROSBIES YARD, OSSORY RD, DUBLIN 3",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D03E2Y2"
     }
   ],

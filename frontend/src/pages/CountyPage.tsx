@@ -11,6 +11,7 @@ import { countyFromSlug, areasForCounty, provinceForCounty, PROVINCES } from "..
 import Breadcrumbs from "../components/Breadcrumbs";
 import StreetLevelAnalysis from "../components/StreetLevelAnalysis";
 import CsoFigures from "../components/CsoFigures";
+import CensusHomes from "../components/CensusHomes";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { latestYearMedian, shortEuro } from "../seoFigures";
 import { getCountyContent } from "../content/counties";
@@ -243,6 +244,7 @@ export default function CountyPage() {
           )}
 
           {data.cso && <CsoFigures cso={data.cso} place={`County ${county}`} />}
+          {data.census && <CensusHomes census={data.census} place={`County ${county}`} scope={`in County ${county}`} />}
 
           {data.recent.length > 0 && (
             <section className="content-section">

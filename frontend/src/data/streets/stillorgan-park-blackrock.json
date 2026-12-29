@@ -113,7 +113,7 @@
       "address": "6 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94VF68"
     },
     {
@@ -177,7 +177,7 @@
       "address": "57 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94TY26"
     },
     {
@@ -185,7 +185,7 @@
       "address": "28 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94P660"
     },
     {
@@ -193,7 +193,7 @@
       "address": "9 STILLORGAN PARK, BLACKROCK, CO DUBLIN",
       "price": 1085000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94WY03"
     },
     {
@@ -201,7 +201,7 @@
       "address": "8 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94DR12"
     },
     {
@@ -209,7 +209,7 @@
       "address": "14 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94P990"
     },
     {
@@ -217,7 +217,7 @@
       "address": "4 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 978500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "2 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1140000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "20 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 705000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "42 Stillorgan Park, Blackrock, Co. Dublin",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "47 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 1230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "54 STILLORGAN PARK, BLACKROCK, DUBLIN",
       "price": 875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "14 Stillorgan Park, Blackrock",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "12 Stillorgan Park, Blackrock, Co. Dublin",
       "price": 543500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "37 Stillorgan Park, Blackrock",
       "price": 950500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

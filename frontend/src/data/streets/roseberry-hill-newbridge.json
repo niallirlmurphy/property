@@ -1,9 +1,9 @@
 {
   "slug": "roseberry-hill-newbridge",
   "stats": {
-    "count": 118,
-    "median": 277500,
-    "avg": 294176,
+    "count": 119,
+    "median": 279000,
+    "avg": 295359,
     "min": 140000,
     "max": 552000,
     "firstYear": 2011,
@@ -132,20 +132,28 @@
     },
     {
       "year": 2026,
-      "count": 7,
-      "median_price": 461000,
-      "avg_price": 446000,
+      "count": 8,
+      "median_price": 448000,
+      "avg_price": 444625,
       "min_price": 393000,
       "max_price": 495000
     }
   ],
   "transactions": [
     {
+      "date": "2026-11-30",
+      "address": "213 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
+      "price": 435000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "W12YY47"
+    },
+    {
       "date": "2026-11-17",
       "address": "281 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 461000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12HF51"
     },
     {
@@ -257,7 +265,7 @@
       "address": "24 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 327000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12AH32"
     },
     {
@@ -265,7 +273,7 @@
       "address": "55 ROSEBERRY HILL, NEWBRIDGE, CO KILDARE",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12TK51"
     },
     {
@@ -273,7 +281,7 @@
       "address": "149 ROSEBERRY HILL, NEWBRIDGE, CO KILDARE",
       "price": 444000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12VK71"
     },
     {
@@ -281,7 +289,7 @@
       "address": "212 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12X771"
     },
     {
@@ -289,7 +297,7 @@
       "address": "116 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12NN79"
     },
     {
@@ -297,7 +305,7 @@
       "address": "184 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12K753"
     },
     {
@@ -305,7 +313,7 @@
       "address": "91 ROSEBERRY HILL, NEWBRIDGE, CO KILDARE",
       "price": 303000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12DX57"
     },
     {
@@ -313,7 +321,7 @@
       "address": "282 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12X228"
     },
     {
@@ -321,7 +329,7 @@
       "address": "127 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12AN23"
     },
     {
@@ -329,7 +337,7 @@
       "address": "52 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 312000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12A314"
     },
     {
@@ -337,7 +345,7 @@
       "address": "89 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12W258"
     },
     {
@@ -345,7 +353,7 @@
       "address": "84 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 351000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12P4W3"
     },
     {
@@ -353,7 +361,7 @@
       "address": "159 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 434000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12T320"
     },
     {
@@ -361,7 +369,7 @@
       "address": "19 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 342000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12AR41"
     },
     {
@@ -369,7 +377,7 @@
       "address": "37 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 490000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12KW11"
     },
     {
@@ -377,7 +385,7 @@
       "address": "219 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 327000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12YH31"
     },
     {
@@ -385,7 +393,7 @@
       "address": "15 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 279000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12K681"
     },
     {
@@ -393,7 +401,7 @@
       "address": "221 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12NP59"
     },
     {
@@ -401,7 +409,7 @@
       "address": "158 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12N541"
     },
     {
@@ -409,7 +417,7 @@
       "address": "244 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12TY28"
     },
     {
@@ -417,7 +425,7 @@
       "address": "104 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12A335"
     },
     {
@@ -425,7 +433,7 @@
       "address": "38 ROSEBERRY HILL, NEWBRIDGE",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12W520"
     },
     {
@@ -433,7 +441,7 @@
       "address": "185 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12H950"
     },
     {
@@ -441,7 +449,7 @@
       "address": "35 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12WP97"
     },
     {
@@ -449,7 +457,7 @@
       "address": "243 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12T206"
     },
     {
@@ -457,7 +465,7 @@
       "address": "87 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 276000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12K248"
     },
     {
@@ -465,7 +473,7 @@
       "address": "181 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 322500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12F880"
     },
     {
@@ -473,7 +481,7 @@
       "address": "197 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 224000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12CF96"
     },
     {
@@ -481,7 +489,7 @@
       "address": "130 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 267000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12DR90"
     },
     {
@@ -489,7 +497,7 @@
       "address": "194 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 302000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12TC79"
     },
     {
@@ -497,7 +505,7 @@
       "address": "3 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12E162"
     },
     {
@@ -505,7 +513,7 @@
       "address": "93 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 303000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12Y732"
     },
     {
@@ -513,7 +521,7 @@
       "address": "23 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 213000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12X236"
     },
     {
@@ -521,7 +529,7 @@
       "address": "150 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12AY20"
     },
     {
@@ -529,17 +537,9 @@
       "address": "179 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W12CH56"
-    },
-    {
-      "date": "2021-09-28",
-      "address": "100 ROSEBERRY HILL, NEWBRIDGE, KILDARE",
-      "price": 260000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "W12P082"
     }
   ],
-  "totalTransactions": 118
+  "totalTransactions": 119
 }

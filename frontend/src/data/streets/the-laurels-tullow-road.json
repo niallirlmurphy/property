@@ -1,9 +1,9 @@
 {
   "slug": "the-laurels-tullow-road",
   "stats": {
-    "count": 92,
-    "median": 117250,
-    "avg": 117261,
+    "count": 93,
+    "median": 117500,
+    "avg": 118365,
     "min": 23435,
     "max": 273500,
     "firstYear": 2011,
@@ -132,20 +132,28 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 210000,
-      "avg_price": 224500,
+      "count": 4,
+      "median_price": 215000,
+      "avg_price": 223375,
       "min_price": 190000,
       "max_price": 273500
     }
   ],
   "transactions": [
     {
+      "date": "2026-12-09",
+      "address": "90 THE LAURELS, TULLOW ROAD, CARLOW",
+      "price": 220000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "R93K3V7"
+    },
+    {
       "date": "2026-11-20",
       "address": "129 THE LAURELS, TULLOW RD, CARLOW",
       "price": 273500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y9F3"
     },
     {
@@ -161,7 +169,7 @@
       "address": "106 THE LAURELS, TULLOW RD, CARLOW",
       "price": 190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93W7P1"
     },
     {
@@ -177,7 +185,7 @@
       "address": "163 THE LAURELS, TULLOW RD, CARLOW",
       "price": 271496,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93AW70"
     },
     {
@@ -241,7 +249,7 @@
       "address": "122 THE LAURELS, TULLOW RD, CARLOW",
       "price": 145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93CH19"
     },
     {
@@ -249,7 +257,7 @@
       "address": "121 THE LAURELS, TULLOW RD, CARLOW",
       "price": 169000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93H819"
     },
     {
@@ -257,7 +265,7 @@
       "address": "98 THE LAURELS, TULLOW RD, CARLOW",
       "price": 190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y7N6"
     },
     {
@@ -265,31 +273,31 @@
       "address": "147 THE LAURELS, TULLOW RD, CARLOW",
       "price": 143000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93C9P3"
-    },
-    {
-      "date": "2023-04-05",
-      "address": "96 THE LAURELS, TULLOW RD, CARLOW",
-      "price": 155000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "R93E3P6"
     },
     {
       "date": "2023-04-05",
       "address": "72 THE LAURELS, TULLOW RD, CARLOW",
       "price": 153000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93K564"
+    },
+    {
+      "date": "2023-04-05",
+      "address": "96 THE LAURELS, TULLOW RD, CARLOW",
+      "price": 155000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "R93E3P6"
     },
     {
       "date": "2023-03-09",
       "address": "142 THE LAURELS, TULLOW RD, CARLOW",
       "price": 144000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y9E2"
     },
     {
@@ -297,7 +305,7 @@
       "address": "151 THE LAURELS, TULLOW RD, CARLOW",
       "price": 108000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93D6X6"
     },
     {
@@ -305,7 +313,7 @@
       "address": "118 THE LAURELS, TULLOW RD, CARLOW",
       "price": 145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93H9F5"
     },
     {
@@ -313,7 +321,7 @@
       "address": "33 THE LAURELS, TULLOW RD, CARLOW",
       "price": 140000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93Y6F2"
     },
     {
@@ -321,7 +329,7 @@
       "address": "156 THE LAURELS, TULLOW RD, CARLOW",
       "price": 140000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93H1X3"
     },
     {
@@ -329,7 +337,7 @@
       "address": "152 THE LAURELS, TULLOW RD, CARLOW",
       "price": 57435,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93F2X4"
     },
     {
@@ -337,7 +345,7 @@
       "address": "105 THE LAURELS, TULLOW RD, CARLOW",
       "price": 163000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93D3T8"
     },
     {
@@ -345,7 +353,7 @@
       "address": "10 THE LAURELS, TULLOW ROAD, CARLOW",
       "price": 155000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93X6N1"
     },
     {
@@ -353,7 +361,7 @@
       "address": "107 THE LAURELS, TULLOW ROAD, CO. CARLOW.",
       "price": 162000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93X6Y0"
     },
     {
@@ -361,7 +369,7 @@
       "address": "4 THE LAURELS, TULLOW RD, CARLOW",
       "price": 140000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93N4X7"
     },
     {
@@ -369,7 +377,7 @@
       "address": "16 THE LAURELS, TULLOW RD, CARLOW",
       "price": 143000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93N2T5"
     },
     {
@@ -377,24 +385,24 @@
       "address": "2 THE LAURELS, TULLOW ROAD, CARLOW",
       "price": 153000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
-    },
-    {
-      "date": "2022-03-10",
-      "address": "169 THE LAURELS, TULLOW RD, CARLOW",
-      "price": 187500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "R93EY86"
     },
     {
       "date": "2022-03-10",
       "address": "163 THE LAURELS, TULLOW RD, CARLOW",
       "price": 187500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93AW70"
+    },
+    {
+      "date": "2022-03-10",
+      "address": "169 THE LAURELS, TULLOW RD, CARLOW",
+      "price": 187500,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "R93EY86"
     },
     {
       "date": "2022-02-22",
@@ -409,7 +417,7 @@
       "address": "39 THE LAURELS, TULLOW RD, CARLOW",
       "price": 136000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93D9Y4"
     },
     {
@@ -417,7 +425,7 @@
       "address": "123 THE LAURELS, TULLOW RD, CARLOW",
       "price": 150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93P2X0"
     },
     {
@@ -425,7 +433,7 @@
       "address": "38 THE LAURELS, TULLOW RD, CARLOW",
       "price": 135000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93V8D3"
     },
     {
@@ -433,7 +441,7 @@
       "address": "114 THE LAURELS, TULLOW ROAD, CO. CARLOW",
       "price": 146000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93H5Y0"
     },
     {
@@ -441,7 +449,7 @@
       "address": "63 THE LAURELS, TULLOW RD, CARLOW",
       "price": 133000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93C2F5"
     },
     {
@@ -457,7 +465,7 @@
       "address": "112 THE LAURELS, TULLOW RD, CARLOW",
       "price": 126000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "65 THE LAURELS, TULLOW RD, CARLOW",
       "price": 110500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +481,7 @@
       "address": "163 THE LAURELS, TULLOW RD, CARLOW",
       "price": 110000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93AW70"
     },
     {
@@ -481,7 +489,7 @@
       "address": "169 THE LAURELS, TULLOW RD, CARLOW",
       "price": 100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R93EY86"
     },
     {
@@ -489,7 +497,7 @@
       "address": "3 THE LAURELS, TULLOW RD, CARLOW",
       "price": 107500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "43 THE LAURELS, TULLOW RD, CARLOW",
       "price": 120000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +521,7 @@
       "address": "1 THE LAURELS, TULLOW RD, CARLOW",
       "price": 152000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "103 THE LAURELS, TULLOW ROAD, CARLOW",
       "price": 115000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,17 +537,9 @@
       "address": "73 THE LAURELS, TULLOW RD, CARLOW",
       "price": 115000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-03-23",
-      "address": "1 THE LAURELS, TULLOW RD, CARLOW",
-      "price": 147500,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 92
+  "totalTransactions": 93
 }

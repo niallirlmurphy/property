@@ -193,7 +193,7 @@
       "address": "52 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D11X336"
     },
     {
@@ -305,47 +305,7 @@
       "address": "73 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 237500,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-28",
-      "address": "75 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
-      "price": 237500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-28",
-      "address": "81 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
-      "price": 237500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-28",
-      "address": "82 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
-      "price": 237500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-28",
-      "address": "83 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
-      "price": 237500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-28",
-      "address": "92 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
-      "price": 237500,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +313,47 @@
       "address": "101 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 237500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-28",
+      "address": "75 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
+      "price": 237500,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-28",
+      "address": "81 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
+      "price": 237500,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-28",
+      "address": "82 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
+      "price": 237500,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-28",
+      "address": "83 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
+      "price": 237500,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-28",
+      "address": "92 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
+      "price": 237500,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "94 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 237500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "30 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 170000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "102 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "74 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 170000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D11KX80"
     },
     {
@@ -473,7 +473,7 @@
       "address": "93 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D11C940"
     },
     {
@@ -489,7 +489,7 @@
       "address": "100 HAMPTON WOOD RD, HAMPTON WOOD, FINGLAS DUBLIN 11",
       "price": 170000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

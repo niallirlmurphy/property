@@ -153,7 +153,7 @@
       "address": "69 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 685000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YP46"
     },
     {
@@ -225,7 +225,7 @@
       "address": "107 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 727000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63AE35"
     },
     {
@@ -233,7 +233,7 @@
       "address": "127 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 630000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63FC79"
     },
     {
@@ -241,7 +241,7 @@
       "address": "209 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63N990"
     },
     {
@@ -249,7 +249,7 @@
       "address": "32 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 630000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63EK03"
     },
     {
@@ -257,7 +257,7 @@
       "address": "29 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 672000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63RX89"
     },
     {
@@ -265,7 +265,7 @@
       "address": "155 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X662"
     },
     {
@@ -273,7 +273,7 @@
       "address": "138 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63VA47"
     },
     {
@@ -281,7 +281,7 @@
       "address": "188 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 558000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YE18"
     },
     {
@@ -289,7 +289,7 @@
       "address": "31 HEATHERVUE, GREYSTONES, CO. WICKLOW",
       "price": 590000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63P640"
     },
     {
@@ -297,7 +297,7 @@
       "address": "107 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63AE35"
     },
     {
@@ -305,7 +305,7 @@
       "address": "146 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 555000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63FW96"
     },
     {
@@ -313,7 +313,7 @@
       "address": "166 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 635000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63PX52"
     },
     {
@@ -321,7 +321,7 @@
       "address": "167 HEATHERVUE, GREYSTONES, CO WICKLOW",
       "price": 614000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YY95"
     },
     {
@@ -329,7 +329,7 @@
       "address": "194 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 686000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63HD34"
     },
     {
@@ -337,7 +337,7 @@
       "address": "88 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63CA36"
     },
     {
@@ -345,7 +345,7 @@
       "address": "121 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63FA03"
     },
     {
@@ -353,7 +353,7 @@
       "address": "205 HEATHERVUE, GREYSTONES, CO WICKLOW",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63KW24"
     },
     {
@@ -361,7 +361,7 @@
       "address": "41 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 690000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63TY88"
     },
     {
@@ -369,7 +369,7 @@
       "address": "63 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63E430"
     },
     {
@@ -377,7 +377,7 @@
       "address": "141 HEATHERVUE, GREYSTONES, CO WICKLOW",
       "price": 615000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63F750"
     },
     {
@@ -385,31 +385,31 @@
       "address": "7 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y762"
-    },
-    {
-      "date": "2022-08-31",
-      "address": "170 HEATHERVUE, GREYSTONES, WICKLOW",
-      "price": 620000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "A63RY71"
     },
     {
       "date": "2022-08-31",
       "address": "35 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 720000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63XD23"
+    },
+    {
+      "date": "2022-08-31",
+      "address": "170 HEATHERVUE, GREYSTONES, WICKLOW",
+      "price": 620000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "A63RY71"
     },
     {
       "date": "2022-08-30",
       "address": "209 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 685000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63N990"
     },
     {
@@ -417,7 +417,7 @@
       "address": "92 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 630000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63EC61"
     },
     {
@@ -425,7 +425,7 @@
       "address": "168 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 617000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63KV84"
     },
     {
@@ -433,7 +433,7 @@
       "address": "194 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 661000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63HD34"
     },
     {
@@ -441,7 +441,7 @@
       "address": "204 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 590000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63H563"
     },
     {
@@ -449,7 +449,7 @@
       "address": "116 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NY06"
     },
     {
@@ -457,7 +457,7 @@
       "address": "177 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 565323,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63AC63"
     },
     {
@@ -465,7 +465,7 @@
       "address": "23 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 607000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63YD26"
     },
     {
@@ -473,7 +473,7 @@
       "address": "6 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 620000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63DX36"
     },
     {
@@ -481,7 +481,7 @@
       "address": "142 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NN99"
     },
     {
@@ -489,7 +489,7 @@
       "address": "53 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 705000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X763"
     },
     {
@@ -497,7 +497,7 @@
       "address": "195 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 572000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63WC91"
     },
     {
@@ -513,7 +513,7 @@
       "address": "147 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "53 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 605000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X763"
     },
     {
@@ -529,7 +529,7 @@
       "address": "116 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NY06"
     },
     {
@@ -537,16 +537,16 @@
       "address": "200 HEATHERVUE, GREYSTONES, WICKLOW",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2019-09-20",
-      "address": "54 HEATHERVUE, GREYSTONES, WICKLOW",
-      "price": 600000,
+      "address": "167 HEATHERVUE, GREYSTONES, CO WICKLOW",
+      "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
+      "propertyType": "house",
+      "eircode": "A63YY95"
     }
   ],
   "totalTransactions": 97

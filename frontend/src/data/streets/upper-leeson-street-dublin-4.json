@@ -169,7 +169,7 @@
       "address": "135 UPPER LEESON ST, DUBLIN 4, DUBLIN",
       "price": 850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E5Y6"
     },
     {
@@ -177,7 +177,7 @@
       "address": "4 UPPER LEESON ST, DUBLIN 4, DUBLIN",
       "price": 800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A2W2"
     },
     {
@@ -185,7 +185,7 @@
       "address": "49 UPPER LEESON ST, DUBLIN 4",
       "price": 2850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04V3K0"
     },
     {
@@ -193,7 +193,7 @@
       "address": "138 UPPER LEESON ST, DUBLIN 4, DUBLIN",
       "price": 1150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X3X0"
     },
     {
@@ -201,7 +201,7 @@
       "address": "102 UPPER LEESON ST, DUBLIN 4, DUBLIN",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X6F9"
     },
     {
@@ -209,7 +209,7 @@
       "address": "24 UPPER LEESON ST, DUBLIN 4, DUBLIN",
       "price": 3200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D04E4C1"
     },
     {

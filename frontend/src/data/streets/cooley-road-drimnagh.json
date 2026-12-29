@@ -1,9 +1,9 @@
 {
   "slug": "cooley-road-drimnagh",
   "stats": {
-    "count": 108,
-    "median": 278500,
-    "avg": 282668,
+    "count": 109,
+    "median": 282000,
+    "avg": 284019,
     "min": 70000,
     "max": 553000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 10,
-      "median_price": 407500,
-      "avg_price": 430900,
+      "count": 11,
+      "median_price": 415000,
+      "avg_price": 430818,
       "min_price": 330000,
       "max_price": 553000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-10",
+      "address": "267 COOLEY RD, DRIMNAGH, DUBLIN 12",
+      "price": 430000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D12H2F2"
+    },
     {
       "date": "2026-10-23",
       "address": "62 COOLEY RD, DRIMNAGH, DUBLIN 12",
@@ -185,7 +193,7 @@
       "address": "84 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12TA4A"
     },
     {
@@ -273,7 +281,7 @@
       "address": "54 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 440000,
       "bedrooms": 2,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12CK25"
     },
     {
@@ -297,7 +305,7 @@
       "address": "119 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 447000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12K091"
     },
     {
@@ -305,7 +313,7 @@
       "address": "294 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 422500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12VX5P"
     },
     {
@@ -313,7 +321,7 @@
       "address": "141 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12CT99"
     },
     {
@@ -321,7 +329,7 @@
       "address": "252 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12EC64"
     },
     {
@@ -329,7 +337,7 @@
       "address": "134 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 372000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y316"
     },
     {
@@ -337,7 +345,7 @@
       "address": "340 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12TX06"
     },
     {
@@ -345,7 +353,7 @@
       "address": "107 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12XD83"
     },
     {
@@ -361,7 +369,7 @@
       "address": "208 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12F850"
     },
     {
@@ -369,7 +377,7 @@
       "address": "293 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P3V7"
     },
     {
@@ -377,7 +385,7 @@
       "address": "249 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12XW65"
     },
     {
@@ -385,7 +393,7 @@
       "address": "4 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12KNN0"
     },
     {
@@ -393,7 +401,7 @@
       "address": "299 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 471000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12C8X3"
     },
     {
@@ -401,7 +409,7 @@
       "address": "195 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12R2VX"
     },
     {
@@ -409,7 +417,7 @@
       "address": "229 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 297500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12PR86"
     },
     {
@@ -417,7 +425,7 @@
       "address": "217 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 447000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DX30"
     },
     {
@@ -425,7 +433,7 @@
       "address": "216 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 345000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12P593"
     },
     {
@@ -433,7 +441,7 @@
       "address": "84 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12TA4A"
     },
     {
@@ -441,7 +449,7 @@
       "address": "274 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 257000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12TW26"
     },
     {
@@ -449,7 +457,7 @@
       "address": "211 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y96E"
     },
     {
@@ -457,7 +465,7 @@
       "address": "202 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 327000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12Y661"
     },
     {
@@ -473,7 +481,7 @@
       "address": "237 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12AD90"
     },
     {
@@ -481,7 +489,7 @@
       "address": "217 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 252000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DX30"
     },
     {
@@ -489,7 +497,7 @@
       "address": "126 COOLEY RD, DRIMNAGH, DUBLIN",
       "price": 372000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12K5NV"
     },
     {
@@ -497,7 +505,7 @@
       "address": "217 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 185000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12DX30"
     },
     {
@@ -505,7 +513,7 @@
       "address": "161 COOLEY ROAD, DRIMNAGH, DUBLIN 12",
       "price": 332000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D12V903"
     },
     {
@@ -513,7 +521,7 @@
       "address": "127 COOLEY RD, DRIMNAGH, DUBLIN",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "152 COOLEY RD, DRIMNAGH, DUBLIN",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +537,7 @@
       "address": "106 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,17 +545,9 @@
       "address": "70 COOLEY RD, DRIMNAGH, DUBLIN 12",
       "price": 267000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-05-29",
-      "address": "296 COOLEY RD, DRIMNAGH, DUBLIN 12",
-      "price": 282000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 108
+  "totalTransactions": 109
 }

@@ -94,6 +94,22 @@
     },
     {
       "date": "2024-03-07",
+      "address": "18 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
+      "price": 1588825,
+      "bedrooms": 2,
+      "propertyType": "apartment",
+      "eircode": "D04F2P2"
+    },
+    {
+      "date": "2024-03-07",
+      "address": "24 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
+      "price": 1365639,
+      "bedrooms": 2,
+      "propertyType": "apartment",
+      "eircode": "D04E9K4"
+    },
+    {
+      "date": "2024-03-07",
       "address": "15 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1505124,
       "bedrooms": 2,
@@ -107,14 +123,6 @@
       "bedrooms": 2,
       "propertyType": "apartment",
       "eircode": "D04X9C6"
-    },
-    {
-      "date": "2024-03-07",
-      "address": "18 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
-      "price": 1588825,
-      "bedrooms": 2,
-      "propertyType": "apartment",
-      "eircode": "D04F2P2"
     },
     {
       "date": "2024-03-07",
@@ -133,14 +141,6 @@
       "eircode": "D04C2F8"
     },
     {
-      "date": "2024-03-07",
-      "address": "24 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
-      "price": 1365639,
-      "bedrooms": 2,
-      "propertyType": "apartment",
-      "eircode": "D04E9K4"
-    },
-    {
       "date": "2024-03-04",
       "address": "26 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1436123,
@@ -153,7 +153,7 @@
       "address": "12 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04W5X5"
     },
     {
@@ -161,7 +161,7 @@
       "address": "9 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1189427,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04P2V1"
     },
     {
@@ -169,7 +169,7 @@
       "address": "10 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1057268,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04H6F8"
     },
     {
@@ -177,7 +177,7 @@
       "address": "13 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1409692,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X3E7"
     },
     {
@@ -185,7 +185,7 @@
       "address": "5 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1035242,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C3X2"
     },
     {
@@ -193,7 +193,7 @@
       "address": "8 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 969162,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N9F6"
     },
     {
@@ -201,7 +201,7 @@
       "address": "22 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1740088,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04P2W9"
     },
     {
@@ -209,7 +209,7 @@
       "address": "14 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 3480176,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X2T8"
     },
     {
@@ -225,7 +225,7 @@
       "address": "7 THE HUTCHINS, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1101321,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04R5F2"
     }
   ],

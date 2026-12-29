@@ -97,7 +97,7 @@
       "address": "27, Thormanby Hill, Howth",
       "price": 1595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13CCN9"
     },
     {
@@ -105,7 +105,7 @@
       "address": "10 Thormanby Hill, Howth, Co.Dublin",
       "price": 1404574,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "14 Thormanby Hill, Howth, Co.Dublin",
       "price": 1497797,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "7 THORMANBY HILL, HOWTH, DUBLIN",
       "price": 1299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "2 Thormanby Hill, Howth",
       "price": 1189427,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

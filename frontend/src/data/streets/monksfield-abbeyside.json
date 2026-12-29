@@ -190,6 +190,14 @@
     },
     {
       "date": "2024-09-16",
+      "address": "33  MONKSFIELD, ABBEYSIDE, DUNGARVAN",
+      "price": 370000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "X35KW50"
+    },
+    {
+      "date": "2024-09-16",
       "address": "140 Monksfield, Abbeyside, Dungarvan",
       "price": 418500,
       "bedrooms": null,
@@ -197,19 +205,11 @@
       "eircode": null
     },
     {
-      "date": "2024-09-16",
-      "address": "33  MONKSFIELD, ABBEYSIDE, DUNGARVAN",
-      "price": 370000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "X35KW50"
-    },
-    {
       "date": "2024-06-27",
       "address": "112 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35P021"
     },
     {
@@ -273,7 +273,7 @@
       "address": "116 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35KC56"
     },
     {
@@ -337,7 +337,7 @@
       "address": "70 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 439000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35RY19"
     },
     {
@@ -345,7 +345,7 @@
       "address": "111 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35FD88"
     },
     {
@@ -358,19 +358,19 @@
     },
     {
       "date": "2022-10-26",
-      "address": "33  MONKSFIELD, ABBEYSIDE, DUNGARVAN",
-      "price": 355000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "X35KW50"
-    },
-    {
-      "date": "2022-10-26",
       "address": "133  Monksfield, Abbeyside, Dungarvan",
       "price": 264316,
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
+    },
+    {
+      "date": "2022-10-26",
+      "address": "33  MONKSFIELD, ABBEYSIDE, DUNGARVAN",
+      "price": 355000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "X35KW50"
     },
     {
       "date": "2022-10-07",
@@ -393,7 +393,7 @@
       "address": "114 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35YD58"
     },
     {
@@ -401,7 +401,7 @@
       "address": "115 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 367000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35PD61"
     },
     {
@@ -409,7 +409,7 @@
       "address": "25 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35HW88"
     },
     {
@@ -417,7 +417,7 @@
       "address": "96 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35PV08"
     },
     {
@@ -425,7 +425,7 @@
       "address": "97 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 457500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35XP52"
     },
     {
@@ -433,7 +433,7 @@
       "address": "18 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35Y683"
     },
     {
@@ -449,7 +449,7 @@
       "address": "51 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35RF67"
     },
     {
@@ -457,7 +457,7 @@
       "address": "40 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35NX60"
     },
     {
@@ -505,7 +505,7 @@
       "address": "116 MONKSFIELD, ABBEYSIDE, DUNGARVAN",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X35KC56"
     },
     {

@@ -1,9 +1,9 @@
 {
   "slug": "maoilin-ballymoneen-road",
   "stats": {
-    "count": 101,
+    "count": 102,
     "median": 307500,
-    "avg": 318875,
+    "avg": 320847,
     "min": 189427,
     "max": 530000,
     "firstYear": 2016,
@@ -84,14 +84,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 528000,
-      "avg_price": 528000,
-      "min_price": 528000,
+      "count": 2,
+      "median_price": 524000,
+      "avg_price": 524000,
+      "min_price": 520000,
       "max_price": 528000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-11",
+      "address": "10 MAOILIN, BALLYMONEEN ROAD, GALWAY",
+      "price": 520000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "H91TC2F"
+    },
     {
       "date": "2026-07-30",
       "address": "NO.62 MAOILIN, BALLYMONEEN ROAD, KNOCKNACARRA",
@@ -169,7 +177,7 @@
       "address": "12 MAOILIN, BALLYMONEEN ROAD, GALWAY",
       "price": 488000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91E0FA"
     },
     {
@@ -193,7 +201,7 @@
       "address": "73 MAOILIN, BALLYMONEEN ROAD, KNOCKNACARRA",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91PR98"
     },
     {
@@ -209,7 +217,7 @@
       "address": "70 MAOILIN, BALLYMONEEN ROAD, GALWAY",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +249,7 @@
       "address": "78 Maoilin, Ballymoneen Road, Galway",
       "price": 260145,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,21 +289,13 @@
       "address": "85 Maoilin, Ballymoneen Road, Galway",
       "price": 291399,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2018-07-23",
       "address": "84 Maoilin, Ballymoneen Road, Knocknacarra",
       "price": 255507,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-07-17",
-      "address": "86 Maoilin, Ballymoneen Road, Galway",
-      "price": 286344,
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
@@ -309,11 +309,19 @@
       "eircode": null
     },
     {
+      "date": "2018-07-17",
+      "address": "86 Maoilin, Ballymoneen Road, Galway",
+      "price": 286344,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2018-06-20",
       "address": "90 Maoilin, Ballymoneen Road, Knocknacarra",
       "price": 291399,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +353,7 @@
       "address": "94 Maoilin, Ballymoneen Road, Galway",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +401,7 @@
       "address": "97 Maoilin, ballymoneen road, galway",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +409,7 @@
       "address": "99 Maoilin, Ballymoneen Road, Knocknacarra",
       "price": 286343,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91V0NN"
     },
     {
@@ -409,7 +417,7 @@
       "address": "102 MAOILIN, BALLYMONEEN ROAD, GALWAY",
       "price": 264317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +425,7 @@
       "address": "38 MAOILIN, Ballymoneen Road, Galway",
       "price": 270925,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -454,14 +462,6 @@
     },
     {
       "date": "2017-11-17",
-      "address": "59 Maoilin, Ballymoneen Road, Knocknacarra",
-      "price": 233480,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-11-17",
       "address": "44 Maoilin, Ballymoneen Road, Knocknacarra",
       "price": 268721,
       "bedrooms": null,
@@ -469,11 +469,19 @@
       "eircode": null
     },
     {
+      "date": "2017-11-17",
+      "address": "59 Maoilin, Ballymoneen Road, Knocknacarra",
+      "price": 233480,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2017-11-09",
       "address": "60 Maoilin, Ballymoneen Road, Knocknacarra",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,17 +489,9 @@
       "address": "53 Maoilin, Ballymoneen Road, Galway",
       "price": 233480,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2017-10-27",
-      "address": "52 Maoilin, Ballymoneen Road",
-      "price": 235683,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 101
+  "totalTransactions": 102
 }

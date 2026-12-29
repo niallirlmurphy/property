@@ -233,7 +233,7 @@
       "address": "383 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07NX30"
     },
     {
@@ -249,7 +249,7 @@
       "address": "16 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 930000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07HD93"
     },
     {
@@ -257,7 +257,7 @@
       "address": "327 NORTH CIRCULAR RD, DUBLIN 7, DUBLIN",
       "price": 1425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07Y8NV"
     },
     {
@@ -273,7 +273,7 @@
       "address": "242 NORTH CIRCULAR RD, DUBLIN 7",
       "price": 985000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07FC86"
     },
     {
@@ -289,7 +289,7 @@
       "address": "66 NORTH CIRCULAR RD, DUBLIN 7, DUBLIN",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07H0XR"
     },
     {
@@ -297,7 +297,7 @@
       "address": "44 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "2 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 950000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "18A NORTH CIRCULAR ROAD, DUBLIN 7, CO. DUBLIN",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "401 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "73 NORTH CIRCULAR ROAD, DUBLIN 7, DUBLIN",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "93 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "67, NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 880000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "69, NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 920000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "73 NORTH CIRCULAR ROAD, DUBLIN 7, DUBLIN",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "57A  NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 630000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "428 NORTH CIRCULAR RD, DUBLIN 7, DUBLIN",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "50 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 620000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "141 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 690000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "57A  NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 920000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "327 NORTH CIRCULAR RD, DUBLIN 7, DUBLIN",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D07Y8NV"
     },
     {
@@ -505,7 +505,7 @@
       "address": "19 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "55 NORTH CIRCULAR ROAD, DUBLIN 7",
       "price": 690000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -545,7 +545,7 @@
       "address": "60 NORTH CIRCULAR RD, DUBLIN 7, DUBLIN",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     }
   ],

@@ -1,9 +1,9 @@
 {
   "slug": "ailesbury-road-ballsbridge",
   "stats": {
-    "count": 37,
-    "median": 3750000,
-    "avg": 4297568,
+    "count": 38,
+    "median": 3875000,
+    "avg": 4381842,
     "min": 1100000,
     "max": 11700000,
     "firstYear": 2010,
@@ -132,14 +132,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 5375000,
-      "avg_price": 5375000,
+      "count": 3,
+      "median_price": 5750000,
+      "avg_price": 6083333,
       "min_price": 5000000,
-      "max_price": 5750000
+      "max_price": 7500000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-16",
+      "address": "7 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
+      "price": 7500000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D04W1X9"
+    },
     {
       "date": "2026-04-23",
       "address": "72 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
@@ -225,7 +233,7 @@
       "address": "27 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
       "price": 6000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04V2H6"
     },
     {
@@ -249,7 +257,7 @@
       "address": "73 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
       "price": 11700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y6V9"
     },
     {
@@ -265,7 +273,7 @@
       "address": "57 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
       "price": 3750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N4A6"
     },
     {
@@ -289,7 +297,7 @@
       "address": "49 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
       "price": 6750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +305,7 @@
       "address": "25 AILESBURY ROAD, BALLSBRIDGE, DUBLIN 4",
       "price": 4000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +329,7 @@
       "address": "25 AILESBURY RD, BALLSBRIDGE, DUBLIN 4",
       "price": 3525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +377,7 @@
       "address": "21 Ailesbury Road, Ballsbridge",
       "price": 4750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +409,7 @@
       "address": "43 Ailesbury Road, Donnybrook",
       "price": 2650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -437,5 +445,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 37
+  "totalTransactions": 38
 }

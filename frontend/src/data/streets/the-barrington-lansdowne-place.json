@@ -137,7 +137,7 @@
       "address": "44 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1409691,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04P6V0"
     },
     {
@@ -145,7 +145,7 @@
       "address": "18 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1061947,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E6P8"
     },
     {
@@ -153,7 +153,7 @@
       "address": "41 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04H5W4"
     },
     {
@@ -161,7 +161,7 @@
       "address": "45 The Barrington, Lansdowne Place, Ballsbridge",
       "price": 748898,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "9 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 973125,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E8C3"
     },
     {
@@ -177,7 +177,7 @@
       "address": "4 The Barrington, Lansdowne Place, Ballsbridge",
       "price": 1629956,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "16 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 1444934,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C6Y8"
     },
     {
@@ -193,7 +193,7 @@
       "address": "17 THE BARRINGTON, LANSDOWNE PLACE, BALLSBRIDGE",
       "price": 859031,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X4T0"
     },
     {
@@ -225,7 +225,7 @@
       "address": "49 The Barrington, Lansdowne Place, Lansdowne Road",
       "price": 1806167,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "50 The Barrington, Landsdowne Place, Ballsbridge",
       "price": 2158590,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "20 The Barrington, Lansdowne Place, Lansdowne Road",
       "price": 726872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,15 +273,7 @@
       "address": "30 The Barrington, Lansdowne Place, Lansdowne Road",
       "price": 859031,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2020-12-18",
-      "address": "Apartment 7  The Barrington, Lansdowne Place, Lansdowne Road",
-      "price": 1211454,
-      "bedrooms": null,
-      "propertyType": "apartment",
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -293,11 +285,19 @@
       "eircode": null
     },
     {
+      "date": "2020-12-18",
+      "address": "Apartment 7  The Barrington, Lansdowne Place, Lansdowne Road",
+      "price": 1211454,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": null
+    },
+    {
       "date": "2020-12-10",
       "address": "21 The Barrington, Landsdowne Place, Ballsbridge",
       "price": 1607929,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

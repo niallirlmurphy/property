@@ -49,7 +49,7 @@
       "address": "93 Newtown Meadows, Castletroy",
       "price": 440529,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -94,14 +94,6 @@
     },
     {
       "date": "2026-07-07",
-      "address": "91 Newtown Meadows, Castletroy",
-      "price": 383260,
-      "bedrooms": null,
-      "propertyType": "semi-detached",
-      "eircode": null
-    },
-    {
-      "date": "2026-07-07",
       "address": "87 Newtown Meadows, Castletroy",
       "price": 378855,
       "bedrooms": null,
@@ -113,6 +105,14 @@
       "address": "89 Newtown Meadows, Castletroy",
       "price": 374449,
       "bedrooms": 3,
+      "propertyType": "semi-detached",
+      "eircode": null
+    },
+    {
+      "date": "2026-07-07",
+      "address": "91 Newtown Meadows, Castletroy",
+      "price": 383260,
+      "bedrooms": null,
       "propertyType": "semi-detached",
       "eircode": null
     },
@@ -129,7 +129,7 @@
       "address": "134 Newtown Meadows, Castletroy",
       "price": 480176,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "128 Newtown Meadows, Castletroy",
       "price": 386343,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "112 Newtown Meadows, Castletroy",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "127 Newtown Meadows, Castletroy, Limerick",
       "price": 354202,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "92 Newtown Meadows, Castletroy",
       "price": 502203,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "97 Newtown Meadows, Castletroy",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "100 Newtown Meadows, Castletroy, Limerick",
       "price": 440528,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "101 Newtown Meadows, Castletroy",
       "price": 440529,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "108 Newtown Meadows, Castletroy",
       "price": 387665,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "111 Newtown Meadows, Castletroy",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "105 Newtown Meadows, Castletroy",
       "price": 394273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -430,17 +430,17 @@
     },
     {
       "date": "2025-10-02",
-      "address": "116 Newtown Meadows, Castletroy",
-      "price": 352423,
-      "bedrooms": null,
+      "address": "219 Newtown Meadows, Castletroy",
+      "price": 387665,
+      "bedrooms": 4,
       "propertyType": "semi-detached",
       "eircode": null
     },
     {
       "date": "2025-10-02",
-      "address": "219 Newtown Meadows, Castletroy",
-      "price": 387665,
-      "bedrooms": 4,
+      "address": "116 Newtown Meadows, Castletroy",
+      "price": 352423,
+      "bedrooms": null,
       "propertyType": "semi-detached",
       "eircode": null
     }

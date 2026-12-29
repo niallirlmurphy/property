@@ -169,7 +169,7 @@
       "address": "38 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1090000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C6T1"
     },
     {
@@ -177,7 +177,7 @@
       "address": "50 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04YW01"
     },
     {
@@ -193,7 +193,7 @@
       "address": "35 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04HY40"
     },
     {
@@ -201,7 +201,7 @@
       "address": "29 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 4500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04RY63"
     },
     {
@@ -209,7 +209,7 @@
       "address": "45 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04F2A3"
     },
     {
@@ -217,7 +217,7 @@
       "address": "63 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2770000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "56 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "54 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 10000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "48 PARK AVENUE, SANDYMOUNT, DUBLIN 4",
       "price": 1175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "29 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 3250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04RY63"
     },
     {
@@ -281,7 +281,7 @@
       "address": "59 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "81 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 4500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "69 PARK AVE, SANDYMOUNT, DUBLIN 4",
       "price": 3750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "30A Park Avenue, Sandymount",
       "price": 858000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "34 Park Avenue, Sandymount",
       "price": 875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "71 Park Avenue, Sandymount",
       "price": 2600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "79 Park Avenue, Sandymount",
       "price": 2800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "37 Park Avenue, Sandymount, Dublin 4",
       "price": 1705000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

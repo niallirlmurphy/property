@@ -1,11 +1,11 @@
 {
   "slug": "brendan-road-donnybrook",
   "stats": {
-    "count": 11,
-    "median": 1491500,
-    "avg": 1423773,
+    "count": 12,
+    "median": 1495750,
+    "avg": 1524375,
     "min": 350000,
-    "max": 2400000,
+    "max": 2631000,
     "firstYear": 2015,
     "lastYear": 2026
   },
@@ -60,14 +60,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 1565000,
-      "avg_price": 1565000,
+      "count": 2,
+      "median_price": 2098000,
+      "avg_price": 2098000,
       "min_price": 1565000,
-      "max_price": 1565000
+      "max_price": 2631000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-20",
+      "address": "8 BRENDAN RD, DONNYBROOK, DUBLIN 4",
+      "price": 2631000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04V3F4"
+    },
     {
       "date": "2026-05-13",
       "address": "9 BRENDAN ROAD, DONNYBROOK, DUBLIN 4",
@@ -157,5 +165,5 @@
       "eircode": null
     }
   ],
-  "totalTransactions": 11
+  "totalTransactions": 12
 }

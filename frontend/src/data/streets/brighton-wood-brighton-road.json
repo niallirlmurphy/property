@@ -1,9 +1,9 @@
 {
   "slug": "brighton-wood-brighton-road",
   "stats": {
-    "count": 96,
-    "median": 822129,
-    "avg": 911328,
+    "count": 97,
+    "median": 825000,
+    "avg": 912036,
     "min": 506025,
     "max": 1825000,
     "firstYear": 2018,
@@ -76,14 +76,22 @@
     },
     {
       "year": 2026,
-      "count": 4,
-      "median_price": 971250,
-      "avg_price": 1009375,
+      "count": 5,
+      "median_price": 980000,
+      "avg_price": 1003500,
       "min_price": 940000,
       "max_price": 1155000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-11-27",
+      "address": "71 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
+      "price": 980000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D18F64V"
+    },
     {
       "date": "2026-07-13",
       "address": "79 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
@@ -105,7 +113,7 @@
       "address": "48 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
       "price": 940000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18YCC6"
     },
     {
@@ -113,7 +121,7 @@
       "address": "18 Brighton Wood, Brighton Road, Foxrock",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18NYP9"
     },
     {
@@ -185,7 +193,7 @@
       "address": "69 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
       "price": 812000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18YX4C"
     },
     {
@@ -193,7 +201,7 @@
       "address": "33 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
       "price": 800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18T92A"
     },
     {
@@ -201,7 +209,7 @@
       "address": "49 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
       "price": 795000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18W1XD"
     },
     {
@@ -222,18 +230,18 @@
     },
     {
       "date": "2021-12-16",
-      "address": "77 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
-      "price": 753304,
+      "address": "62 Brighton Wood, Brighton Road, Foxrock",
+      "price": 515418,
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
     },
     {
       "date": "2021-12-16",
-      "address": "62 Brighton Wood, Brighton Road, Foxrock",
-      "price": 515418,
+      "address": "77 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
+      "price": 753304,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +273,7 @@
       "address": "96 Brighton wood, brighton road, foxrock",
       "price": 704846,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +289,7 @@
       "address": "81 Brighton Wood, Brighton Road, Foxrock",
       "price": 744493,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +345,7 @@
       "address": "30 BRIGHTON WOOD, BRIGHTON ROAD, FOXROCK",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18DFA3"
     },
     {
@@ -353,7 +361,7 @@
       "address": "69 Brighton Wood, Brighton Road, Foxrock",
       "price": 629956,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18YX4C"
     },
     {
@@ -401,7 +409,7 @@
       "address": "86 Brighton Wood, Brighton Road, Foxrock",
       "price": 621145,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,21 +425,13 @@
       "address": "82 Brighton Wood, Brighton Road, Foxrock",
       "price": 700441,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
       "date": "2021-06-23",
       "address": "16 Brighton Wood, Brighton Road, Foxrock",
       "price": 770925,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2021-06-11",
-      "address": "94 Brighton Wood, Brighton Road, Foxrock",
-      "price": 753304,
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
@@ -445,11 +445,19 @@
       "eircode": null
     },
     {
+      "date": "2021-06-11",
+      "address": "94 Brighton Wood, Brighton Road, Foxrock",
+      "price": 753304,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2021-06-10",
       "address": "85 Brighton Wood, Brighton Road, Foxrock",
       "price": 625551,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "92 Brighton Wood, Brighton Road, Foxrock",
       "price": 726872,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -475,15 +483,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-12-22",
-      "address": "3 Brighton Wood, Brighton Road, Foxrock",
-      "price": 638766,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 96
+  "totalTransactions": 97
 }

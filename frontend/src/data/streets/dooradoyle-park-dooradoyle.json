@@ -217,7 +217,7 @@
       "address": "71 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 320000,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V946D51"
     },
     {
@@ -241,7 +241,7 @@
       "address": "49 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 267000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94FK75"
     },
     {
@@ -249,7 +249,7 @@
       "address": "52 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 312000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94RW92"
     },
     {
@@ -257,7 +257,7 @@
       "address": "58 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94H4X6"
     },
     {
@@ -289,7 +289,7 @@
       "address": "37 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94K2Y7"
     },
     {
@@ -297,7 +297,7 @@
       "address": "40 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94Y165"
     },
     {
@@ -305,7 +305,7 @@
       "address": "41 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 210000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94HY53"
     },
     {
@@ -313,7 +313,7 @@
       "address": "29 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 234000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94FP68"
     },
     {
@@ -353,7 +353,7 @@
       "address": "6 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94KP29"
     },
     {
@@ -369,7 +369,7 @@
       "address": "28 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 232000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94H4C2"
     },
     {
@@ -401,7 +401,7 @@
       "address": "45 DOORADOYLE PARK, DOORADOYLE, LIMERICK CITY",
       "price": 192000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94A3C9"
     },
     {
@@ -409,7 +409,7 @@
       "address": "64 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 228000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94HFX4"
     },
     {
@@ -417,7 +417,7 @@
       "address": "85 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 242000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "V94H5YD"
     },
     {
@@ -425,7 +425,7 @@
       "address": "10 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 215000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94X825"
     },
     {
@@ -433,7 +433,7 @@
       "address": "57 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94PK30"
     },
     {
@@ -441,7 +441,7 @@
       "address": "34 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 208000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "V94N767"
     },
     {
@@ -473,7 +473,7 @@
       "address": "3 DOORADOYLE PARK, DOORADOYLE, CO LIMERICK",
       "price": 163000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "20 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 155000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "24 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "101 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 189000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "46 DOORADOYLE PARK, DOORADOYLE, LIMERICK",
       "price": 175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {

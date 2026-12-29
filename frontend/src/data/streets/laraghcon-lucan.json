@@ -161,7 +161,7 @@
       "address": "206 LARAGHCON, LUCAN, DUBLIN",
       "price": 740000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78YA97"
     },
     {
@@ -177,7 +177,7 @@
       "address": "220 LARAGHCON, LUCAN, DUBLIN",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78YR74"
     },
     {
@@ -185,7 +185,7 @@
       "address": "69 LARAGHCON, LUCAN, CO DUBLIN",
       "price": 467500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78YT44"
     },
     {
@@ -217,7 +217,7 @@
       "address": "24 LARAGHCON, LUCAN, DUBLIN",
       "price": 705000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78FR50"
     },
     {
@@ -225,7 +225,7 @@
       "address": "47 LARAGHCON, LUCAN, DUBLIN",
       "price": 432000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78CY81"
     },
     {
@@ -233,7 +233,7 @@
       "address": "218 LARAGHCON, LUCAN, DUBLIN",
       "price": 615000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78KR13"
     },
     {
@@ -241,7 +241,7 @@
       "address": "235 LARAGHCON, LUCAN, DUBLIN",
       "price": 600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78PX01"
     },
     {
@@ -249,7 +249,7 @@
       "address": "113 LARAGHCON, LUCAN, DUBLIN",
       "price": 422500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78FH33"
     },
     {
@@ -257,7 +257,7 @@
       "address": "130 LARAGHCON, LUCAN, DUBLIN",
       "price": 540000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78RK59"
     },
     {
@@ -265,7 +265,7 @@
       "address": "213 LARAGHCON, LUCAN, CO DUBLIN",
       "price": 895000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78D362"
     },
     {
@@ -273,7 +273,7 @@
       "address": "234 LARAGHCON, LUCAN, DUBLIN",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78HV09"
     },
     {
@@ -281,7 +281,7 @@
       "address": "20 LARAGHCON, LUCAN, DUBLIN",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K78F540"
     },
     {
@@ -289,7 +289,7 @@
       "address": "250 LARAGHCON, LUCAN, CO DUBLIN",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "91 LARAGHCON, LUCAN, DUBLIN",
       "price": 493000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "152 LARAGHCON, LUCAN, CO DUBLIN",
       "price": 740000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "29 LARAGHCON, LUCAN, DUBLIN",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "35 LARAGHCON, LUCAN, DUBLIN",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "15 LARAGHCON, LUCAN, DUBLIN",
       "price": 715000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "121 LARAGHCON, LUCAN, DUBLIN",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "223 LARAGHCON, LUCAN, DUBLIN",
       "price": 379000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "57 LARAGHCON, LUCAN, DUBLIN",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "171 LARAGHCON, LUCAN, DUBLIN",
       "price": 745000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "127 LARAGHCON, LUCAN, DUBLIN",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "65 LARAGHCON, LUCAN, DUBLIN",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "126 LARAGHCON, LUCAN, DUBLIN",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "223 LARAGHCON, LUCAN, DUBLIN",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "63 LARAGHCON, LUCAN, DUBLIN",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "40 LARAGHCON, LUCAN, DUBLIN",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "102 LARAGHCON, LUCAN, DUBLIN",
       "price": 600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "138 LARAGHCON, LUCAN, DUBLIN",
       "price": 715000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "57 LARAGHCON, LUCAN, DUBLIN",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "122 LARAGHCON, LUCAN, DUBLIN",
       "price": 460000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "60 LARAGHCON, LUCAN, DUBLIN",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "181 LARAGHCON, LUCAN, DUBLIN",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "96 LARAGHCON, LUCAN, DUBLIN",
       "price": 730000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "222 LARAGHCON, LUCAN, DUBLIN",
       "price": 389000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "5 LARAGHCON, LUCAN, DUBLIN",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "205 LARAGHCON, LUCAN, DUBLIN",
       "price": 568000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "265 LARAGHCON, LUCAN, DUBLIN",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "146 LARAGHCON, LUCAN, DUBLIN",
       "price": 705000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "184 LARAGHCON, LUCAN, DUBLIN",
       "price": 735000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -545,7 +545,7 @@
       "address": "37 LARAGHCON, LUCAN, DUBLIN",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

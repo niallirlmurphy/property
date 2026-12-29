@@ -161,7 +161,7 @@
       "address": "44 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 257000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17EK58"
     },
     {
@@ -233,7 +233,7 @@
       "address": "21 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17DH70"
     },
     {
@@ -289,7 +289,7 @@
       "address": "201 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 292000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "227 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17AV84"
     },
     {
@@ -337,7 +337,7 @@
       "address": "88 BURNELL SQUARE, NORTHERN CROSS, MALAHIDE ROAD",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17PT61"
     },
     {
@@ -353,7 +353,7 @@
       "address": "76 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17PN73"
     },
     {
@@ -361,7 +361,7 @@
       "address": "97 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17DW08"
     },
     {
@@ -425,7 +425,7 @@
       "address": "79 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17A998"
     },
     {
@@ -457,7 +457,7 @@
       "address": "126 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 218000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17XA70"
     },
     {
@@ -481,7 +481,7 @@
       "address": "140 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 262000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "166 BURNELL SQUARE, NORTHERN CROSS, MALAHIDE ROAD",
       "price": 262000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "115 BURNELL SQ, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

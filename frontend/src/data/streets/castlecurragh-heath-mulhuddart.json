@@ -1,9 +1,9 @@
 {
   "slug": "castlecurragh-heath-mulhuddart",
   "stats": {
-    "count": 101,
-    "median": 177500,
-    "avg": 200456,
+    "count": 102,
+    "median": 177750,
+    "avg": 200716,
     "min": 11105,
     "max": 415000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 6,
-      "median_price": 376500,
-      "avg_price": 335000,
+      "count": 7,
+      "median_price": 375000,
+      "avg_price": 319571,
       "min_price": 100000,
       "max_price": 415000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-17",
+      "address": "265 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
+      "price": 227000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D15XE73"
+    },
     {
       "date": "2026-06-26",
       "address": "305 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
@@ -281,7 +289,7 @@
       "address": "42 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 383000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15E2H2"
     },
     {
@@ -289,7 +297,7 @@
       "address": "20 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 361000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15Y5H0"
     },
     {
@@ -305,7 +313,7 @@
       "address": "62 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15P2P3"
     },
     {
@@ -321,7 +329,7 @@
       "address": "87 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15V9Y0"
     },
     {
@@ -337,7 +345,7 @@
       "address": "124 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 317000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15AD9F"
     },
     {
@@ -377,7 +385,7 @@
       "address": "63 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15A0E0"
     },
     {
@@ -385,7 +393,7 @@
       "address": "86 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 259000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15X2C4"
     },
     {
@@ -401,7 +409,7 @@
       "address": "80 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15A8N9"
     },
     {
@@ -417,7 +425,7 @@
       "address": "58 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15F2C8"
     },
     {
@@ -425,7 +433,7 @@
       "address": "54 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 165000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15X6Y0"
     },
     {
@@ -433,7 +441,7 @@
       "address": "62 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15P2P3"
     },
     {
@@ -441,7 +449,7 @@
       "address": "36 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15Y0Y2"
     },
     {
@@ -457,7 +465,7 @@
       "address": "268 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 256000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15FF61"
     },
     {
@@ -497,7 +505,7 @@
       "address": "62 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 232000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15P2P3"
     },
     {
@@ -513,7 +521,7 @@
       "address": "90 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 258000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "274 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
       "price": 161000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2019-05-07",
-      "address": "187 CASTLECURRAGH HEATH, MULHUDDART, DUBLIN 15",
-      "price": 248000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 101
+  "totalTransactions": 102
 }

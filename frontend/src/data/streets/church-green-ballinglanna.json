@@ -121,7 +121,7 @@
       "address": "6 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45A620"
     },
     {
@@ -137,7 +137,7 @@
       "address": "12 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 506608,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HR28"
     },
     {
@@ -145,7 +145,7 @@
       "address": "10 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 645000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45AY95"
     },
     {
@@ -153,7 +153,7 @@
       "address": "144 Church Green, Ballinglanna, Glanmire",
       "price": 493400,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,15 +161,7 @@
       "address": "143 Church Green, Ballinglanna, Glanmire",
       "price": 488987,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-06-30",
-      "address": "142 Church Green, Ballinglanna, Glanmire",
-      "price": 488987,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +169,15 @@
       "address": "141 Church Green, Ballinglanna, Glanmire",
       "price": 488986,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2023-06-30",
+      "address": "142 Church Green, Ballinglanna, Glanmire",
+      "price": 488987,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "140 Church Green, Ballinglanna, Glanmire",
       "price": 489386,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "139 Church Green, Ballinglanna, Glanmire",
       "price": 560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "132 Church Green, Ballinglanna, Glanmire",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "7 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45W735"
     },
     {
@@ -217,7 +217,7 @@
       "address": "131 Church Green, Ballinglanna, Glanmire",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "129 Church Green, Ballinglanna, Glanmire",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "130 Church Green, Ballinglanna, Glanmire",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "128 Church Green, Ballinglanna, Glanmire",
       "price": 341581,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45YR22"
     },
     {
@@ -249,7 +249,7 @@
       "address": "35 Church Green, Ballinglanna, Glanmire",
       "price": 502202,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "127 Church Green, Ballinglanna, Glanmire",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "34 Church Green, Ballinglanna, Glanmire",
       "price": 493392,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "24 Church Green, Ballinglanna, Glanmire",
       "price": 475770,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "23 Church Green, Ballinglanna, Glanmire",
       "price": 506608,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "126 Church Green, Ballinglanna, Glanmire",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "125 Church Green, Ballinglanna, Glanmire",
       "price": 312775,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "124 Church Green, Ballinglanna, Glanmire",
       "price": 330396,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "33 Church Green, Ballinglanna, Glanmire",
       "price": 462555,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "32 Church Green, Ballinglanna, Glanmire",
       "price": 475750,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "121 Church Green, Ballinglanna, Glanmire",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "22 Church Green, Ballinglanna, Glanmire",
       "price": 458149,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "123 Church Green, Ballinglanna, Glanmire",
       "price": 400881,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "122 Church Green, Ballinglanna, Glanmire",
       "price": 400881,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "120 Church Green, Ballinglanna, Glanmire",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "115 Church Green, Ballinglanna, Glanmire",
       "price": 348018,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "119 Church Green, Ballinglanna, Glanmire",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "21 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 487176,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "114 Church Green, Ballinglanna, Glanmire",
       "price": 334096,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "116 Church Green, Ballinglanna, Glanmire",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "20 Church Green, Ballinglanna, Glanmire",
       "price": 453744,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "118 Church Green, Ballinglanna, Glanmire",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "138 Church Green, Ballinglanna, Glanmire",
       "price": 370043,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "79  Church Green, Ballinglanna, Glanmire",
       "price": 334802,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "90-105 Church Green, Ballinglanna, Glanmire",
       "price": 4588106,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "136 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 370044,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "137 Church Green, Ballinglanna, Glanmire",
       "price": 370043,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "81 CHURCH GREEN, BALLINGLANNA, GLANMIRE",
       "price": 343612,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

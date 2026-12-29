@@ -201,7 +201,7 @@
       "address": "91 Castlefield Hall, Clonsilla",
       "price": 497797,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "81 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15TCX9"
     },
     {
@@ -217,7 +217,7 @@
       "address": "89 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 572687,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "77 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 542000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15T22R"
     },
     {
@@ -233,7 +233,7 @@
       "address": "63 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 502203,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "83 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 501000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15YXK7"
     },
     {
@@ -249,7 +249,7 @@
       "address": "57 castlefield hall, clonsilla",
       "price": 524229,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "62 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 493392,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "73 Castlefield Hall, Clonsilla",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "46 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 523000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15NPY1"
     },
     {
@@ -281,7 +281,7 @@
       "address": "72 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 440485,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "61 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 493392,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15K16D"
     },
     {
@@ -297,7 +297,7 @@
       "address": "70 Castlefield Hall, Clonsilla",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "66 Castlefield Hall, Clonsilla",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "67 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 440485,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "68 Castlefield Hall, Clonsilla",
       "price": 440088,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D15H32H"
     },
     {
@@ -329,7 +329,7 @@
       "address": "60 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 502202,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "64 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 511013,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "74 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 453744,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "69 Castlefield Hall, Clonsilla",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "59 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 502203,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "71 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 440484,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "58 Castlefield hall, clonsilla, d15",
       "price": 502262,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "65 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 449339,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "20 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,15 +401,7 @@
       "address": "22 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-07-21",
-      "address": "19 Castlefield Hall, Clonsilla",
-      "price": 418502,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +409,15 @@
       "address": "21 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2023-07-21",
+      "address": "19 Castlefield Hall, Clonsilla",
+      "price": 418502,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "24 CASTLEFIELD HALL, CLONSILLA",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "23 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "27 Castlefield Hall, Clonsilla",
       "price": 378854,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "28 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "26 Castlefield Hall, Clonsilla, Dublin 15",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "25 CASTLEFIELD HALL, CLONSILLA, DUBLIN 15",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

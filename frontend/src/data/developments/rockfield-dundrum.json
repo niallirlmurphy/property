@@ -1,15 +1,15 @@
 {
   "slug": "rockfield-dundrum",
   "stats": {
-    "count": 226,
-    "median": 387750,
-    "avg": 400097,
+    "count": 229,
+    "median": 390000,
+    "avg": 401611,
     "min": 180000,
     "max": 770000,
     "firstYear": 2010,
     "lastYear": 2026,
-    "recentMedian": 500000,
-    "recentCount": 25
+    "recentMedian": 510000,
+    "recentCount": 27
   },
   "trends": [
     {
@@ -142,9 +142,9 @@
     },
     {
       "year": 2026,
-      "count": 10,
-      "median_price": 517750,
-      "avg_price": 532850,
+      "count": 13,
+      "median_price": 517000,
+      "avg_price": 528885,
       "min_price": 415000,
       "max_price": 717000
     }
@@ -153,9 +153,9 @@
   "types": [
     {
       "type": "Apartment",
-      "count": 66,
-      "median": 373000,
-      "avg": 385555
+      "count": 221,
+      "median": 388000,
+      "avg": 398552
     },
     {
       "type": "House",
@@ -167,7 +167,7 @@
   "development": {
     "firstSaleYear": 2010,
     "newHomeSales": 0,
-    "resales": 226,
+    "resales": 229,
     "bedroomsKnown": 28
   },
   "bulkSales": [],
@@ -249,6 +249,30 @@
   },
   "transactions": [
     {
+      "date": "2026-12-17",
+      "address": "APT 38, THE ROWAN, ROCKFIELD DUBLIN 16",
+      "price": 517000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": false
+    },
+    {
+      "date": "2026-12-10",
+      "address": "60 THE HOLLY, ROCKFIELD, DUNDRUM DUBLIN 14",
+      "price": 520000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": false
+    },
+    {
+      "date": "2026-12-09",
+      "address": "79 THE HOLLY, ROCKFIELD, DUNDRUM",
+      "price": 510000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": false
+    },
+    {
       "date": "2026-11-09",
       "address": "APT 44, THE ROWAN, ROCKFIELD DUBLIN 14",
       "price": 530000,
@@ -277,7 +301,7 @@
       "address": "17 THE ELM, ROCKFIELD, DUNDRUM",
       "price": 556000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -285,7 +309,7 @@
       "address": "APT 79 THE OAKS, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -293,7 +317,7 @@
       "address": "92 THE OAKS, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -301,7 +325,7 @@
       "address": "18 THE ELM, ROCKFIELD, DUNDRUM",
       "price": 717000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -437,7 +461,7 @@
       "address": "29 THE LIME, ROCKFIELD, DUNDRUM",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -445,7 +469,7 @@
       "address": "35 THE OAKS, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -453,7 +477,7 @@
       "address": "28 THE HOLLY, ROCKFIELD, DUNDRUM",
       "price": 462000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -461,7 +485,7 @@
       "address": "55 THE HOLLY, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 495000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -469,7 +493,7 @@
       "address": "32 THE HOLLY, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 485000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -485,7 +509,7 @@
       "address": "14 THE WILLOW, ROCKFIELD, DUNDRUM",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -493,7 +517,7 @@
       "address": "37 THE WILLOWS, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -501,7 +525,7 @@
       "address": "19 THE HOLLY, ROCKFIELD, OVEREND AVE DUBLIN 16",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -517,7 +541,7 @@
       "address": "3 THE HOLLY  BLOCK 8, RIVERSDALE  ROCKFIELD, DUNDRUM",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -525,7 +549,7 @@
       "address": "4 THE OAKS, ROCKFIELD, DUNDRUM",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -533,7 +557,7 @@
       "address": "32 THE WILLOWS, ROCKFIELD, DUNDRUM",
       "price": 395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -541,7 +565,7 @@
       "address": "27 THE WILLOW, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -549,7 +573,7 @@
       "address": "83 THE OAK, BLOCK 9B, ROCKFIELD DUBLIN 14",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -557,7 +581,7 @@
       "address": "55 THE HOLLY, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 418000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -565,7 +589,7 @@
       "address": "33 THE HOLLY, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 468000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -573,7 +597,7 @@
       "address": "21 THE OAKS, ROCKFIELD, DUNDRUM DUBLIN 14",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -589,7 +613,7 @@
       "address": "39 THE HOLLY, ROCKFIELD, DUNDRUM",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -597,7 +621,7 @@
       "address": "90 THE OAK, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -605,7 +629,7 @@
       "address": "24 THE OAKS, ROCKFIELD, DUNDRUM DUBLIN 16",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -613,7 +637,7 @@
       "address": "18 THE ELM, ROCKFIELD, DUNDRUM",
       "price": 595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     },
     {
@@ -621,33 +645,9 @@
       "address": "27 THE OAK, ROCKFIELD, SANDYFORD RD DUBLIN 16",
       "price": 413000,
       "bedrooms": null,
-      "propertyType": null,
-      "newHome": false
-    },
-    {
-      "date": "2023-11-14",
-      "address": "29 THE HOLLY, ROCKFIELD, DUNDRUM",
-      "price": 415000,
-      "bedrooms": null,
-      "propertyType": null,
-      "newHome": false
-    },
-    {
-      "date": "2023-11-09",
-      "address": "6 THE OAKS BLOCK 9A, ROCKFIELD, DUNDRUM",
-      "price": 435000,
-      "bedrooms": null,
-      "propertyType": null,
-      "newHome": false
-    },
-    {
-      "date": "2023-10-04",
-      "address": "18 HOLLY ROCKFIELD, DUNDRUM, DUBLIN 14",
-      "price": 430000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "newHome": false
     }
   ],
-  "totalTransactions": 226
+  "totalTransactions": 229
 }

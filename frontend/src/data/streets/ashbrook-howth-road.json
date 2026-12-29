@@ -193,7 +193,7 @@
       "address": "218 Ashbrook, Howth Road, Clontarf",
       "price": 546256,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "72 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03P6F2"
     },
     {
@@ -225,7 +225,7 @@
       "address": "182 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03N9W8"
     },
     {
@@ -249,7 +249,7 @@
       "address": "44 ASHBROOK, HOWTH ROAD, CLONTARF",
       "price": 780000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03Y5W8"
     },
     {
@@ -273,7 +273,7 @@
       "address": "76 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "132 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -294,18 +294,10 @@
     },
     {
       "date": "2022-05-27",
-      "address": "192 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
       "address": "184 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +305,7 @@
       "address": "124 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -350,6 +342,62 @@
     },
     {
       "date": "2022-05-27",
+      "address": "157 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "160 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "164 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "190 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "192 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "84 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
+      "address": "96 ASHBROOK, HOWTH ROAD, CLONTARF",
+      "price": 385523,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": null
+    },
+    {
+      "date": "2022-05-27",
       "address": "106 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
@@ -366,47 +414,7 @@
     },
     {
       "date": "2022-05-27",
-      "address": "157 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
       "address": "142 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
-      "address": "160 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
-      "address": "164 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
-      "address": "190 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
-      "address": "84 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
       "price": 385523,
       "bedrooms": null,
       "propertyType": null,
@@ -423,14 +431,6 @@
     {
       "date": "2022-05-27",
       "address": "91 ASHBROOK, HOWTH RD, CLONTARF DUBLIN 3",
-      "price": 385523,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-05-27",
-      "address": "96 ASHBROOK, HOWTH ROAD, CLONTARF",
       "price": 385523,
       "bedrooms": null,
       "propertyType": null,

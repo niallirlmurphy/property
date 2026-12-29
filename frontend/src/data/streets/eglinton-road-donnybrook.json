@@ -137,7 +137,7 @@
       "address": "31 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 3075000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E2N5"
     },
     {
@@ -161,7 +161,7 @@
       "address": "59 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 2875000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X5R3"
     },
     {
@@ -185,7 +185,7 @@
       "address": "43 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 1475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04F5H0"
     },
     {
@@ -209,7 +209,7 @@
       "address": "71 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 1825000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C2W1"
     },
     {
@@ -273,7 +273,7 @@
       "address": "4 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "69 EGLINTON RD, DONNYBROOK, DUBLIN 4",
       "price": 1290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "85 EGLINTON RD, DONNYBROOK, DUBLIN",
       "price": 2600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

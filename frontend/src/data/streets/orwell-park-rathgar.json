@@ -169,7 +169,7 @@
       "address": "6 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "41 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1237000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06W8K5"
     },
     {
@@ -193,7 +193,7 @@
       "address": "2 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06F4E3"
     },
     {
@@ -201,7 +201,7 @@
       "address": "35 ORWELL PARK, RATHGAR, DUBLIN",
       "price": 3100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06N2F7"
     },
     {
@@ -209,7 +209,7 @@
       "address": "63 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 3850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06P8P0"
     },
     {
@@ -217,7 +217,7 @@
       "address": "52 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 3673000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06T281"
     },
     {
@@ -225,7 +225,7 @@
       "address": "21 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06W6Y4"
     },
     {
@@ -233,7 +233,7 @@
       "address": "8 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "44 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "18 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1685000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "55 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "8 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1950010,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "17 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "49A ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "10 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "24 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 3025000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "3 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "1 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1940000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "48A ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "56 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "32 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "12 ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 1977500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "14 Orwell Park, Rathgar, Dublin 6",
       "price": 3795000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "47 ORWELL PARK, RATHGAR",
       "price": 1321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "49 Orwell Park, Rathgar",
       "price": 1097200,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "65 Orwell Park, Rathgar",
       "price": 2601412,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "47A ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 828194,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "28 Orwell Park, Rathgar",
       "price": 2365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "48A Orwell Park, Rathgar",
       "price": 814977,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "49A Orwell Park, Rathgar",
       "price": 807401,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,15 +433,7 @@
       "address": "22 Orwell Park, Rathgar",
       "price": 1750000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2013-07-26",
-      "address": "48 Orwell Park, Rathgar, Dublin 6",
-      "price": 925000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +441,15 @@
       "address": "54 Orwell Park, Rathgar",
       "price": 1660000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2013-07-26",
+      "address": "48 Orwell Park, Rathgar, Dublin 6",
+      "price": 925000,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "51 Orwell Park, Rathgar",
       "price": 2400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "27  ORWELL PARK, RATHGAR, DUBLIN 6",
       "price": 2150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "46  Orwell Park, Rathgar",
       "price": 898000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "9 Orwell Park, Rathgar",
       "price": 1850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "25 Orwell Park, Rathgar",
       "price": 1375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "68 Orwell Park, Rathgar, Dublin 6",
       "price": 1550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "51-53 Orwell Park, Rathgar",
       "price": 3251145,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "17 Orwell Park, Rathgar, Dublin 6",
       "price": 1580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

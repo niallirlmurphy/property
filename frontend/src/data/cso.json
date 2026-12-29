@@ -1,100 +1,100 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-29",
  "source": "Central Statistics Office (CSO), Residential Property Price Index",
  "source_url": "https://www.cso.ie/en/statistics/prices/residentialpropertypriceindex/",
  "licence": "CC BY 4.0",
- "latest_month": "2026 September",
- "rppi_month": "2026 September",
+ "latest_month": "2026 October",
+ "rppi_month": "2026 October",
  "annual_year": "2025",
  "rppi": {
   "National - all residential properties": {
-   "index": 210.5,
-   "change_12m": 4.7
+   "index": 211.1,
+   "change_12m": 4.4
   },
   "National - houses": {
-   "index": 211.4,
-   "change_12m": 4.6
+   "index": 212.1,
+   "change_12m": 4.3
   },
   "National - apartments": {
    "index": 207.3,
-   "change_12m": 5.8
+   "change_12m": 4.8
   },
   "Dublin - all residential properties": {
-   "index": 179.8,
-   "change_12m": 3.9
+   "index": 180.2,
+   "change_12m": 3.3
   },
   "Dublin - houses": {
-   "index": 179.4,
-   "change_12m": 3.5
+   "index": 180.0,
+   "change_12m": 3.2
   },
   "Dublin - apartments": {
-   "index": 183.6,
-   "change_12m": 5.0
+   "index": 183.5,
+   "change_12m": 3.8
   },
   "Dublin City - houses": {
-   "index": 176.6,
-   "change_12m": 1.6
+   "index": 178.4,
+   "change_12m": 2.0
   },
   "Dun Laoghaire-Rathdown - houses": {
-   "index": 173.9,
-   "change_12m": 6.4
+   "index": 173.8,
+   "change_12m": 5.8
   },
   "Fingal - houses": {
-   "index": 181.3,
-   "change_12m": 3.9
+   "index": 180.5,
+   "change_12m": 2.4
   },
   "South Dublin - houses": {
-   "index": 183.0,
+   "index": 184.2,
    "change_12m": 2.4
   },
   "National excluding Dublin - all residential properties": {
-   "index": 242.9,
-   "change_12m": 5.4
-  },
-  "National excluding Dublin - houses": {
-   "index": 240.5,
+   "index": 243.7,
    "change_12m": 5.3
   },
+  "National excluding Dublin - houses": {
+   "index": 241.3,
+   "change_12m": 5.1
+  },
   "National excluding Dublin - apartments": {
-   "index": 272.3,
-   "change_12m": 7.6
+   "index": 272.8,
+   "change_12m": 6.9
   },
   "Border - houses": {
-   "index": 265.1,
-   "change_12m": 8.7
+   "index": 267.1,
+   "change_12m": 8.1
   },
   "Midland - houses": {
-   "index": 283.3,
-   "change_12m": 6.3
+   "index": 285.9,
+   "change_12m": 5.0
   },
   "West - houses": {
-   "index": 278.5,
-   "change_12m": 6.1
+   "index": 280.6,
+   "change_12m": 6.3
   },
   "Mid-East - houses": {
-   "index": 211.7,
-   "change_12m": 4.2
+   "index": 212.4,
+   "change_12m": 4.5
   },
   "Mid-West - houses": {
-   "index": 256.6,
-   "change_12m": 5.4
+   "index": 255.1,
+   "change_12m": 5.3
   },
   "South-East - houses": {
-   "index": 251.1,
-   "change_12m": 7.9
+   "index": 252.1,
+   "change_12m": 8.0
   },
   "South-West - houses": {
-   "index": 235.9,
-   "change_12m": 3.5
+   "index": 236.5,
+   "change_12m": 2.9
   }
  },
  "regions": {
   "Carlow": {
-   "median_12m": 312500,
-   "median_12m_prev": 260000,
-   "existing_12m": 284000,
-   "new_12m": 372584,
-   "volume_12m": 476,
+   "median_12m": 310000,
+   "median_12m_prev": 265000,
+   "existing_12m": 285000,
+   "new_12m": 374999,
+   "volume_12m": 454,
    "all_2025": {
     "median": 270000,
     "volume": 488
@@ -109,11 +109,11 @@
    }
   },
   "Cavan": {
-   "median_12m": 266500,
-   "median_12m_prev": 247000,
-   "existing_12m": 251000,
-   "new_12m": 357499,
-   "volume_12m": 576,
+   "median_12m": 265000,
+   "median_12m_prev": 250000,
+   "existing_12m": 255000,
+   "new_12m": 355000,
+   "volume_12m": 562,
    "all_2025": {
     "median": 255000,
     "volume": 586
@@ -131,8 +131,8 @@
    "median_12m": 330000,
    "median_12m_prev": 300000,
    "existing_12m": 300000,
-   "new_12m": 400000,
-   "volume_12m": 1033,
+   "new_12m": 394999,
+   "volume_12m": 1016,
    "all_2025": {
     "median": 307500,
     "volume": 1062
@@ -147,11 +147,11 @@
    }
   },
   "Cork City": {
-   "median_12m": 355000,
+   "median_12m": 360000,
    "median_12m_prev": 340000,
-   "existing_12m": 350000,
+   "existing_12m": 355000,
    "new_12m": 450000,
-   "volume_12m": 913,
+   "volume_12m": 892,
    "all_2025": {
     "median": 345000,
     "volume": 1022
@@ -167,10 +167,10 @@
   },
   "Cork County": {
    "median_12m": 405000,
-   "median_12m_prev": 374275,
-   "existing_12m": 351500,
-   "new_12m": 444999,
-   "volume_12m": 4626,
+   "median_12m_prev": 378000,
+   "existing_12m": 355000,
+   "new_12m": 445000,
+   "volume_12m": 4588,
    "all_2025": {
     "median": 385000,
     "volume": 4777
@@ -185,11 +185,11 @@
    }
   },
   "Donegal": {
-   "median_12m": 223000,
+   "median_12m": 224000,
    "median_12m_prev": 190000,
    "existing_12m": 205000,
-   "new_12m": 374999,
-   "volume_12m": 1089,
+   "new_12m": 378636,
+   "volume_12m": 1083,
    "all_2025": {
     "median": 194000,
     "volume": 1130
@@ -206,9 +206,9 @@
   "Dublin": {
    "median_12m": 500000,
    "median_12m_prev": 495000,
-   "existing_12m": 495000,
+   "existing_12m": 499000,
    "new_12m": 500000,
-   "volume_12m": 16164,
+   "volume_12m": 16245,
    "all_2025": {
     "median": 500000,
     "volume": 16414
@@ -223,11 +223,11 @@
    }
   },
   "Dublin City": {
-   "median_12m": 475000,
-   "median_12m_prev": 471000,
-   "existing_12m": 475500,
-   "new_12m": 450000,
-   "volume_12m": 5660,
+   "median_12m": 480000,
+   "median_12m_prev": 473000,
+   "existing_12m": 480000,
+   "new_12m": 454000,
+   "volume_12m": 5651,
    "all_2025": {
     "median": 475000,
     "volume": 5816
@@ -242,11 +242,11 @@
    }
   },
   "Dún Laoghaire-Rathdown": {
-   "median_12m": 681078,
-   "median_12m_prev": 670000,
-   "existing_12m": 700000,
-   "new_12m": 610096,
-   "volume_12m": 3182,
+   "median_12m": 680000,
+   "median_12m_prev": 678999,
+   "existing_12m": 702000,
+   "new_12m": 615000,
+   "volume_12m": 3219,
    "all_2025": {
     "median": 678999,
     "volume": 3196
@@ -261,11 +261,11 @@
    }
   },
   "Fingal": {
-   "median_12m": 485000,
-   "median_12m_prev": 465000,
-   "existing_12m": 447500,
+   "median_12m": 490000,
+   "median_12m_prev": 469999,
+   "existing_12m": 450000,
    "new_12m": 500000,
-   "volume_12m": 4177,
+   "volume_12m": 4206,
    "all_2025": {
     "median": 475499,
     "volume": 4262
@@ -280,11 +280,11 @@
    }
   },
   "Galway City": {
-   "median_12m": 427000,
+   "median_12m": 430000,
    "median_12m_prev": 400000,
-   "existing_12m": 410000,
-   "new_12m": 465945,
-   "volume_12m": 809,
+   "existing_12m": 415000,
+   "new_12m": 466889,
+   "volume_12m": 803,
    "all_2025": {
     "median": 411475,
     "volume": 769
@@ -299,11 +299,11 @@
    }
   },
   "Galway County": {
-   "median_12m": 375000,
-   "median_12m_prev": 340000,
-   "existing_12m": 330000,
-   "new_12m": 454999,
-   "volume_12m": 1360,
+   "median_12m": 377650,
+   "median_12m_prev": 347509,
+   "existing_12m": 334000,
+   "new_12m": 455000,
+   "volume_12m": 1310,
    "all_2025": {
     "median": 355000,
     "volume": 1318
@@ -319,10 +319,10 @@
   },
   "Kerry": {
    "median_12m": 305000,
-   "median_12m_prev": 285000,
+   "median_12m_prev": 290000,
    "existing_12m": 295000,
-   "new_12m": 458452,
-   "volume_12m": 960,
+   "new_12m": 459903,
+   "volume_12m": 974,
    "all_2025": {
     "median": 290000,
     "volume": 994
@@ -338,17 +338,17 @@
   },
   "Kildare": {
    "median_12m": 450000,
-   "median_12m_prev": 436890,
+   "median_12m_prev": 440000,
    "existing_12m": 430000,
    "new_12m": 465000,
-   "volume_12m": 3217,
+   "volume_12m": 3219,
    "all_2025": {
     "median": 440000,
-    "volume": 2978
+    "volume": 2979
    },
    "house_2025": {
     "median": 460000,
-    "volume": 2451
+    "volume": 2452
    },
    "apartment_2025": {
     "median": 335000,
@@ -356,11 +356,11 @@
    }
   },
   "Kilkenny": {
-   "median_12m": 351000,
+   "median_12m": 355000,
    "median_12m_prev": 335000,
-   "existing_12m": 300000,
-   "new_12m": 395000,
-   "volume_12m": 870,
+   "existing_12m": 305000,
+   "new_12m": 393855,
+   "volume_12m": 877,
    "all_2025": {
     "median": 340000,
     "volume": 841
@@ -375,11 +375,11 @@
    }
   },
   "Laois": {
-   "median_12m": 358750,
-   "median_12m_prev": 310000,
-   "existing_12m": 285000,
-   "new_12m": 394998,
-   "volume_12m": 1002,
+   "median_12m": 350000,
+   "median_12m_prev": 319000,
+   "existing_12m": 280000,
+   "new_12m": 394999,
+   "volume_12m": 981,
    "all_2025": {
     "median": 322022,
     "volume": 1025
@@ -394,11 +394,11 @@
    }
   },
   "Leitrim": {
-   "median_12m": 232000,
-   "median_12m_prev": 200000,
-   "existing_12m": 225000,
-   "new_12m": 414978,
-   "volume_12m": 355,
+   "median_12m": 240000,
+   "median_12m_prev": 205000,
+   "existing_12m": 230000,
+   "new_12m": 415000,
+   "volume_12m": 354,
    "all_2025": {
     "median": 206000,
     "volume": 349
@@ -413,11 +413,11 @@
    }
   },
   "Limerick City": {
-   "median_12m": 295000,
-   "median_12m_prev": 286000,
-   "existing_12m": 270000,
-   "new_12m": 448375,
-   "volume_12m": 514,
+   "median_12m": 294000,
+   "median_12m_prev": 295000,
+   "existing_12m": 274500,
+   "new_12m": 455000,
+   "volume_12m": 500,
    "all_2025": {
     "median": 290000,
     "volume": 593
@@ -433,17 +433,17 @@
   },
   "Limerick County": {
    "median_12m": 360000,
-   "median_12m_prev": 350000,
-   "existing_12m": 320000,
-   "new_12m": 455000,
-   "volume_12m": 1043,
+   "median_12m_prev": 355000,
+   "existing_12m": 330000,
+   "new_12m": 456750,
+   "volume_12m": 1035,
    "all_2025": {
     "median": 360000,
-    "volume": 1143
+    "volume": 1144
    },
    "house_2025": {
     "median": 365000,
-    "volume": 1060
+    "volume": 1061
    },
    "apartment_2025": {
     "median": 265000,
@@ -451,11 +451,11 @@
    }
   },
   "Longford": {
-   "median_12m": 198000,
+   "median_12m": 205000,
    "median_12m_prev": 200000,
-   "existing_12m": 200000,
-   "new_12m": 175585,
-   "volume_12m": 305,
+   "existing_12m": 205000,
+   "new_12m": 190000,
+   "volume_12m": 321,
    "all_2025": {
     "median": 200000,
     "volume": 323
@@ -470,11 +470,11 @@
    }
   },
   "Louth": {
-   "median_12m": 380000,
+   "median_12m": 390000,
    "median_12m_prev": 355000,
-   "existing_12m": 302500,
-   "new_12m": 409999,
-   "volume_12m": 1701,
+   "existing_12m": 305000,
+   "new_12m": 413000,
+   "volume_12m": 1741,
    "all_2025": {
     "median": 370000,
     "volume": 1700
@@ -489,11 +489,11 @@
    }
   },
   "Mayo": {
-   "median_12m": 247000,
+   "median_12m": 250000,
    "median_12m_prev": 225000,
    "existing_12m": 240000,
    "new_12m": 390000,
-   "volume_12m": 1010,
+   "volume_12m": 1029,
    "all_2025": {
     "median": 230000,
     "volume": 1063
@@ -508,11 +508,11 @@
    }
   },
   "Meath": {
-   "median_12m": 430000,
-   "median_12m_prev": 395000,
-   "existing_12m": 390500,
-   "new_12m": 450000,
-   "volume_12m": 2321,
+   "median_12m": 435000,
+   "median_12m_prev": 397000,
+   "existing_12m": 396000,
+   "new_12m": 460000,
+   "volume_12m": 2332,
    "all_2025": {
     "median": 412346,
     "volume": 2455
@@ -527,11 +527,11 @@
    }
   },
   "Monaghan": {
-   "median_12m": 265000,
-   "median_12m_prev": 253750,
-   "existing_12m": 231500,
-   "new_12m": 337095,
-   "volume_12m": 313,
+   "median_12m": 272500,
+   "median_12m_prev": 250000,
+   "existing_12m": 237000,
+   "new_12m": 335000,
+   "volume_12m": 312,
    "all_2025": {
     "median": 255000,
     "volume": 345
@@ -547,10 +547,10 @@
   },
   "Offaly": {
    "median_12m": 300000,
-   "median_12m_prev": 271000,
-   "existing_12m": 280000,
-   "new_12m": 365874,
-   "volume_12m": 642,
+   "median_12m_prev": 277000,
+   "existing_12m": 276500,
+   "new_12m": 374999,
+   "volume_12m": 649,
    "all_2025": {
     "median": 280000,
     "volume": 614
@@ -565,11 +565,11 @@
    }
   },
   "Roscommon": {
-   "median_12m": 245000,
-   "median_12m_prev": 205000,
+   "median_12m": 250000,
+   "median_12m_prev": 206000,
    "existing_12m": 230000,
-   "new_12m": 386401,
-   "volume_12m": 615,
+   "new_12m": 390000,
+   "volume_12m": 593,
    "all_2025": {
     "median": 211000,
     "volume": 574
@@ -584,11 +584,11 @@
    }
   },
   "Sligo": {
-   "median_12m": 289539,
-   "median_12m_prev": 258000,
+   "median_12m": 285500,
+   "median_12m_prev": 260000,
    "existing_12m": 245000,
-   "new_12m": 379000,
-   "volume_12m": 717,
+   "new_12m": 380000,
+   "volume_12m": 692,
    "all_2025": {
     "median": 270000,
     "volume": 699
@@ -603,11 +603,11 @@
    }
   },
   "South Dublin": {
-   "median_12m": 493000,
-   "median_12m_prev": 473999,
-   "existing_12m": 460000,
+   "median_12m": 495000,
+   "median_12m_prev": 475000,
+   "existing_12m": 465000,
    "new_12m": 500000,
-   "volume_12m": 3145,
+   "volume_12m": 3169,
    "all_2025": {
     "median": 480000,
     "volume": 3140
@@ -622,9 +622,9 @@
    }
   },
   "Tipperary": {
-   "median_12m": 275000,
-   "median_12m_prev": 255000,
-   "existing_12m": 260000,
+   "median_12m": 272000,
+   "median_12m_prev": 260000,
+   "existing_12m": 255000,
    "new_12m": 350000,
    "volume_12m": 1195,
    "all_2025": {
@@ -641,11 +641,11 @@
    }
   },
   "Waterford City": {
-   "median_12m": 320000,
-   "median_12m_prev": 281000,
+   "median_12m": 325000,
+   "median_12m_prev": 285000,
    "existing_12m": 239000,
-   "new_12m": 387500,
-   "volume_12m": 771,
+   "new_12m": 384950,
+   "volume_12m": 747,
    "all_2025": {
     "median": 296250,
     "volume": 732
@@ -662,9 +662,9 @@
   "Waterford County": {
    "median_12m": 350000,
    "median_12m_prev": 345000,
-   "existing_12m": 320000,
+   "existing_12m": 325000,
    "new_12m": 388831,
-   "volume_12m": 583,
+   "volume_12m": 582,
    "all_2025": {
     "median": 345000,
     "volume": 629
@@ -679,11 +679,11 @@
    }
   },
   "Westmeath": {
-   "median_12m": 336500,
-   "median_12m_prev": 312000,
+   "median_12m": 340000,
+   "median_12m_prev": 320000,
    "existing_12m": 300000,
    "new_12m": 390000,
-   "volume_12m": 946,
+   "volume_12m": 958,
    "all_2025": {
     "median": 325000,
     "volume": 956
@@ -698,11 +698,11 @@
    }
   },
   "Wexford": {
-   "median_12m": 320000,
+   "median_12m": 321766,
    "median_12m_prev": 300000,
-   "existing_12m": 285000,
+   "existing_12m": 290000,
    "new_12m": 379998,
-   "volume_12m": 1811,
+   "volume_12m": 1808,
    "all_2025": {
     "median": 305000,
     "volume": 1767
@@ -717,11 +717,11 @@
    }
   },
   "Wicklow": {
-   "median_12m": 480000,
-   "median_12m_prev": 450000,
-   "existing_12m": 459500,
+   "median_12m": 486000,
+   "median_12m_prev": 455000,
+   "existing_12m": 463000,
    "new_12m": 500000,
-   "volume_12m": 1849,
+   "volume_12m": 1837,
    "all_2025": {
     "median": 455000,
     "volume": 2057
@@ -739,259 +739,259 @@
  "routing_keys": {
   "A41": {
    "name": "Ballyboughal",
-   "median_12m": 865000,
-   "median_12m_prev": 690000,
-   "existing_12m": 865000,
+   "median_12m": 850000,
+   "median_12m_prev": 745000,
+   "existing_12m": 850000,
    "new_12m": null,
-   "volume_12m": 4
+   "volume_12m": 5
   },
   "A42": {
    "name": "Garristown",
-   "median_12m": 500000,
-   "median_12m_prev": 514000,
-   "existing_12m": 545000,
+   "median_12m": 512500,
+   "median_12m_prev": 490000,
+   "existing_12m": 570000,
    "new_12m": 500000,
-   "volume_12m": 31
+   "volume_12m": 34
   },
   "A45": {
    "name": "Oldtown",
    "median_12m": 542500,
-   "median_12m_prev": 705000,
+   "median_12m_prev": 875000,
    "existing_12m": 542500,
    "new_12m": null,
    "volume_12m": 6
   },
   "A63": {
    "name": "Greystones",
-   "median_12m": 580000,
-   "median_12m_prev": 539999,
-   "existing_12m": 567500,
-   "new_12m": 580875,
-   "volume_12m": 558
+   "median_12m": 575000,
+   "median_12m_prev": 550000,
+   "existing_12m": 575000,
+   "new_12m": 575000,
+   "volume_12m": 567
   },
   "A67": {
    "name": "Wicklow",
    "median_12m": 440000,
-   "median_12m_prev": 410000,
-   "existing_12m": 435000,
+   "median_12m_prev": 420000,
+   "existing_12m": 440000,
    "new_12m": 440000,
-   "volume_12m": 511
+   "volume_12m": 504
   },
   "A75": {
    "name": "Castleblaney",
-   "median_12m": 251000,
-   "median_12m_prev": 245500,
-   "existing_12m": 256000,
-   "new_12m": 62425,
-   "volume_12m": 65
+   "median_12m": 270000,
+   "median_12m_prev": 235000,
+   "existing_12m": 270000,
+   "new_12m": null,
+   "volume_12m": 61
   },
   "A81": {
    "name": "Carrickmacross",
-   "median_12m": 297000,
+   "median_12m": 300000,
    "median_12m_prev": 292500,
-   "existing_12m": 265000,
+   "existing_12m": 267500,
    "new_12m": 360000,
-   "volume_12m": 95
+   "volume_12m": 96
   },
   "A82": {
    "name": "Kells",
-   "median_12m": 337500,
-   "median_12m_prev": 300000,
+   "median_12m": 335000,
+   "median_12m_prev": 305000,
    "existing_12m": 300000,
-   "new_12m": 395000,
-   "volume_12m": 408
+   "new_12m": 399999,
+   "volume_12m": 406
   },
   "A83": {
    "name": "Enfield",
    "median_12m": 449999,
-   "median_12m_prev": 406000,
-   "existing_12m": 418000,
+   "median_12m_prev": 420000,
+   "existing_12m": 416000,
    "new_12m": 450000,
-   "volume_12m": 258
+   "volume_12m": 285
   },
   "A84": {
    "name": "Ashbourne",
    "median_12m": 495000,
-   "median_12m_prev": 450000,
-   "existing_12m": 420000,
+   "median_12m_prev": 460000,
+   "existing_12m": 427750,
    "new_12m": 499950,
-   "volume_12m": 266
+   "volume_12m": 290
   },
   "A85": {
    "name": "Dunshaughlin",
-   "median_12m": 475000,
+   "median_12m": 483000,
    "median_12m_prev": 465000,
-   "existing_12m": 492500,
-   "new_12m": 475000,
-   "volume_12m": 304
+   "existing_12m": 510000,
+   "new_12m": 479999,
+   "volume_12m": 286
   },
   "A86": {
    "name": "Dunboyne",
-   "median_12m": 575000,
-   "median_12m_prev": 500000,
-   "existing_12m": 552500,
-   "new_12m": 589999,
-   "volume_12m": 92
+   "median_12m": 587500,
+   "median_12m_prev": 504000,
+   "existing_12m": 537500,
+   "new_12m": 590000,
+   "volume_12m": 88
   },
   "A91": {
    "name": "Dundalk",
    "median_12m": 360000,
-   "median_12m_prev": 330000,
-   "existing_12m": 298500,
-   "new_12m": 397500,
-   "volume_12m": 704
+   "median_12m_prev": 327000,
+   "existing_12m": 297500,
+   "new_12m": 399999,
+   "volume_12m": 692
   },
   "A92": {
    "name": "Drogheda",
-   "median_12m": 388250,
+   "median_12m": 395000,
    "median_12m_prev": 375000,
-   "existing_12m": 330500,
-   "new_12m": 410000,
-   "volume_12m": 1328
+   "existing_12m": 332000,
+   "new_12m": 414999,
+   "volume_12m": 1369
   },
   "A94": {
    "name": "Blackrock",
-   "median_12m": 850000,
-   "median_12m_prev": 810000,
-   "existing_12m": 836250,
+   "median_12m": 845000,
+   "median_12m_prev": 830000,
+   "existing_12m": 830626,
    "new_12m": 1058658,
-   "volume_12m": 610
+   "volume_12m": 626
   },
   "A96": {
    "name": "Glenageary",
-   "median_12m": 707750,
+   "median_12m": 715000,
    "median_12m_prev": 690000,
-   "existing_12m": 716000,
-   "new_12m": 575000,
-   "volume_12m": 648
+   "existing_12m": 722000,
+   "new_12m": 599369,
+   "volume_12m": 629
   },
   "A98": {
    "name": "Bray",
-   "median_12m": 565000,
+   "median_12m": 567000,
    "median_12m_prev": 550000,
-   "existing_12m": 513000,
+   "existing_12m": 520000,
    "new_12m": 655000,
-   "volume_12m": 461
+   "volume_12m": 459
   },
   "C15": {
    "name": "Navan",
    "median_12m": 410000,
-   "median_12m_prev": 364999,
-   "existing_12m": 378000,
+   "median_12m_prev": 365000,
+   "existing_12m": 380000,
    "new_12m": 425000,
-   "volume_12m": 771
+   "volume_12m": 772
   },
   "D01": {
    "name": "Dublin 1",
-   "median_12m": 370000,
-   "median_12m_prev": 350000,
-   "existing_12m": 370000,
+   "median_12m": 375000,
+   "median_12m_prev": 345000,
+   "existing_12m": 373500,
    "new_12m": 436975,
-   "volume_12m": 257
+   "volume_12m": 263
   },
   "D02": {
    "name": "Dublin 2",
-   "median_12m": 492500,
-   "median_12m_prev": 474500,
-   "existing_12m": 488000,
+   "median_12m": 504250,
+   "median_12m_prev": 473000,
+   "existing_12m": 495000,
    "new_12m": 838420,
    "volume_12m": 154
   },
   "D03": {
    "name": "Dublin 3",
-   "median_12m": 527000,
-   "median_12m_prev": 542500,
-   "existing_12m": 525000,
-   "new_12m": 964750,
-   "volume_12m": 439
+   "median_12m": 530000,
+   "median_12m_prev": 548800,
+   "existing_12m": 527000,
+   "new_12m": 812202,
+   "volume_12m": 452
   },
   "D04": {
    "name": "Dublin 4",
-   "median_12m": 700000,
-   "median_12m_prev": 692500,
-   "existing_12m": 685000,
-   "new_12m": 785000,
-   "volume_12m": 684
+   "median_12m": 698080,
+   "median_12m_prev": 702501,
+   "existing_12m": 666000,
+   "new_12m": 792182,
+   "volume_12m": 696
   },
   "D05": {
    "name": "Dublin 5",
-   "median_12m": 520000,
+   "median_12m": 516250,
    "median_12m_prev": 520000,
-   "existing_12m": 530000,
-   "new_12m": 490888,
-   "volume_12m": 442
+   "existing_12m": 526500,
+   "new_12m": 487944,
+   "volume_12m": 444
   },
   "D06": {
    "name": "Dublin 6",
-   "median_12m": 760000,
-   "median_12m_prev": 718500,
-   "existing_12m": 760000,
-   "new_12m": 1777500,
-   "volume_12m": 385
+   "median_12m": 764500,
+   "median_12m_prev": 722000,
+   "existing_12m": 761000,
+   "new_12m": 1975000,
+   "volume_12m": 392
   },
   "D07": {
    "name": "Dublin 7",
    "median_12m": 449835,
-   "median_12m_prev": 450450,
-   "existing_12m": 480000,
+   "median_12m_prev": 454000,
+   "existing_12m": 483500,
    "new_12m": 408150,
-   "volume_12m": 669
+   "volume_12m": 667
   },
   "D08": {
    "name": "Dublin 8",
    "median_12m": 417000,
-   "median_12m_prev": 405000,
-   "existing_12m": 415150,
-   "new_12m": 544800,
-   "volume_12m": 707
+   "median_12m_prev": 408500,
+   "existing_12m": 416150,
+   "new_12m": 537400,
+   "volume_12m": 684
   },
   "D09": {
    "name": "Dublin 9",
-   "median_12m": 495000,
-   "median_12m_prev": 485000,
-   "existing_12m": 494250,
-   "new_12m": 520643,
-   "volume_12m": 499
+   "median_12m": 498000,
+   "median_12m_prev": 480000,
+   "existing_12m": 498000,
+   "new_12m": 507821,
+   "volume_12m": 495
   },
   "D10": {
    "name": "Dublin 10",
-   "median_12m": 340000,
-   "median_12m_prev": 320013,
-   "existing_12m": 340000,
+   "median_12m": 343000,
+   "median_12m_prev": 324000,
+   "existing_12m": 343000,
    "new_12m": null,
-   "volume_12m": 102
+   "volume_12m": 105
   },
   "D11": {
    "name": "Dublin 11",
-   "median_12m": 365000,
-   "median_12m_prev": 350000,
-   "existing_12m": 363250,
+   "median_12m": 366000,
+   "median_12m_prev": 355000,
+   "existing_12m": 366000,
    "new_12m": 950000,
-   "volume_12m": 469
+   "volume_12m": 450
   },
   "D12": {
    "name": "Dublin 12",
-   "median_12m": 485000,
+   "median_12m": 490000,
    "median_12m_prev": 465000,
-   "existing_12m": 485000,
-   "new_12m": 645469,
-   "volume_12m": 520
+   "existing_12m": 489000,
+   "new_12m": 601550,
+   "volume_12m": 527
   },
   "D13": {
    "name": "Dublin 13",
    "median_12m": 530000,
-   "median_12m_prev": 540000,
+   "median_12m_prev": 550000,
    "existing_12m": 495000,
-   "new_12m": 825000,
-   "volume_12m": 633
+   "new_12m": 850625,
+   "volume_12m": 620
   },
   "D14": {
    "name": "Dublin 14",
-   "median_12m": 765506,
-   "median_12m_prev": 747500,
-   "existing_12m": 752500,
-   "new_12m": 1292552,
-   "volume_12m": 486
+   "median_12m": 765000,
+   "median_12m_prev": 742500,
+   "existing_12m": 751000,
+   "new_12m": 1280052,
+   "volume_12m": 489
   },
   "D15": {
    "name": "Dublin 15",
@@ -999,311 +999,311 @@
    "median_12m_prev": 450000,
    "existing_12m": 425000,
    "new_12m": 495000,
-   "volume_12m": 1386
+   "volume_12m": 1357
   },
   "D16": {
    "name": "Dublin 16",
-   "median_12m": 662500,
-   "median_12m_prev": 635500,
-   "existing_12m": 645000,
-   "new_12m": 835000,
-   "volume_12m": 470
+   "median_12m": 660000,
+   "median_12m_prev": 640000,
+   "existing_12m": 647000,
+   "new_12m": 797499,
+   "volume_12m": 474
   },
   "D17": {
    "name": "Dublin 17",
    "median_12m": 335000,
-   "median_12m_prev": 329000,
-   "existing_12m": 333250,
+   "median_12m_prev": 330000,
+   "existing_12m": 335000,
    "new_12m": 492500,
-   "volume_12m": 112
+   "volume_12m": 111
   },
   "D18": {
    "name": "Dublin 18",
-   "median_12m": 594380,
-   "median_12m_prev": 650000,
-   "existing_12m": 610000,
-   "new_12m": 581637,
-   "volume_12m": 1256
+   "median_12m": 600000,
+   "median_12m_prev": 655000,
+   "existing_12m": 617250,
+   "new_12m": 583119,
+   "volume_12m": 1294
   },
   "D20": {
    "name": "Dublin 20",
-   "median_12m": 475000,
-   "median_12m_prev": 435000,
-   "existing_12m": 475000,
+   "median_12m": 478500,
+   "median_12m_prev": 436000,
+   "existing_12m": 478500,
    "new_12m": null,
-   "volume_12m": 108
+   "volume_12m": 106
   },
   "D22": {
    "name": "Dublin 22",
-   "median_12m": 415000,
-   "median_12m_prev": 429999,
+   "median_12m": 421000,
+   "median_12m_prev": 425000,
    "existing_12m": 370000,
-   "new_12m": 500000,
-   "volume_12m": 632
+   "new_12m": 499999,
+   "volume_12m": 625
   },
   "D24": {
    "name": "Dublin 24",
-   "median_12m": 430000,
-   "median_12m_prev": 401000,
-   "existing_12m": 407000,
+   "median_12m": 433000,
+   "median_12m_prev": 405000,
+   "existing_12m": 408500,
    "new_12m": 545000,
-   "volume_12m": 890
+   "volume_12m": 901
   },
   "D6W": {
    "name": "Dublin 6W",
-   "median_12m": 730500,
-   "median_12m_prev": 706500,
-   "existing_12m": 725000,
+   "median_12m": 740000,
+   "median_12m_prev": 700500,
+   "existing_12m": 737000,
    "new_12m": 1249999,
-   "volume_12m": 258
+   "volume_12m": 254
   },
   "E21": {
    "name": "Cahir",
-   "median_12m": 250000,
+   "median_12m": 235000,
    "median_12m_prev": 250000,
-   "existing_12m": 245000,
-   "new_12m": 355000,
-   "volume_12m": 70
+   "existing_12m": 235000,
+   "new_12m": 356674,
+   "volume_12m": 67
   },
   "E25": {
    "name": "Cashel",
    "median_12m": 322500,
-   "median_12m_prev": 290000,
-   "existing_12m": 260000,
-   "new_12m": 370459,
-   "volume_12m": 123
+   "median_12m_prev": 285000,
+   "existing_12m": 272000,
+   "new_12m": 372425,
+   "volume_12m": 129
   },
   "E32": {
    "name": "Carrick-on-Suir",
    "median_12m": 270000,
-   "median_12m_prev": 244500,
+   "median_12m_prev": 242500,
    "existing_12m": 250000,
    "new_12m": 374000,
-   "volume_12m": 114
+   "volume_12m": 112
   },
   "E34": {
    "name": "Tipperary",
-   "median_12m": 210500,
-   "median_12m_prev": 197500,
-   "existing_12m": 209500,
+   "median_12m": 205000,
+   "median_12m_prev": 203000,
+   "existing_12m": 200000,
    "new_12m": 263838,
-   "volume_12m": 112
+   "volume_12m": 117
   },
   "E41": {
    "name": "Thurles",
-   "median_12m": 255000,
+   "median_12m": 250000,
    "median_12m_prev": 245000,
-   "existing_12m": 240000,
-   "new_12m": 319032,
-   "volume_12m": 233
+   "existing_12m": 238500,
+   "new_12m": 313065,
+   "volume_12m": 237
   },
   "E45": {
    "name": "Nenagh",
-   "median_12m": 300000,
-   "median_12m_prev": 297500,
-   "existing_12m": 283500,
-   "new_12m": 333175,
-   "volume_12m": 182
+   "median_12m": 295000,
+   "median_12m_prev": 300000,
+   "existing_12m": 275000,
+   "new_12m": 339999,
+   "volume_12m": 180
   },
   "E53": {
    "name": "Roscrea",
-   "median_12m": 225000,
+   "median_12m": 230000,
    "median_12m_prev": 200000,
-   "existing_12m": 225000,
+   "existing_12m": 230000,
    "new_12m": 233743,
-   "volume_12m": 82
+   "volume_12m": 77
   },
   "E91": {
    "name": "Clonmel",
    "median_12m": 287000,
    "median_12m_prev": 275000,
    "existing_12m": 280000,
-   "new_12m": 344979,
-   "volume_12m": 279
+   "new_12m": 344989,
+   "volume_12m": 277
   },
   "F12": {
    "name": "Claremorris",
-   "median_12m": 225000,
-   "median_12m_prev": 207000,
-   "existing_12m": 220000,
-   "new_12m": 371940,
-   "volume_12m": 227
+   "median_12m": 226500,
+   "median_12m_prev": 205000,
+   "existing_12m": 225000,
+   "new_12m": 347719,
+   "volume_12m": 229
   },
   "F23": {
    "name": "Castlebar",
-   "median_12m": 295000,
-   "median_12m_prev": 268000,
-   "existing_12m": 270500,
-   "new_12m": 405000,
-   "volume_12m": 216
+   "median_12m": 298000,
+   "median_12m_prev": 264500,
+   "existing_12m": 275500,
+   "new_12m": 420000,
+   "volume_12m": 227
   },
   "F26": {
    "name": "Ballina",
-   "median_12m": 230000,
-   "median_12m_prev": 190500,
-   "existing_12m": 220000,
-   "new_12m": 398030,
-   "volume_12m": 313
+   "median_12m": 237000,
+   "median_12m_prev": 195000,
+   "existing_12m": 225000,
+   "new_12m": 399015,
+   "volume_12m": 321
   },
   "F28": {
    "name": "Westport",
    "median_12m": 325000,
-   "median_12m_prev": 305000,
+   "median_12m_prev": 315000,
    "existing_12m": 305000,
-   "new_12m": 368875,
-   "volume_12m": 190
+   "new_12m": 366938,
+   "volume_12m": 193
   },
   "F31": {
    "name": "Ballinrobe",
    "median_12m": 215000,
-   "median_12m_prev": 220000,
-   "existing_12m": 215000,
-   "new_12m": 140000,
-   "volume_12m": 55
+   "median_12m_prev": 207500,
+   "existing_12m": 220000,
+   "new_12m": 139973,
+   "volume_12m": 47
   },
   "F35": {
    "name": "Ballyhaunis",
-   "median_12m": 181500,
-   "median_12m_prev": 166250,
-   "existing_12m": 182000,
-   "new_12m": 147550,
+   "median_12m": 182500,
+   "median_12m_prev": 170000,
+   "existing_12m": 182500,
+   "new_12m": null,
    "volume_12m": 64
   },
   "F42": {
    "name": "Roscommon",
-   "median_12m": 285000,
-   "median_12m_prev": 250000,
-   "existing_12m": 280000,
+   "median_12m": 284000,
+   "median_12m_prev": 260000,
+   "existing_12m": 279500,
    "new_12m": 357794,
-   "volume_12m": 143
+   "volume_12m": 134
   },
   "F45": {
    "name": "Castlerea",
-   "median_12m": 168500,
-   "median_12m_prev": 148500,
-   "existing_12m": 168000,
+   "median_12m": 170000,
+   "median_12m_prev": 149500,
+   "existing_12m": 170000,
    "new_12m": 181600,
-   "volume_12m": 202
+   "volume_12m": 199
   },
   "F52": {
    "name": "Boyle",
-   "median_12m": 217500,
-   "median_12m_prev": 195000,
-   "existing_12m": 213500,
+   "median_12m": 220000,
+   "median_12m_prev": 180000,
+   "existing_12m": 220000,
    "new_12m": 385000,
-   "volume_12m": 104
+   "volume_12m": 97
   },
   "F56": {
    "name": "Ballymote",
-   "median_12m": 205000,
-   "median_12m_prev": 187000,
-   "existing_12m": 198750,
-   "new_12m": 300000,
+   "median_12m": 213000,
+   "median_12m_prev": 186500,
+   "existing_12m": 201000,
+   "new_12m": 295000,
    "volume_12m": 89
   },
   "F91": {
    "name": "Sligo",
-   "median_12m": 290000,
-   "median_12m_prev": 260000,
-   "existing_12m": 255000,
-   "new_12m": 383238,
-   "volume_12m": 661
+   "median_12m": 286000,
+   "median_12m_prev": 270000,
+   "existing_12m": 250000,
+   "new_12m": 385000,
+   "volume_12m": 639
   },
   "F92": {
    "name": "Letterkenny",
-   "median_12m": 250000,
-   "median_12m_prev": 205750,
-   "existing_12m": 215500,
-   "new_12m": 379522,
-   "volume_12m": 456
+   "median_12m": 255000,
+   "median_12m_prev": 206500,
+   "existing_12m": 221500,
+   "new_12m": 381075,
+   "volume_12m": 451
   },
   "F93": {
    "name": "Lifford",
-   "median_12m": 190000,
+   "median_12m": 199000,
    "median_12m_prev": 170000,
-   "existing_12m": 184000,
+   "existing_12m": 190000,
    "new_12m": 320000,
-   "volume_12m": 340
+   "volume_12m": 344
   },
   "F94": {
    "name": "Donegal",
-   "median_12m": 220000,
-   "median_12m_prev": 195000,
-   "existing_12m": 211250,
-   "new_12m": 364999,
-   "volume_12m": 293
+   "median_12m": 219000,
+   "median_12m_prev": 200000,
+   "existing_12m": 200000,
+   "new_12m": 379162,
+   "volume_12m": 288
   },
   "H12": {
    "name": "Cavan",
-   "median_12m": 267500,
-   "median_12m_prev": 241500,
-   "existing_12m": 250000,
-   "new_12m": 370000,
-   "volume_12m": 250
+   "median_12m": 270000,
+   "median_12m_prev": 245000,
+   "existing_12m": 252000,
+   "new_12m": 360000,
+   "volume_12m": 233
   },
   "H14": {
    "name": "Belturbet",
    "median_12m": 205000,
    "median_12m_prev": 200000,
-   "existing_12m": 200000,
+   "existing_12m": 202500,
    "new_12m": 340000,
-   "volume_12m": 77
+   "volume_12m": 75
   },
   "H16": {
    "name": "Cootehill",
-   "median_12m": 222500,
-   "median_12m_prev": 175000,
-   "existing_12m": 210000,
+   "median_12m": 208000,
+   "median_12m_prev": 177500,
+   "existing_12m": 206000,
    "new_12m": 276940,
-   "volume_12m": 30
+   "volume_12m": 32
   },
   "H18": {
    "name": "Monaghan",
-   "median_12m": 247000,
-   "median_12m_prev": 255500,
-   "existing_12m": 220000,
-   "new_12m": 314153,
-   "volume_12m": 135
+   "median_12m": 255000,
+   "median_12m_prev": 260000,
+   "existing_12m": 225500,
+   "new_12m": 319950,
+   "volume_12m": 141
   },
   "H23": {
    "name": "Clones",
-   "median_12m": 173000,
+   "median_12m": 165000,
    "median_12m_prev": 185000,
-   "existing_12m": 173000,
+   "existing_12m": 165000,
    "new_12m": null,
-   "volume_12m": 26
+   "volume_12m": 22
   },
   "H53": {
    "name": "Ballinasloe",
-   "median_12m": 248000,
-   "median_12m_prev": 227500,
-   "existing_12m": 225000,
-   "new_12m": 457459,
-   "volume_12m": 227
+   "median_12m": 270000,
+   "median_12m_prev": 200000,
+   "existing_12m": 255000,
+   "new_12m": 444920,
+   "volume_12m": 193
   },
   "H54": {
    "name": "Tuam",
-   "median_12m": 302000,
-   "median_12m_prev": 265000,
-   "existing_12m": 300000,
-   "new_12m": 465350,
-   "volume_12m": 185
+   "median_12m": 308000,
+   "median_12m_prev": 265500,
+   "existing_12m": 303500,
+   "new_12m": 445488,
+   "volume_12m": 180
   },
   "H62": {
    "name": "Loughrea",
-   "median_12m": 340000,
-   "median_12m_prev": 333000,
-   "existing_12m": 330000,
+   "median_12m": 350000,
+   "median_12m_prev": 327000,
+   "existing_12m": 340000,
    "new_12m": 495000,
-   "volume_12m": 101
+   "volume_12m": 99
   },
   "H65": {
    "name": "Athenry",
-   "median_12m": 400000,
-   "median_12m_prev": 387500,
-   "existing_12m": 390000,
+   "median_12m": 425000,
+   "median_12m_prev": 390000,
+   "existing_12m": 403500,
    "new_12m": 440000,
-   "volume_12m": 93
+   "volume_12m": 90
   },
   "H71": {
    "name": "Clifden",
@@ -1311,399 +1311,399 @@
    "median_12m_prev": 285000,
    "existing_12m": 300000,
    "new_12m": null,
-   "volume_12m": 35
+   "volume_12m": 37
   },
   "H91": {
    "name": "Galway",
-   "median_12m": 430000,
-   "median_12m_prev": 395000,
-   "existing_12m": 402750,
-   "new_12m": 460921,
-   "volume_12m": 1537
+   "median_12m": 432945,
+   "median_12m_prev": 400000,
+   "existing_12m": 406000,
+   "new_12m": 462174,
+   "volume_12m": 1512
   },
   "K32": {
    "name": "Balbriggan",
-   "median_12m": 360000,
+   "median_12m": 368875,
    "median_12m_prev": 385000,
-   "existing_12m": 338500,
-   "new_12m": 474998,
-   "volume_12m": 273
+   "existing_12m": 339000,
+   "new_12m": 475000,
+   "volume_12m": 285
   },
   "K34": {
    "name": "Skerries",
-   "median_12m": 573000,
-   "median_12m_prev": 540000,
-   "existing_12m": 575000,
+   "median_12m": 578000,
+   "median_12m_prev": 569999,
+   "existing_12m": 579000,
    "new_12m": 495000,
-   "volume_12m": 112
+   "volume_12m": 111
   },
   "K36": {
    "name": "Malahide",
    "median_12m": 500000,
-   "median_12m_prev": 550000,
+   "median_12m_prev": 537000,
    "existing_12m": 635000,
    "new_12m": 499500,
-   "volume_12m": 695
+   "volume_12m": 738
   },
   "K45": {
    "name": "Lusk",
-   "median_12m": 495000,
-   "median_12m_prev": 475000,
-   "existing_12m": 422500,
-   "new_12m": 499950,
-   "volume_12m": 235
+   "median_12m": 499950,
+   "median_12m_prev": 478500,
+   "existing_12m": 422000,
+   "new_12m": 499999,
+   "volume_12m": 212
   },
   "K56": {
    "name": "Rush",
-   "median_12m": 484986,
-   "median_12m_prev": 445000,
+   "median_12m": 485000,
+   "median_12m_prev": 455000,
    "existing_12m": 445000,
-   "new_12m": 485000,
-   "volume_12m": 168
+   "new_12m": 495201,
+   "volume_12m": 156
   },
   "K67": {
    "name": "Swords",
-   "median_12m": 495000,
-   "median_12m_prev": 430000,
-   "existing_12m": 422750,
+   "median_12m": 499999,
+   "median_12m_prev": 427250,
+   "existing_12m": 430000,
    "new_12m": 500000,
-   "volume_12m": 776
+   "volume_12m": 822
   },
   "K78": {
    "name": "Lucan",
-   "median_12m": 499999,
-   "median_12m_prev": 480000,
-   "existing_12m": 470000,
+   "median_12m": 500000,
+   "median_12m_prev": 486000,
+   "existing_12m": 475000,
    "new_12m": 500000,
-   "volume_12m": 1016
+   "volume_12m": 1032
   },
   "N37": {
    "name": "Athlone",
    "median_12m": 325000,
-   "median_12m_prev": 303000,
-   "existing_12m": 276000,
+   "median_12m_prev": 310000,
+   "existing_12m": 275000,
    "new_12m": 399000,
-   "volume_12m": 487
+   "volume_12m": 510
   },
   "N39": {
    "name": "Longford",
-   "median_12m": 200000,
+   "median_12m": 207000,
    "median_12m_prev": 200000,
-   "existing_12m": 200000,
-   "new_12m": 175585,
-   "volume_12m": 337
+   "existing_12m": 208500,
+   "new_12m": 190000,
+   "volume_12m": 353
   },
   "N41": {
    "name": "Carrick-on-Shannon",
-   "median_12m": 232000,
-   "median_12m_prev": 201000,
-   "existing_12m": 225000,
+   "median_12m": 243000,
+   "median_12m_prev": 205000,
+   "existing_12m": 230000,
    "new_12m": 415000,
-   "volume_12m": 270
+   "volume_12m": 265
   },
   "N91": {
    "name": "Mullingar",
-   "median_12m": 348000,
-   "median_12m_prev": 320000,
-   "existing_12m": 315000,
+   "median_12m": 350000,
+   "median_12m_prev": 324000,
+   "existing_12m": 319000,
    "new_12m": 390000,
-   "volume_12m": 603
+   "volume_12m": 601
   },
   "P12": {
    "name": "Macroom",
-   "median_12m": 365000,
-   "median_12m_prev": 348999,
-   "existing_12m": 305000,
-   "new_12m": 399000,
-   "volume_12m": 145
+   "median_12m": 385000,
+   "median_12m_prev": 346875,
+   "existing_12m": 300000,
+   "new_12m": 399250,
+   "volume_12m": 140
   },
   "P14": {
    "name": "Crookstown",
-   "median_12m": 435000,
+   "median_12m": 444999,
    "median_12m_prev": 412500,
-   "existing_12m": 325000,
-   "new_12m": 444999,
-   "volume_12m": 43
+   "existing_12m": 332500,
+   "new_12m": 445000,
+   "volume_12m": 41
   },
   "P17": {
    "name": "Kinsale",
    "median_12m": 490000,
-   "median_12m_prev": 485000,
-   "existing_12m": 500000,
+   "median_12m_prev": 490000,
+   "existing_12m": 507500,
    "new_12m": 485000,
-   "volume_12m": 163
+   "volume_12m": 160
   },
   "P24": {
    "name": "Cobh",
    "median_12m": 340000,
-   "median_12m_prev": 315000,
-   "existing_12m": 337500,
-   "new_12m": 449000,
-   "volume_12m": 126
+   "median_12m_prev": 310000,
+   "existing_12m": 338750,
+   "new_12m": 449500,
+   "volume_12m": 122
   },
   "P25": {
    "name": "Midleton",
-   "median_12m": 425000,
-   "median_12m_prev": 380001,
-   "existing_12m": 342500,
+   "median_12m": 424999,
+   "median_12m_prev": 390000,
+   "existing_12m": 340000,
    "new_12m": 449999,
-   "volume_12m": 576
+   "volume_12m": 602
   },
   "P31": {
    "name": "Ballincollig",
-   "median_12m": 475000,
-   "median_12m_prev": 424944,
-   "existing_12m": 406000,
-   "new_12m": 493950,
-   "volume_12m": 280
+   "median_12m": 465475,
+   "median_12m_prev": 425000,
+   "existing_12m": 410000,
+   "new_12m": 490000,
+   "volume_12m": 270
   },
   "P32": {
    "name": "Rylane",
-   "median_12m": 416000,
-   "median_12m_prev": 287000,
-   "existing_12m": 416000,
+   "median_12m": 412000,
+   "median_12m_prev": 330000,
+   "existing_12m": 412000,
    "new_12m": null,
-   "volume_12m": 18
+   "volume_12m": 17
   },
   "P36": {
    "name": "Youghal",
    "median_12m": 295000,
-   "median_12m_prev": 270000,
-   "existing_12m": 285000,
+   "median_12m_prev": 272000,
+   "existing_12m": 282500,
    "new_12m": 376650,
-   "volume_12m": 162
+   "volume_12m": 154
   },
   "P43": {
    "name": "Carrigaline",
-   "median_12m": 428500,
+   "median_12m": 440000,
    "median_12m_prev": 420000,
    "existing_12m": 420000,
-   "new_12m": 456250,
+   "new_12m": 460000,
    "volume_12m": 282
   },
   "P47": {
    "name": "Dunmanway",
    "median_12m": 292000,
-   "median_12m_prev": 262500,
+   "median_12m_prev": 265000,
    "existing_12m": 290000,
    "new_12m": 531250,
-   "volume_12m": 75
+   "volume_12m": 67
   },
   "P51": {
    "name": "Mallow",
-   "median_12m": 276500,
-   "median_12m_prev": 255000,
-   "existing_12m": 263500,
-   "new_12m": 425000,
-   "volume_12m": 474
+   "median_12m": 280000,
+   "median_12m_prev": 260000,
+   "existing_12m": 260500,
+   "new_12m": 403776,
+   "volume_12m": 463
   },
   "P56": {
    "name": "Charleville",
    "median_12m": 250000,
-   "median_12m_prev": 195000,
-   "existing_12m": 250000,
-   "new_12m": 350000,
-   "volume_12m": 81
+   "median_12m_prev": 210000,
+   "existing_12m": 252500,
+   "new_12m": 158900,
+   "volume_12m": 73
   },
   "P61": {
    "name": "Fermoy",
-   "median_12m": 385000,
+   "median_12m": 387500,
    "median_12m_prev": 350000,
-   "existing_12m": 275000,
-   "new_12m": 425879,
-   "volume_12m": 201
+   "existing_12m": 277000,
+   "new_12m": 428389,
+   "volume_12m": 186
   },
   "P67": {
    "name": "Mitchelstown",
    "median_12m": 293000,
-   "median_12m_prev": 253000,
+   "median_12m_prev": 262500,
    "existing_12m": 293000,
    "new_12m": null,
-   "volume_12m": 43
+   "volume_12m": 45
   },
   "P72": {
    "name": "Bandon",
    "median_12m": 381000,
    "median_12m_prev": 360000,
-   "existing_12m": 330000,
-   "new_12m": 439050,
-   "volume_12m": 193
+   "existing_12m": 330500,
+   "new_12m": 440000,
+   "volume_12m": 195
   },
   "P75": {
    "name": "Bantry",
-   "median_12m": 279000,
-   "median_12m_prev": 272500,
-   "existing_12m": 269335,
-   "new_12m": 320000,
-   "volume_12m": 140
+   "median_12m": 275000,
+   "median_12m_prev": 285000,
+   "existing_12m": 263750,
+   "new_12m": 325000,
+   "volume_12m": 134
   },
   "P81": {
    "name": "Skibbereen",
-   "median_12m": 332500,
-   "median_12m_prev": 359250,
-   "existing_12m": 328000,
+   "median_12m": 337500,
+   "median_12m_prev": 355000,
+   "existing_12m": 330000,
    "new_12m": 383000,
-   "volume_12m": 120
+   "volume_12m": 116
   },
   "P85": {
    "name": "Clonakilty",
-   "median_12m": 432500,
-   "median_12m_prev": 365000,
-   "existing_12m": 397500,
-   "new_12m": 475000,
-   "volume_12m": 93
+   "median_12m": 440000,
+   "median_12m_prev": 375000,
+   "existing_12m": 400000,
+   "new_12m": 482944,
+   "volume_12m": 85
   },
   "R14": {
    "name": "Athy",
-   "median_12m": 370000,
-   "median_12m_prev": 288000,
-   "existing_12m": 285000,
-   "new_12m": 395000,
-   "volume_12m": 399
+   "median_12m": 375000,
+   "median_12m_prev": 300000,
+   "existing_12m": 285500,
+   "new_12m": 399000,
+   "volume_12m": 405
   },
   "R21": {
    "name": "Mhuine Bheag",
    "median_12m": 270000,
-   "median_12m_prev": 245000,
+   "median_12m_prev": 255000,
    "existing_12m": 270000,
    "new_12m": null,
-   "volume_12m": 35
+   "volume_12m": 33
   },
   "R32": {
    "name": "Portlaoise",
-   "median_12m": 360000,
-   "median_12m_prev": 300000,
-   "existing_12m": 281000,
-   "new_12m": 394998,
-   "volume_12m": 963
+   "median_12m": 350000,
+   "median_12m_prev": 310000,
+   "existing_12m": 280000,
+   "new_12m": 392499,
+   "volume_12m": 933
   },
   "R35": {
    "name": "Tullamore",
-   "median_12m": 315500,
-   "median_12m_prev": 278500,
-   "existing_12m": 293500,
-   "new_12m": 394999,
-   "volume_12m": 328
+   "median_12m": 315000,
+   "median_12m_prev": 280000,
+   "existing_12m": 290000,
+   "new_12m": 400000,
+   "volume_12m": 350
   },
   "R42": {
    "name": "Birr",
    "median_12m": 260000,
-   "median_12m_prev": 222000,
-   "existing_12m": 240000,
+   "median_12m_prev": 235500,
+   "existing_12m": 242500,
    "new_12m": 330000,
-   "volume_12m": 141
+   "volume_12m": 142
   },
   "R45": {
    "name": "Edenderry",
-   "median_12m": 289500,
-   "median_12m_prev": 307000,
-   "existing_12m": 275000,
+   "median_12m": 290000,
+   "median_12m_prev": 305000,
+   "existing_12m": 280000,
    "new_12m": 349000,
-   "volume_12m": 116
+   "volume_12m": 107
   },
   "R51": {
    "name": "Kildare",
-   "median_12m": 464999,
+   "median_12m": 469999,
    "median_12m_prev": 415000,
-   "existing_12m": 370000,
-   "new_12m": 475850,
-   "volume_12m": 371
+   "existing_12m": 363500,
+   "new_12m": 480000,
+   "volume_12m": 347
   },
   "R56": {
    "name": "Curragh",
    "median_12m": 445000,
-   "median_12m_prev": 425000,
-   "existing_12m": 410000,
-   "new_12m": 457500,
-   "volume_12m": 113
+   "median_12m_prev": 428079,
+   "existing_12m": 412500,
+   "new_12m": 460000,
+   "volume_12m": 107
   },
   "R93": {
    "name": "Carlow",
-   "median_12m": 316500,
-   "median_12m_prev": 285000,
-   "existing_12m": 290500,
-   "new_12m": 370000,
-   "volume_12m": 460
+   "median_12m": 315000,
+   "median_12m_prev": 290000,
+   "existing_12m": 290000,
+   "new_12m": 374999,
+   "volume_12m": 440
   },
   "R95": {
    "name": "Kilkenny",
-   "median_12m": 360000,
-   "median_12m_prev": 348530,
-   "existing_12m": 320000,
-   "new_12m": 397000,
-   "volume_12m": 710
+   "median_12m": 362500,
+   "median_12m_prev": 350000,
+   "existing_12m": 323500,
+   "new_12m": 395000,
+   "volume_12m": 708
   },
   "T12": {
    "name": "Cork Southside",
-   "median_12m": 425000,
+   "median_12m": 427750,
    "median_12m_prev": 425000,
-   "existing_12m": 410000,
-   "new_12m": 460000,
-   "volume_12m": 1377
+   "existing_12m": 412500,
+   "new_12m": 469950,
+   "volume_12m": 1364
   },
   "T23": {
    "name": "Cork Northside",
    "median_12m": 380000,
-   "median_12m_prev": 345000,
-   "existing_12m": 312900,
-   "new_12m": 444999,
-   "volume_12m": 709
+   "median_12m_prev": 350000,
+   "existing_12m": 315000,
+   "new_12m": 445000,
+   "volume_12m": 688
   },
   "T34": {
    "name": "Carrignavar",
    "median_12m": 425000,
-   "median_12m_prev": 424999,
+   "median_12m_prev": 437000,
    "existing_12m": 392500,
    "new_12m": 425000,
-   "volume_12m": 30
+   "volume_12m": 34
   },
   "T45": {
    "name": "Glanmire",
    "median_12m": 400000,
-   "median_12m_prev": 380950,
+   "median_12m_prev": 385000,
    "existing_12m": 406000,
    "new_12m": 400000,
-   "volume_12m": 238
+   "volume_12m": 255
   },
   "T56": {
    "name": "Watergrasshill",
-   "median_12m": 417254,
-   "median_12m_prev": 395000,
-   "existing_12m": 410000,
+   "median_12m": 417127,
+   "median_12m_prev": 406000,
+   "existing_12m": 405000,
    "new_12m": 425000,
-   "volume_12m": 91
+   "volume_12m": 94
   },
   "V14": {
    "name": "Shannon",
-   "median_12m": 330000,
-   "median_12m_prev": 245000,
-   "existing_12m": 265000,
-   "new_12m": 335000,
-   "volume_12m": 101
+   "median_12m": 320000,
+   "median_12m_prev": 251000,
+   "existing_12m": 263500,
+   "new_12m": 350001,
+   "volume_12m": 103
   },
   "V15": {
    "name": "Kilrush",
-   "median_12m": 250000,
-   "median_12m_prev": 212500,
-   "existing_12m": 250000,
-   "new_12m": 215650,
-   "volume_12m": 131
+   "median_12m": 236675,
+   "median_12m_prev": 220000,
+   "existing_12m": 240000,
+   "new_12m": 212813,
+   "volume_12m": 130
   },
   "V23": {
    "name": "Caherciveen",
-   "median_12m": 302000,
-   "median_12m_prev": 300000,
-   "existing_12m": 302000,
+   "median_12m": 290000,
+   "median_12m_prev": 292500,
+   "existing_12m": 290000,
    "new_12m": null,
-   "volume_12m": 75
+   "volume_12m": 78
   },
   "V31": {
    "name": "Listowel",
-   "median_12m": 266000,
-   "median_12m_prev": 247350,
-   "existing_12m": 266000,
-   "new_12m": 198219,
-   "volume_12m": 122
+   "median_12m": 268000,
+   "median_12m_prev": 245000,
+   "existing_12m": 266500,
+   "new_12m": 348768,
+   "volume_12m": 117
   },
   "V35": {
    "name": "Kilmallock",
@@ -1711,143 +1711,143 @@
    "median_12m_prev": 320000,
    "existing_12m": 235000,
    "new_12m": 320000,
-   "volume_12m": 145
+   "volume_12m": 139
   },
   "V42": {
    "name": "Newcastle West",
-   "median_12m": 259500,
-   "median_12m_prev": 250000,
-   "existing_12m": 250000,
-   "new_12m": 317000,
-   "volume_12m": 112
+   "median_12m": 262500,
+   "median_12m_prev": 247500,
+   "existing_12m": 255000,
+   "new_12m": 316999,
+   "volume_12m": 111
   },
   "V92": {
    "name": "Tralee",
-   "median_12m": 290000,
-   "median_12m_prev": 263000,
+   "median_12m": 289500,
+   "median_12m_prev": 270000,
    "existing_12m": 275000,
    "new_12m": 460000,
-   "volume_12m": 393
+   "volume_12m": 406
   },
   "V93": {
    "name": "Killarney",
    "median_12m": 359999,
-   "median_12m_prev": 325000,
-   "existing_12m": 330000,
-   "new_12m": 425000,
-   "volume_12m": 350
+   "median_12m_prev": 326000,
+   "existing_12m": 331500,
+   "new_12m": 445000,
+   "volume_12m": 357
   },
   "V94": {
    "name": "Limerick",
-   "median_12m": 350000,
-   "median_12m_prev": 346000,
-   "existing_12m": 317500,
+   "median_12m": 352000,
+   "median_12m_prev": 350000,
+   "existing_12m": 320000,
    "new_12m": 460000,
-   "volume_12m": 1496
+   "volume_12m": 1473
   },
   "V95": {
    "name": "Ennis",
-   "median_12m": 340022,
+   "median_12m": 347250,
    "median_12m_prev": 310000,
-   "existing_12m": 312500,
-   "new_12m": 400000,
-   "volume_12m": 644
+   "existing_12m": 318000,
+   "new_12m": 397326,
+   "volume_12m": 640
   },
   "W12": {
    "name": "Newbridge",
    "median_12m": 450000,
    "median_12m_prev": 440000,
-   "existing_12m": 398000,
-   "new_12m": 460000,
-   "volume_12m": 466
+   "existing_12m": 400000,
+   "new_12m": 464999,
+   "volume_12m": 488
   },
   "W23": {
    "name": "Celbridge",
-   "median_12m": 500000,
-   "median_12m_prev": 470000,
+   "median_12m": 499999,
+   "median_12m_prev": 480000,
    "existing_12m": 485000,
    "new_12m": 500000,
-   "volume_12m": 946
+   "volume_12m": 923
   },
   "W34": {
    "name": "Monasterevin",
    "median_12m": 425000,
-   "median_12m_prev": 386000,
-   "existing_12m": 320000,
+   "median_12m_prev": 390000,
+   "existing_12m": 303000,
    "new_12m": 444999,
    "volume_12m": 109
   },
   "W91": {
    "name": "Naas",
-   "median_12m": 447250,
-   "median_12m_prev": 435000,
-   "existing_12m": 437000,
-   "new_12m": 475000,
-   "volume_12m": 1094
+   "median_12m": 450000,
+   "median_12m_prev": 437445,
+   "existing_12m": 440000,
+   "new_12m": 484992,
+   "volume_12m": 1112
   },
   "X35": {
    "name": "Dungarvan",
    "median_12m": 337655,
    "median_12m_prev": 313250,
-   "existing_12m": 330000,
-   "new_12m": 591450,
-   "volume_12m": 143
+   "existing_12m": 332000,
+   "new_12m": 570000,
+   "volume_12m": 147
   },
   "X42": {
    "name": "Kilmacthomas",
-   "median_12m": 349265,
-   "median_12m_prev": 255000,
-   "existing_12m": 259000,
+   "median_12m": 348530,
+   "median_12m_prev": 253500,
+   "existing_12m": 250000,
    "new_12m": 427072,
-   "volume_12m": 50
+   "volume_12m": 51
   },
   "X91": {
    "name": "Waterford",
-   "median_12m": 330000,
-   "median_12m_prev": 300000,
-   "existing_12m": 265000,
+   "median_12m": 335000,
+   "median_12m_prev": 304000,
+   "existing_12m": 270000,
    "new_12m": 385000,
-   "volume_12m": 1179
+   "volume_12m": 1163
   },
   "Y14": {
    "name": "Arklow",
-   "median_12m": 332500,
-   "median_12m_prev": 280000,
-   "existing_12m": 315000,
+   "median_12m": 335000,
+   "median_12m_prev": 294500,
+   "existing_12m": 310000,
    "new_12m": 395000,
-   "volume_12m": 210
+   "volume_12m": 204
   },
   "Y21": {
    "name": "Enniscorthy",
-   "median_12m": 314953,
-   "median_12m_prev": 286000,
+   "median_12m": 315000,
+   "median_12m_prev": 287500,
    "existing_12m": 285000,
-   "new_12m": 322500,
-   "volume_12m": 455
+   "new_12m": 325000,
+   "volume_12m": 441
   },
   "Y25": {
    "name": "Gorey",
-   "median_12m": 359000,
+   "median_12m": 365000,
    "median_12m_prev": 350000,
-   "existing_12m": 317750,
-   "new_12m": 391341,
-   "volume_12m": 516
+   "existing_12m": 320000,
+   "new_12m": 393505,
+   "volume_12m": 520
   },
   "Y34": {
    "name": "New Ross",
    "median_12m": 230000,
-   "median_12m_prev": 217000,
+   "median_12m_prev": 220000,
    "existing_12m": 230000,
    "new_12m": 479999,
-   "volume_12m": 169
+   "volume_12m": 180
   },
   "Y35": {
    "name": "Wexford",
-   "median_12m": 320766,
+   "median_12m": 325000,
    "median_12m_prev": 305000,
-   "existing_12m": 280000,
-   "new_12m": 390000,
-   "volume_12m": 690
+   "existing_12m": 286000,
+   "new_12m": 389000,
+   "volume_12m": 686
   }
  },
  "counties": {

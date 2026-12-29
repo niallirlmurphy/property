@@ -1,11 +1,11 @@
 {
   "slug": "millers-court-old-quarter",
   "stats": {
-    "count": 101,
-    "median": 355000,
-    "avg": 368284,
+    "count": 102,
+    "median": 357500,
+    "avg": 371536,
     "min": 114537,
-    "max": 640000,
+    "max": 700000,
     "firstYear": 2012,
     "lastYear": 2026
   },
@@ -116,14 +116,22 @@
     },
     {
       "year": 2026,
-      "count": 2,
-      "median_price": 374500,
-      "avg_price": 374500,
+      "count": 3,
+      "median_price": 399000,
+      "avg_price": 483000,
       "min_price": 350000,
-      "max_price": 399000
+      "max_price": 700000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-18",
+      "address": "65 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
+      "price": 700000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "P31F858"
+    },
     {
       "date": "2026-10-28",
       "address": "13 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
@@ -161,7 +169,7 @@
       "address": "74  MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 498000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31HF21"
     },
     {
@@ -169,7 +177,7 @@
       "address": "9 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31RD78"
     },
     {
@@ -177,7 +185,7 @@
       "address": "49 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 517000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31YF80"
     },
     {
@@ -185,7 +193,7 @@
       "address": "46 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31FT66"
     },
     {
@@ -193,7 +201,7 @@
       "address": "52 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31K236"
     },
     {
@@ -201,7 +209,7 @@
       "address": "109 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 640000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31YR23"
     },
     {
@@ -209,7 +217,7 @@
       "address": "40 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31KW64"
     },
     {
@@ -217,7 +225,7 @@
       "address": "76 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 428000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31VK54"
     },
     {
@@ -225,7 +233,7 @@
       "address": "37 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31HE67"
     },
     {
@@ -233,7 +241,7 @@
       "address": "29 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31H087"
     },
     {
@@ -241,7 +249,7 @@
       "address": "24 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 463000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31RX81"
     },
     {
@@ -249,7 +257,7 @@
       "address": "106  MILLERS  COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 640000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31WY18"
     },
     {
@@ -257,7 +265,7 @@
       "address": "82  MILLERS  COURT, OLD  QUARTER, BALLINCOLLIG",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +273,7 @@
       "address": "70 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +281,7 @@
       "address": "71  MILLERS  COURT, OLD  QUARTER, BALLINCOLLIG",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +289,7 @@
       "address": "27 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +297,7 @@
       "address": "7 MILLERS COURT, OLD QUARTER, BALLINCOLLG",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +313,7 @@
       "address": "60 Millers Court, Old Quarter, Ballincollig",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +321,7 @@
       "address": "9  MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31RD78"
     },
     {
@@ -321,7 +329,7 @@
       "address": "61 Millers Court, Old Quarter, Ballincollig",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +337,7 @@
       "address": "59 Millers Court, Old Quarter, Ballincollig",
       "price": 358487,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +345,7 @@
       "address": "55  Millers Court, Old Quarter, Ballincollig",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +353,7 @@
       "address": "32 Millers Court, Old Quarter, Balllincollig",
       "price": 303964,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +361,7 @@
       "address": "22 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +369,7 @@
       "address": "46 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31FT66"
     },
     {
@@ -369,7 +377,7 @@
       "address": "47 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 376000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +385,7 @@
       "address": "57 Millers Court, Old Quarter, Ballincollig",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +393,7 @@
       "address": "56 Millers Court, Old Quarter, Ballincollig",
       "price": 303965,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +401,7 @@
       "address": "108 Millers Court, Old Quarter, Ballincollig",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +409,7 @@
       "address": "107 Millers Court, Old Quarter, Ballincollig",
       "price": 409692,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +425,7 @@
       "address": "63 Millers Court, Old Quarter, Ballincollig",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +433,7 @@
       "address": "64  Millers Court, Old Quarter, Ballincollig",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +441,7 @@
       "address": "65 Millers Court, Old Quarter, Ballincollig",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +449,7 @@
       "address": "109 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31YR23"
     },
     {
@@ -449,7 +457,7 @@
       "address": "110 Millers Court, Old Quarter, Ballincollig",
       "price": 546256,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +465,7 @@
       "address": "10 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "66 Millers Court, Old Quarter, Ballincollig",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +481,7 @@
       "address": "67 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +489,7 @@
       "address": "70 Millers Court, Old Quarter, Ballincollig",
       "price": 339207,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +497,7 @@
       "address": "68 Millers Court, Old Quarter, Ballincollig",
       "price": 295154,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "69 MILLERS COURT, OLD QUARTER, BALLINCOLLIG",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +513,7 @@
       "address": "71 Millers Court, Old Quarter, Ballincollig",
       "price": 339048,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,17 +521,9 @@
       "address": "106 Millers Court, Old Quarter, Ballincollig",
       "price": 427313,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31WY18"
-    },
-    {
-      "date": "2018-02-26",
-      "address": "105 Millers Court, Old Quarter, Ballincollig",
-      "price": 391849,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 101
+  "totalTransactions": 102
 }

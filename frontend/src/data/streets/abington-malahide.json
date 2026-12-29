@@ -161,7 +161,7 @@
       "address": "45 ABINGTON, MALAHIDE, DUBLIN",
       "price": 2175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36AW89"
     },
     {
@@ -169,7 +169,7 @@
       "address": "15 ABINGTON, MALAHIDE, DUBLIN",
       "price": 1600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36DW93"
     },
     {
@@ -177,7 +177,7 @@
       "address": "48 ABINGTON, MALAHIDE, DUBLIN",
       "price": 1985000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36E335"
     },
     {
@@ -185,7 +185,7 @@
       "address": "13 ABINGTON, MALAHIDE, CO. DUBLIN",
       "price": 1575000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36X611"
     },
     {
@@ -193,7 +193,7 @@
       "address": "17 ABINGTON, MALAHIDE, DUBLIN",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K36PC59"
     },
     {
@@ -201,7 +201,7 @@
       "address": "11 ABINGTON, MALAHIDE, DUBLIN",
       "price": 1325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "49 ABINGTON, MALAHIDE, DUBLIN",
       "price": 2550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "42 ABINGTON, MALAHIDE, DUBLIN",
       "price": 2000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "27 ABINGTON, MALAHIDE, DUBLIN",
       "price": 1700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "50 ABINGTON, MALAHIDE, DUBLIN",
       "price": 2450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "34 Abington, Malahide",
       "price": 1655000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "20 Abington, Malahide",
       "price": 1431111,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "44 Abington, Malahide",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "50 Abington, Malahide",
       "price": 1800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "28  Abington, Malahide",
       "price": 1425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "45 Abington, Malahide",
       "price": 1363636,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

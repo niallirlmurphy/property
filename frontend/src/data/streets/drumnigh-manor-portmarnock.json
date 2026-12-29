@@ -105,7 +105,7 @@
       "address": "62 DRUMNIGH MANOR, PORTMARNOCK, DUBLIN",
       "price": 716000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13FDN4"
     },
     {
@@ -145,7 +145,7 @@
       "address": "239 Drumnigh Manor, Portmarnock, County Dublin",
       "price": 731278,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13YW7Y"
     },
     {
@@ -289,7 +289,7 @@
       "address": "229 Drumnigh Manor, Portmarnock",
       "price": 700500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "228 DRUMNIGH MANOR, PORTMARNOCK",
       "price": 709251,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "227 Drumnigh Manor, Portmarnock, County Dublin",
       "price": 700440,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "225 Drumnigh Manor, Portmarnock, Co. Dublin",
       "price": 700441,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "224 Drumnigh Manor, Portmarnock",
       "price": 700441,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "4 Drumnigh Manor, Portmarnock",
       "price": 669604,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "271 DRUMNIGH MANOR, PORTMARNOCK, CO. DUBLIN",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "277 Drumnigh Manor, Portmarnock",
       "price": 603524,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "217 Drumnigh Manor, Portmarnock",
       "price": 709251,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "276 Drumnigh Manor, Portmarnock, Co. Dublin",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "219 Drumnigh Manor, Portmarnock",
       "price": 722467,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "278 Drumnigh Manor, Portmarnock",
       "price": 634361,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13VYF4"
     },
     {
@@ -393,7 +393,7 @@
       "address": "37 DRUMNIGH MANOR, PORTMARNOCK, DUBLIN 13",
       "price": 610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D13YV3F"
     },
     {
@@ -401,7 +401,7 @@
       "address": "269 DRUMNIGH MANOR, PORTMARNOCK, CO. DUBLIN",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "270  Drumnigh Manor, Portmarnock",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "272 Drumnigh Manor, Portmarnock, Dublin",
       "price": 621145,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "273 Drumnigh Manor, Portmarnock, County Dublin",
       "price": 629956,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,15 +433,7 @@
       "address": "267 Drumnigh Manor, Portmarnock",
       "price": 625550,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-05-15",
-      "address": "263 Drumnigh Manor, Portmarnock",
-      "price": 594714,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +441,15 @@
       "address": "275 Drumnigh Manor, Portmarnock",
       "price": 599118,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-05-15",
+      "address": "263 Drumnigh Manor, Portmarnock",
+      "price": 594714,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "268 Drumnigh Manor, Portmarnock",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "248 Drumnigh Manor, Portmarnock, Co. Dublin",
       "price": 594714,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "249 Drumnigh Manor, Portmarnock",
       "price": 528634,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -129,7 +129,7 @@
       "address": "16A Pembroke Park, Ballsbridge, Dublin 4",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y684"
     },
     {
@@ -145,7 +145,7 @@
       "address": "25 Pembroke Park, Ballsbridge, Dublin 4",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

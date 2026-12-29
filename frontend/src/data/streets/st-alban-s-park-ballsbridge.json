@@ -121,7 +121,7 @@
       "address": "44 ST ALBANS PARK, BALLSBRIDGE, DUBLIN 4",
       "price": 1245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y2P8"
     },
     {
@@ -137,7 +137,7 @@
       "address": "47 ST ALBANS PARK, BALLSBRIDGE, DUBLIN 4",
       "price": 1310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "8 ST ALBANS PARK, BALLSBRIDGE, DUBLIN 4",
       "price": 1050000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X3R7"
     },
     {
@@ -153,7 +153,7 @@
       "address": "44 ST ALBANS PARK, BALLSBRIDGE, DUBLIN 4",
       "price": 965000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y2P8"
     },
     {
@@ -161,7 +161,7 @@
       "address": "62 St. Albans Park, Ballsbridge, Dublin 4",
       "price": 555000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

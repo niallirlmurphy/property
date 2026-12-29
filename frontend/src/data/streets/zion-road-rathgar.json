@@ -113,7 +113,7 @@
       "address": "12 ZION RD, RATHGAR, DUBLIN 6",
       "price": 1260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06K766"
     },
     {
@@ -121,7 +121,7 @@
       "address": "28 ZION RD, RATHGAR, DUBLIN 6",
       "price": 2900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06X2N0"
     },
     {
@@ -129,7 +129,7 @@
       "address": "19 ZION RD, RATHGAR, DUBLIN 6",
       "price": 2050000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "15 ZION RD, RATHGAR, DUBLIN 6",
       "price": 1145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "34 Zion Road, Rathgar",
       "price": 1605000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "11 Zion Road, Rathgar",
       "price": 730000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "10 ZION ROAD, RATHGAR, DUBLIN 6",
       "price": 700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

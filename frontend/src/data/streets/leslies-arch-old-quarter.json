@@ -137,7 +137,7 @@
       "address": "39 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31DX94"
     },
     {
@@ -201,7 +201,7 @@
       "address": "37 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 155500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31CY51"
     },
     {
@@ -222,19 +222,19 @@
     },
     {
       "date": "2023-11-28",
-      "address": "47 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
-      "price": 335000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "P31VX26"
-    },
-    {
-      "date": "2023-11-28",
       "address": "56 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 517000,
       "bedrooms": null,
       "propertyType": null,
       "eircode": "P31W329"
+    },
+    {
+      "date": "2023-11-28",
+      "address": "47 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
+      "price": 335000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "P31VX26"
     },
     {
       "date": "2023-10-24",
@@ -249,7 +249,7 @@
       "address": "45 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31CX76"
     },
     {
@@ -273,7 +273,7 @@
       "address": "19 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31NY39"
     },
     {
@@ -289,7 +289,7 @@
       "address": "37 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 287500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31CY51"
     },
     {
@@ -313,7 +313,7 @@
       "address": "24 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31HR04"
     },
     {
@@ -345,7 +345,7 @@
       "address": "48 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 300500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31XW53"
     },
     {
@@ -361,7 +361,7 @@
       "address": "43 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31TV70"
     },
     {
@@ -369,7 +369,7 @@
       "address": "13 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "P31D923"
     },
     {
@@ -417,7 +417,7 @@
       "address": "30 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 372500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "27 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "35 LESLIES ARCH, OLD QUARTER, BALLINCOLLIG",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

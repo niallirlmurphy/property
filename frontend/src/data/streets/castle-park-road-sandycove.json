@@ -89,7 +89,7 @@
       "address": "30 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1751000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96YW58"
     },
     {
@@ -105,7 +105,7 @@
       "address": "4 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "29 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "10 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "17 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "19 CASTLE PARK RD, SANDYCOVE, DUBLIN",
       "price": 1680000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

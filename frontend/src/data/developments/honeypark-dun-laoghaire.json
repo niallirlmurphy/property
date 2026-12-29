@@ -129,9 +129,15 @@
   "types": [
     {
       "type": "Apartment",
-      "count": 463,
+      "count": 464,
       "median": 410000,
-      "avg": 393296
+      "avg": 393202
+    },
+    {
+      "type": "House",
+      "count": 20,
+      "median": 310000,
+      "avg": 293575
     }
   ],
   "development": {
@@ -233,7 +239,7 @@
       "address": "14 ROCHDALE, HONEY PARK, KILL AVENUE",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -241,7 +247,7 @@
       "address": "6 ROCHDALE, HONEY PARK, KILL AVENUE   DUN LAOGHAIRE",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -249,7 +255,7 @@
       "address": "13 ROCHDALE, HONEY PARK, KILL AVENUE",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -257,7 +263,7 @@
       "address": "10 ROCHDALE, HONEY PARK, KILL AVENUE",
       "price": 462000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -265,7 +271,7 @@
       "address": "32 ROCHDALE, HONEYPARK, DUN LAOGHAIRE",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -273,7 +279,7 @@
       "address": "61 ROCHDALE, HONEY PARK, KILL AVENUE",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -281,7 +287,7 @@
       "address": "39 ROCHDALE, HONEY PARK, DUN LAOGHAIRE",
       "price": 130000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -297,7 +303,7 @@
       "address": "35 ROCHDALE, HONEY PARK, KILL AVENUE   DUN LAOGHAIRE",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
@@ -313,101 +319,13 @@
       "address": "6 ROCHDALE, HONEY PARK, KILL AVENUE   DUN LAOGHAIRE",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "newHome": false
     },
     {
       "date": "2018-11-21",
       "address": "Apartment 100  Charlotte Block, Honeypark, Dun Laoghaire",
       "price": 484582,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 96  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 59  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 60  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 259912,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 61  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 62  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 63  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 64  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 65  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 66  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 67  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
-      "bedrooms": null,
-      "propertyType": "apartment",
-      "newHome": true
-    },
-    {
-      "date": "2018-11-21",
-      "address": "Apartment 68  Charlotte Block, Honeypark, Dun Laoghaire",
-      "price": 361233,
       "bedrooms": null,
       "propertyType": "apartment",
       "newHome": true
@@ -598,7 +516,7 @@
     },
     {
       "date": "2018-11-21",
-      "address": "Apartment 92  Charlotte Block, Honeypark, Dun Laoghaire",
+      "address": "Apartment 96  Charlotte Block, Honeypark, Dun Laoghaire",
       "price": 361233,
       "bedrooms": null,
       "propertyType": "apartment",
@@ -606,7 +524,95 @@
     },
     {
       "date": "2018-11-21",
-      "address": "Apartment 93  Charlotte Block, Honeypark, Dun Laoghaire",
+      "address": "Apartment 99  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 484582,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 59  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 60  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 259912,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 61  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 62  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 63  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 64  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 65  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 66  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 67  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 68  Charlotte Block, Honeypark, Dun Laoghaire",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "newHome": true
+    },
+    {
+      "date": "2018-11-21",
+      "address": "Apartment 92  Charlotte Block, Honeypark, Dun Laoghaire",
       "price": 361233,
       "bedrooms": null,
       "propertyType": "apartment",

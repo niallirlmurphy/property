@@ -89,7 +89,7 @@
       "address": "16 RATHDOWN CRESCENT, TERENURE, DUBLIN",
       "price": 1325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "7 RATHDOWN CRESCENT, TERENURE, DUBLIN 6W",
       "price": 1420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "9 RATHDOWN CRESCENT, TERENURE, DUBLIN 6W",
       "price": 1865000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "2 RATHDOWN CRESCENT, TERENURE, DUBLIN 6W",
       "price": 1225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "16 Rathdown Crescent, Terenure",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

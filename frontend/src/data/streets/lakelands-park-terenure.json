@@ -97,7 +97,7 @@
       "address": "30 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 1895000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WTW84"
     },
     {
@@ -105,7 +105,7 @@
       "address": "18 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 1675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WRR52"
     },
     {
@@ -113,7 +113,7 @@
       "address": "24 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 125000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WXY44"
     },
     {
@@ -121,7 +121,7 @@
       "address": "1 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "4 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 1190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "30 LAKELANDS PARK, TERENURE, DUBLIN 6W",
       "price": 825000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WTW84"
     }
   ],

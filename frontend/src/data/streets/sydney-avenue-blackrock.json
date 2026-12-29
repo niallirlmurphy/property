@@ -129,7 +129,7 @@
       "address": "42 SYDNEY AVENUE, BLACKROCK, CO DUBLIN",
       "price": 1890000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94D8P6"
     },
     {
@@ -137,7 +137,7 @@
       "address": "20 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A94E2V4"
     },
     {
@@ -161,7 +161,7 @@
       "address": "24 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "30 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 2675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "24 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 1340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "12 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 2107500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "10 SYDNEY AVE, BLACKROCK, DUBLIN",
       "price": 2015000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "18 Sydney Avenue, Blackrock",
       "price": 800001,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "35 Sydney Avenue, Blackrock, Co.Dublin",
       "price": 878000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

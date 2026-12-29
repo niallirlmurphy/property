@@ -113,7 +113,7 @@
       "address": "66 LONGSTONE, BLESSINGTON ROAD, NAAS",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91HH6A"
     },
     {
@@ -121,7 +121,7 @@
       "address": "92 LONGSTONE, BLESSINGTON ROAD, NAAS",
       "price": 540000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91XT7H"
     },
     {
@@ -129,7 +129,7 @@
       "address": "122 LONGSTONE, BLESSINGTON ROAD, CRADDOCKSTOWN",
       "price": 642000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91P97N"
     },
     {
@@ -137,7 +137,7 @@
       "address": "72 LONGSTONE, BLESSINGTON ROAD, CRADDOCKSTOWN  NAAS",
       "price": 508000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91PW5W"
     },
     {
@@ -145,7 +145,7 @@
       "address": "141 LONGSTONE, BLESSINGTON ROAD, CARDDOCKSTOWN",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91E9WK"
     },
     {
@@ -153,7 +153,7 @@
       "address": "4 LONGSTONE, BLESSINGTON ROAD, CRADDOCKSTOWN",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91F7HC"
     },
     {
@@ -161,7 +161,7 @@
       "address": "154 LONGSTONE, BLESSINGTON ROAD, CRADOCKSTOWN",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91HEV9"
     },
     {
@@ -169,7 +169,7 @@
       "address": "123 LONGSTONE, BLESSINGTON ROAD, NAAS",
       "price": 585000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91V9VK"
     },
     {
@@ -177,7 +177,7 @@
       "address": "21 Longstone, Blessington Road, Cradockstown",
       "price": 471365,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "22 LONGSTONE, BLESSINGTON ROAD, CRADOCKSTOWN",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "26 Longstone, Blessington Road, Cradockstown",
       "price": 380600,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "23 Longstone, Blessington Road, Craddockstown",
       "price": 389868,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "25  Longstone, Blessington Road, Craddockstown",
       "price": 395500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "No. 48 Longstone, Blessington Road, Craddockstown",
       "price": 440529,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "4 Longstone, Blessington Road, Craddockstown",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91F7HC"
     },
     {
@@ -233,7 +233,7 @@
       "address": "No. 27 Longstone, Blessington Road, Craddockstown",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "18 LONGSTONE, BLESSINGTON ROAD, NAAS",
       "price": 445475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "15 Longstone, Blessington Road, Naas",
       "price": 409690,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -265,7 +265,7 @@
       "address": "29 Longstone, Blessington Road, Cradockstown",
       "price": 396476,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "2 Longstone, Blessington Road, Craddockstown",
       "price": 356828,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "52 Longstone, Blessington Road, Craddockstown",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "16 Longstone, Blessington Road, Craddockstown",
       "price": 436124,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "50 Longstone, Blessington Road, Cradockstown",
       "price": 343612,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "51 Longstone, Blessington Road, Naas",
       "price": 383258,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "3 Longstone, Blessington Road, Craddockstown",
       "price": 356828,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "31 Longstone, Blessington Road, Craddockstown",
       "price": 352424,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "54 Longstone, Blessington Road, Cradockstown",
       "price": 268150,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "56 Longstone, Blessington Road, Craddockstown",
       "price": 281938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "57 Longstone, Blessington Road, Craddockstown",
       "price": 409690,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "30 Longstone, Blessington Road, Craddockstown",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "32 Longstone, Blessington Road, Craddockstown",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "34 Longstone, Blessington Road, Cradockstown",
       "price": 347137,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "33 Longstone, Blessington Road, Craddockstown",
       "price": 352422,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "35 Longstone, Blessington Road, Cradockstown",
       "price": 348017,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "105 Longstone, Blessington Road, Naas",
       "price": 428073,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "103 Longstone, Blessington Road, Craddockstown",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "102 Longstone, Blessington Road, Naas",
       "price": 389250,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "101 LONGSTONE, BLESSINGTON ROAD, CRADOCKSTOWN",
       "price": 364317,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "104 Longstone, Blessington Road, Craddockstown",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "100 LONGSTONE, BLESSINGTON ROAD, CRADOCKSTOWN",
       "price": 352423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "99 Longstone, Blessington Road, Craddockstown",
       "price": 418502,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "107 Longstone, Blessington Road, Cradockstown",
       "price": 312774,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "106 Longstone, Blessington Road, Naas",
       "price": 427313,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

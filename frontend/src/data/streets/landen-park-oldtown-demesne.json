@@ -193,7 +193,7 @@
       "address": "20 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 595000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91AW73"
     },
     {
@@ -201,7 +201,7 @@
       "address": "48 LANDEN PARK, OLDTOWN DEMESNE, KILDARE",
       "price": 548000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91A009"
     },
     {
@@ -217,7 +217,7 @@
       "address": "88 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 510000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91T9Y1"
     },
     {
@@ -225,7 +225,7 @@
       "address": "36 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91TF24"
     },
     {
@@ -233,7 +233,7 @@
       "address": "73 LANDEN PARK, OLDTOWN  DEMESNE, NAAS",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91X2W2"
     },
     {
@@ -241,7 +241,7 @@
       "address": "47 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91HX57"
     },
     {
@@ -249,7 +249,7 @@
       "address": "50 LANDEN PARK, OLDTOWN  DEMESNE, NAAS",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91XW56"
     },
     {
@@ -257,7 +257,7 @@
       "address": "8 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 487500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91KD72"
     },
     {
@@ -265,7 +265,7 @@
       "address": "7 LANDEN PARK, OLDTOWN  DEMESNE, NAAS",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91KP79"
     },
     {
@@ -273,7 +273,7 @@
       "address": "28 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91K580"
     },
     {
@@ -281,7 +281,7 @@
       "address": "1 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 615000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91DE26"
     },
     {
@@ -289,7 +289,7 @@
       "address": "30 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91W702"
     },
     {
@@ -297,7 +297,7 @@
       "address": "108 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91NX84"
     },
     {
@@ -305,7 +305,7 @@
       "address": "43 LANDEN PARK, OLDTOWN DEMESNE, SALLINS ROAD",
       "price": 565000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "91  LANDEN PARK, OLDTOWN  DEMESNE, SALLINS RD.  NAAS",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "34 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "100 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 377500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "47 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 419000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91HX57"
     },
     {
@@ -345,7 +345,7 @@
       "address": "17 LANDEN PARK, OLDTOWN DEMESNE, SALLINS RAOD  NAAS",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "101 LANDEN PARK, OLDTOWN DEMENSE, NAAS",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "66 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 540000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "67 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 570000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "51 LANDEN PARK, OLDTOWN DEMESNE, NAAS",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "18 LANDEN PARK, OLDTOWN DEMESNE, SALLINS ROAD  NAAS",
       "price": 417000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91XE36"
     },
     {
@@ -393,15 +393,7 @@
       "address": "101 Landen Park, Oldtown Demense, Naas",
       "price": 325991,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2019-12-13",
-      "address": "103 Landen Park, Oldtown Demense, Naas",
-      "price": 325991,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -413,11 +405,19 @@
       "eircode": "W91H7R7"
     },
     {
+      "date": "2019-12-13",
+      "address": "103 Landen Park, Oldtown Demense, Naas",
+      "price": 325991,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2019-03-08",
       "address": "97 Landen Park, Oldtown Demesne, Naas",
       "price": 458150,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -430,10 +430,18 @@
     },
     {
       "date": "2018-09-20",
+      "address": "105 Landen Park, Oldtown Demesne, Naas",
+      "price": 317181,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2018-09-20",
       "address": "75 Landen Park, Oldtown Demesne, Naas",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +449,7 @@
       "address": "100 Landen Park, Oldtown Demesne, Naas",
       "price": 325991,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +457,7 @@
       "address": "104 Landen Park, Oldtown Demesne, Naas",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +465,7 @@
       "address": "66 Landen Park, Oldtown Demesne, Naas",
       "price": 458150,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "68 Landen Park, Oldtown Demesne, Naas",
       "price": 427313,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,15 +481,7 @@
       "address": "67 Landen Park, Oldtown Demesne, Naas",
       "price": 484582,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2018-09-20",
-      "address": "105 Landen Park, Oldtown Demesne, Naas",
-      "price": 317181,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "88 Landen Park, Oldtown Demesne, Naas",
       "price": 317181,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91T9Y1"
     },
     {
@@ -497,7 +497,7 @@
       "address": "59 Landen Park, Oldtown Demesne, Naas",
       "price": 462907,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "3 Landen Park, Oldtown Demesne, Naas",
       "price": 459374,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

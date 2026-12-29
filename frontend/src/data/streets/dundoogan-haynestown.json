@@ -121,7 +121,7 @@
       "address": "125 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91RHE1"
     },
     {
@@ -137,7 +137,7 @@
       "address": "10 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91HV0P"
     },
     {
@@ -145,7 +145,7 @@
       "address": "3 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 264273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91EA2K"
     },
     {
@@ -153,7 +153,7 @@
       "address": "148 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 244938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91T18E"
     },
     {
@@ -161,7 +161,7 @@
       "address": "159 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 202400,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91DY6C"
     },
     {
@@ -169,7 +169,7 @@
       "address": "113 DUndoogan, Haynestown, Dundalk",
       "price": 237841,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "112 Dundoogan, Haynestown, Dundalk",
       "price": 198194,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "108 Dundoogan, Haynestown, Dundalk",
       "price": 224637,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "143 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 259779,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91HHN8"
     },
     {
@@ -209,7 +209,7 @@
       "address": "146 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 202511,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91FYP1"
     },
     {
@@ -217,15 +217,7 @@
       "address": "161 Dundoogan, Haynestown, Dundalk",
       "price": 216770,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2022-12-12",
-      "address": "166 Dundoogan, Haynestown, DUNDALK",
-      "price": 247938,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -237,11 +229,19 @@
       "eircode": null
     },
     {
+      "date": "2022-12-12",
+      "address": "166 Dundoogan, Haynestown, DUNDALK",
+      "price": 247938,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
       "date": "2022-12-09",
       "address": "156 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 198193,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91HCN4"
     },
     {
@@ -249,7 +249,7 @@
       "address": "168 Dundoogan, Haynestown, Dundalk",
       "price": 215827,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "169 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 202599,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91CC8D"
     },
     {
@@ -265,7 +265,7 @@
       "address": "171 Dundoogan, Haynestown, Dundalk",
       "price": 215727,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "109 Dundoogan, Haynestown, Dundalk",
       "price": 215815,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "167 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 247950,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "160 Dundoogan, Haynestown, Dundalk",
       "price": 202599,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "107 Dundoogan, Haynestown, Dundalk",
       "price": 217577,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "164 Dundoogan, Haynestown, DUNDALK",
       "price": 279938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "110 Dundoogan, Haynestown, Dundalk",
       "price": 207004,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "6 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 212061,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91YH9T"
     },
     {
@@ -329,7 +329,7 @@
       "address": "162 Dundoogan, Haynestown, Dundalk",
       "price": 220220,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "158 Dundoogan, Haynestown, Dundalk",
       "price": 259850,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "157 DUNDOOGAN, Haynestown, DUNDALK",
       "price": 244938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "153 DUNDOOGAN, Haynestown, DUNDALK",
       "price": 284938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "152 Dundoogan, Haynestown, Dundalk",
       "price": 242246,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "155 Dundoogan, Haynestown, Dundalk",
       "price": 202599,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "140 Dundoogan, Haynestown, Dundalk",
       "price": 242247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "144 Dundoogan, Haynestown, Dundalk",
       "price": 215814,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "147 Dundoogan, Haynestown, Dundalk",
       "price": 215814,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "115 Dundoogan, Haynestown, Dundalk",
       "price": 215815,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "129  Dundoogan, Haynestown, Dundalk",
       "price": 251145,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "142 Dundoogan, Haynestown, Dundalk",
       "price": 242300,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "151 Dundoogan, Haynestown, Dundalk",
       "price": 215815,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "5 Dundoogan, Haynestown, Dundalk",
       "price": 227269,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "7 DUNDOOGAN, HAYNESTOWN, DUNDALK",
       "price": 229950,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A91W7TC"
     },
     {
@@ -457,7 +457,7 @@
       "address": "114 Dundoogan, Haynestown, Dundalk",
       "price": 207000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "128 Dundoogan, Haynestown, DUNDALK",
       "price": 264950,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

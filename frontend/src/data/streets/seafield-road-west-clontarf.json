@@ -1,11 +1,11 @@
 {
   "slug": "seafield-road-west-clontarf",
   "stats": {
-    "count": 10,
-    "median": 1287500,
-    "avg": 1584700,
+    "count": 11,
+    "median": 1300000,
+    "avg": 1870182,
     "min": 1000000,
-    "max": 3450000,
+    "max": 4725000,
     "firstYear": 2010,
     "lastYear": 2026
   },
@@ -60,20 +60,28 @@
     },
     {
       "year": 2026,
-      "count": 3,
-      "median_price": 1725000,
-      "avg_price": 1608333,
+      "count": 4,
+      "median_price": 1762500,
+      "avg_price": 2387500,
       "min_price": 1300000,
-      "max_price": 1800000
+      "max_price": 4725000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-09",
+      "address": "38 SEAFIELD RD WEST, CLONTARF, DUBLIN 3",
+      "price": 4725000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D03FP92"
+    },
     {
       "date": "2026-08-20",
       "address": "39 SEAFIELD ROAD WEST, CLONTARF, DUBLIN 3",
       "price": 1300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03FY90"
     },
     {
@@ -113,7 +121,7 @@
       "address": "52 SEAFIELD ROAD WEST, CLONTARF, DUBLIN 3",
       "price": 1042000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D03EP40"
     },
     {
@@ -121,7 +129,7 @@
       "address": "42 SEAFIELD RD WEST, CLONTARF, DUBLIN 3",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +137,7 @@
       "address": "44 SEAFIELD RD WEST, CLONTARF, DUBLIN 3",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +145,7 @@
       "address": "40 Seafield Road West, Clontarf",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,9 +153,9 @@
       "address": "2c  Seafield Road West, Clontarf, Dublin 3",
       "price": 1080000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 10
+  "totalTransactions": 11
 }

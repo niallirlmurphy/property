@@ -97,7 +97,7 @@
       "address": "91 ASHFIELD AVENUE, RIDGEWOOD, FORREST RD  SWORDS",
       "price": 552500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67P5K5"
     },
     {
@@ -113,7 +113,7 @@
       "address": "42 ASHFIELD AVENUE, RIDGEWOOD, FORREST ROAD",
       "price": 575000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67K3C9"
     },
     {
@@ -137,7 +137,7 @@
       "address": "105 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67E0C3"
     },
     {
@@ -145,7 +145,7 @@
       "address": "69 ASHFIELD AVENUE, RIDGEWOOD, FORREST ROAD",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67E6R3"
     },
     {
@@ -153,7 +153,7 @@
       "address": "44 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 545000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67R7X0"
     },
     {
@@ -161,7 +161,7 @@
       "address": "63 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 525000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67Y9T8"
     },
     {
@@ -169,7 +169,7 @@
       "address": "21 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67F6A0"
     },
     {
@@ -177,7 +177,7 @@
       "address": "42 ASHFIELD AVENUE, RIDGEWOOD, FORREST ROAD",
       "price": 206000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67K3C9"
     },
     {
@@ -185,7 +185,7 @@
       "address": "107 ASHFIELD AVENUE, RIDGEWOOD, FORREST ROAD",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "66 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 392100,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "30 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 396476,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "69 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67E6R3"
     },
     {
@@ -217,7 +217,7 @@
       "address": "67 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "68 ashfield avenue, ridgewood, swords",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "64 ashfield avenue, ridgewood, forrest road",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "40 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 361234,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "63 ashfield avenue, ridgewood, swords",
       "price": 392000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67Y9T8"
     },
     {
@@ -257,7 +257,7 @@
       "address": "49 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "41 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "77 Ashfield Avenue, Ridgewood, Swords",
       "price": 408811,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "71 ASHFIELD AVENUE, RIDGEWOOD, SWORDS",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "89  Ashfield Avenue, Ridgewood, Swords",
       "price": 383259,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "73 Ashfield Avenue, Ridgewood, Swords",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "33 Ashfield Avenue, Ridgewood, Swords",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "45 Ashfield Avenue, Ridgewood, Swords",
       "price": 354650,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "70 ASHFIELD AVENUE, RIDGEWOOD, FORREST ROAD",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "39 Ashfield Avenue, Ridgewood, Swords",
       "price": 356380,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "35 Ashfield Avenue, Ridgewood, Swords",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,15 +361,7 @@
       "address": "27 ashfield ave, ridgewood, SWORDS",
       "price": 328193,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2019-01-30",
-      "address": "51 Ashfield Avenue, Ridgewood, Swords",
-      "price": 371950,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,15 +369,23 @@
       "address": "42 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 362996,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67K3C9"
+    },
+    {
+      "date": "2019-01-30",
+      "address": "51 Ashfield Avenue, Ridgewood, Swords",
+      "price": 371950,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
     },
     {
       "date": "2019-01-17",
       "address": "28 Ashfield Avenue, Ridgewood, Swords",
       "price": 383259,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "44 Ashfield Avenue, Ridgewood, Swords",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "K67R7X0"
     },
     {
@@ -401,7 +401,7 @@
       "address": "36 Ashfield Avenue, Ridgewood, Swords",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "34 Ashfield Avenue, Ridgewood, Swords",
       "price": 427312,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "50 Ashfield Avenue, Ridgewood, Swords",
       "price": 378856,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "75 Ashfield Avenue, Ridgewood, Swords",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "32 Ashfield Avenue, Ridgewood, Swords",
       "price": 383259,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "60 Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "88 Ashfield Avenue, Ridgewood, Swords",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "57 Ashfield Avenue, Ridgewood, Swords",
       "price": 383260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "43 Ashfield Avenue, Ridgewood, Swords",
       "price": 363423,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "72 Ashfield Avenue, Ridgewood, Swords",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "92 Ashfield Avenue, Ridgewood, Swords",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "52  Ashfield Avenue, Ridgewood, Forrest Road",
       "price": 378855,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

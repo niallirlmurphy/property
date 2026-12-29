@@ -1,9 +1,9 @@
 {
   "slug": "merrion-road-ballsbridge",
   "stats": {
-    "count": 52,
+    "count": 55,
     "median": 1750000,
-    "avg": 1835204,
+    "avg": 1816829,
     "min": 297000,
     "max": 4300000,
     "firstYear": 2011,
@@ -124,14 +124,38 @@
     },
     {
       "year": 2026,
-      "count": 5,
-      "median_price": 3250000,
-      "avg_price": 3181224,
-      "min_price": 2211119,
+      "count": 8,
+      "median_price": 2353060,
+      "avg_price": 2550140,
+      "min_price": 995000,
       "max_price": 4300000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-09",
+      "address": "270 MERRION RD, BALLSBRIDGE, DUBLIN 4",
+      "price": 995000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04F968"
+    },
+    {
+      "date": "2026-11-23",
+      "address": "128B MERRION RD, BALLSBRIDGE, DUBLIN 4",
+      "price": 2000000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04T0V3"
+    },
+    {
+      "date": "2026-11-11",
+      "address": "182 MERRION RD, BALLSBRIDGE, DUBLIN 4",
+      "price": 1500000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D04C1K6"
+    },
     {
       "date": "2026-10-22",
       "address": "47 MERRION ROAD, BALLSBRIDGE, DUBLIN 4",
@@ -321,7 +345,7 @@
       "address": "150 MERRION RD, BALLSBRIDGE, DUBLIN 4",
       "price": 1600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +425,7 @@
       "address": "152 MERRION RD, BALLSBRIDGE, DUBLIN 4",
       "price": 2360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +433,7 @@
       "address": "150 MERRION RD, BALLSBRIDGE, DUBLIN 4",
       "price": 362500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +449,7 @@
       "address": "134 MERRION RD, BALLSBRIDGE, DUBLIN 4",
       "price": 1775000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +497,7 @@
       "address": "156  Merrion Road, Ballsbridge",
       "price": 1965000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -507,31 +531,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2012-12-19",
-      "address": "63 Merrion Road, Ballsbridge",
-      "price": 2450000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2012-12-07",
-      "address": "258 Merrion Road, Ballsbridge",
-      "price": 345000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2012-02-20",
-      "address": "178 Merrion Road, Ballsbridge",
-      "price": 530000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 52
+  "totalTransactions": 55
 }

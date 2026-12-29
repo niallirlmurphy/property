@@ -8,10 +8,29 @@
   "radius_km": 5.0,
   "total_count": 10,
   "median_price": 285000.0,
-  "avg_price": 334700,
+  "avg_price": 357800,
   "min_year": 2010,
   "max_year": 2026,
   "recent": [
+    {
+      "id": 826577,
+      "sale_date": "2026-12-14",
+      "address": "QUAY COTTAGE, BEACH RD, CLIFDEN",
+      "county": "Galway",
+      "eircode": "H71X066",
+      "price": 381000.0,
+      "not_full_market_price": false,
+      "vat_exclusive": false,
+      "description": "Second-Hand Dwelling house /Apartment",
+      "size_description": null,
+      "latitude": 53.487446,
+      "longitude": -10.029345,
+      "routing_key": "H71",
+      "bedrooms": null,
+      "property_type": "house",
+      "price_incl_vat": 381000.0,
+      "distance_m": 729.29191993
+    },
     {
       "id": 819274,
       "sale_date": "2026-11-12",
@@ -103,7 +122,7 @@
       "longitude": -9.989238,
       "routing_key": "H71",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 117000.0,
       "distance_m": 1951.17244305
     },
@@ -141,7 +160,7 @@
       "longitude": -10.029345,
       "routing_key": "H71",
       "bedrooms": null,
-      "property_type": null,
+      "property_type": "house",
       "price_incl_vat": 395000.0,
       "distance_m": 729.29191993
     },
@@ -182,25 +201,6 @@
       "property_type": null,
       "price_incl_vat": 170000.0,
       "distance_m": 736.00856513
-    },
-    {
-      "id": 788085,
-      "sale_date": "2026-06-22",
-      "address": "HULK STREET, CLIFDEN, CO GALWAY",
-      "county": "Galway",
-      "eircode": "H71X504",
-      "price": 150000.0,
-      "not_full_market_price": false,
-      "vat_exclusive": false,
-      "description": "Second-Hand Dwelling house /Apartment",
-      "size_description": null,
-      "latitude": 53.488294,
-      "longitude": -10.019091,
-      "routing_key": "H71",
-      "bedrooms": 2,
-      "property_type": "detached",
-      "price_incl_vat": 150000.0,
-      "distance_m": 51.97263785
     }
   ],
   "trends": [
@@ -334,9 +334,9 @@
     },
     {
       "year": 2026,
-      "count": 19,
+      "count": 20,
       "median_price": 285000.0,
-      "avg_price": 315868.0,
+      "avg_price": 319125.0,
       "min_price": 117000.0,
       "max_price": 1000000.0
     }

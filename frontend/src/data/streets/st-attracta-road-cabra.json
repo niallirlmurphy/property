@@ -153,7 +153,7 @@
       "address": "134 ST ATTRACTA RD, CABRA, DUBLIN",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07Y1F9"
     },
     {
@@ -161,7 +161,7 @@
       "address": "164 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 197500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07R6F5"
     },
     {
@@ -249,7 +249,7 @@
       "address": "8 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07P7FD"
     },
     {
@@ -281,7 +281,7 @@
       "address": "83 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 516000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E4P0"
     },
     {
@@ -289,7 +289,7 @@
       "address": "293 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07V0H6"
     },
     {
@@ -297,7 +297,7 @@
       "address": "301 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 377000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07WA44"
     },
     {
@@ -305,7 +305,7 @@
       "address": "122 ST ATTRACTA ROAD, CABRA, DUBLIN 7",
       "price": 441000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E339"
     },
     {
@@ -313,7 +313,7 @@
       "address": "288 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07PW5C"
     },
     {
@@ -321,7 +321,7 @@
       "address": "121 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 316000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07N2K5"
     },
     {
@@ -329,7 +329,7 @@
       "address": "109 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07K2A8"
     },
     {
@@ -337,7 +337,7 @@
       "address": "45 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07X6K5"
     },
     {
@@ -345,7 +345,7 @@
       "address": "54 ST ATTRACTA ROAD, CABRA, DUBLIN 7",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E8W7"
     },
     {
@@ -353,7 +353,7 @@
       "address": "169 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 382000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07VHP1"
     },
     {
@@ -361,7 +361,7 @@
       "address": "135 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 365000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07X2FW"
     },
     {
@@ -369,7 +369,7 @@
       "address": "90 ST ATTRACTA ROAD, CABRA, DUBLIN 7",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E8P6"
     },
     {
@@ -377,7 +377,7 @@
       "address": "67 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07H6CN"
     },
     {
@@ -385,7 +385,7 @@
       "address": "108 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07YD25"
     },
     {
@@ -393,7 +393,7 @@
       "address": "52 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E2N7"
     },
     {
@@ -409,7 +409,7 @@
       "address": "194 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 317000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E3V6"
     },
     {
@@ -417,7 +417,7 @@
       "address": "116 ST ATTRACTA ROAD, CABRA, DUBLIN 7",
       "price": 482000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07T251"
     },
     {
@@ -425,7 +425,7 @@
       "address": "206 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 292500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07P2C2"
     },
     {
@@ -433,7 +433,7 @@
       "address": "251 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07TD50"
     },
     {
@@ -441,7 +441,7 @@
       "address": "223 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07H6K1"
     },
     {
@@ -449,7 +449,7 @@
       "address": "267 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07F540"
     },
     {
@@ -457,7 +457,7 @@
       "address": "227 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 297000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07A5Y8"
     },
     {
@@ -465,7 +465,7 @@
       "address": "262 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 312500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07NW68"
     },
     {
@@ -481,7 +481,7 @@
       "address": "58 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "68 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 359000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "17 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "110 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "226 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 245000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "175 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "80 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "122 ST ATTRACTA ROAD, CABRA, DUBLIN 7",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D07E339"
     },
     {
@@ -545,7 +545,7 @@
       "address": "170 ST ATTRACTA RD, CABRA, DUBLIN 7",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

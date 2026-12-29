@@ -209,7 +209,7 @@
       "address": "193 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 248000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17TF65"
     },
     {
@@ -225,7 +225,7 @@
       "address": "153 BURNELL COURT, NORTHERN CROSS, MALAHIDE ROAD",
       "price": 323000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17Y894"
     },
     {
@@ -241,7 +241,7 @@
       "address": "166 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17W972"
     },
     {
@@ -273,7 +273,7 @@
       "address": "55 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 330050,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17K254"
     },
     {
@@ -305,7 +305,7 @@
       "address": "80 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 283000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17X243"
     },
     {
@@ -313,7 +313,7 @@
       "address": "123 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17PX01"
     },
     {
@@ -329,7 +329,7 @@
       "address": "66 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 295000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17NX07"
     },
     {
@@ -345,7 +345,7 @@
       "address": "112 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 264000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17EH99"
     },
     {
@@ -361,7 +361,7 @@
       "address": "73 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17K279"
     },
     {
@@ -377,7 +377,7 @@
       "address": "31 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 313000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D17KF40"
     },
     {
@@ -441,7 +441,7 @@
       "address": "115 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,55 @@
       "address": "126 BURNELL COURT, NORTHERN CROSS, MALAHIDE RD DUBLIN 17",
       "price": 185000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-05-01",
+      "address": "191 Burnell Court, Northern Cross, Malahide Road",
+      "price": 132787,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D17AD98"
+    },
+    {
+      "date": "2015-05-01",
+      "address": "138 Burnell Court, Northern Cross, Malahide Road",
+      "price": 132787,
+      "bedrooms": 2,
+      "propertyType": "apartment",
+      "eircode": "D17KR24"
+    },
+    {
+      "date": "2015-05-01",
+      "address": "56 Burnell Court, Northern Cross, Malahide Road",
+      "price": 132787,
+      "bedrooms": 2,
+      "propertyType": "apartment",
+      "eircode": null
+    },
+    {
+      "date": "2015-05-01",
+      "address": "165 Burnell Court, Northern Cross, Malahide Road",
+      "price": 106230,
+      "bedrooms": 1,
+      "propertyType": "apartment",
+      "eircode": "D17K825"
+    },
+    {
+      "date": "2015-05-01",
+      "address": "103 Burnell Court, Northern Cross, Malahide Road",
+      "price": 132787,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2015-05-01",
+      "address": "130 Burnell Court, Northern Cross, Malahide Road",
+      "price": 132787,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -467,54 +515,6 @@
       "bedrooms": 2,
       "propertyType": "apartment",
       "eircode": "D17FN23"
-    },
-    {
-      "date": "2015-05-01",
-      "address": "103 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-05-01",
-      "address": "130 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-05-01",
-      "address": "132 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-05-01",
-      "address": "133 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-05-01",
-      "address": "134 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2015-05-01",
-      "address": "135 Burnell Court, Northern Cross, Malahide Road",
-      "price": 132787,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
   "totalTransactions": 99

@@ -185,7 +185,7 @@
       "address": "33 SOUTH CIRCULAR ROAD, DUBLIN 8",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D08E2V3"
     },
     {
@@ -377,7 +377,7 @@
       "address": "492 SOUTH CIRCULAR RD, DUBLIN 8, DUBLIN",
       "price": 570000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D08TRC6"
     },
     {
@@ -393,7 +393,7 @@
       "address": "531 SOUTH CIRCULAR RD., DUBLIN 8",
       "price": 855000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D08Y3X2"
     },
     {
@@ -417,7 +417,7 @@
       "address": "166 SOUTH CIRCULAR RD, DUBLIN 8, DUBLIN",
       "price": 570000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "6 SOUTH CIRCULAR ROAD, DUBLIN 8",
       "price": 1240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "531 SOUTH CIRCULAR RD, DUBLIN 8, DUBLIN",
       "price": 790000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

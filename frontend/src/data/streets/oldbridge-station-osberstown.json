@@ -193,7 +193,7 @@
       "address": "216 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91FT66"
     },
     {
@@ -201,7 +201,7 @@
       "address": "256 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91E6C4"
     },
     {
@@ -217,7 +217,7 @@
       "address": "265 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 453000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91W2C3"
     },
     {
@@ -225,7 +225,7 @@
       "address": "115 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 371000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91Y8RH"
     },
     {
@@ -233,7 +233,7 @@
       "address": "230 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 434000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91Y068"
     },
     {
@@ -241,7 +241,7 @@
       "address": "181 OLDBRIDGE STATION, OSBERSTOWN, KILDARE",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91P04X"
     },
     {
@@ -249,7 +249,7 @@
       "address": "206 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91XF30"
     },
     {
@@ -257,7 +257,7 @@
       "address": "186 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 480000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91FYY4"
     },
     {
@@ -265,7 +265,7 @@
       "address": "143 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91YYW0"
     },
     {
@@ -273,7 +273,7 @@
       "address": "201 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 160000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91KXR2"
     },
     {
@@ -281,7 +281,7 @@
       "address": "248 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91V0F4"
     },
     {
@@ -289,7 +289,7 @@
       "address": "279 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91Y90P"
     },
     {
@@ -297,7 +297,7 @@
       "address": "198 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 363000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91C6AC"
     },
     {
@@ -313,7 +313,7 @@
       "address": "144 OLDBRIDGE STATION, OSBERSTOWN, SALLINS",
       "price": 267500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "130 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 253328,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "192 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "142 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "268  Oldbridge Station, Osberstown, Naas",
       "price": 299559,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "280 Oldbridge Station, Osberstown, Naas",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "279 Oldbridge Station, Osberstown, Naas",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "W91Y90P"
     },
     {
@@ -417,7 +417,7 @@
       "address": "276 Oldbridge Station, Osberstown, Naas",
       "price": 290749,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "152 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 252000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "274 Oldbridge Station, Osberstown, NAas",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "273 Oldbridge Station, Osberstown, Naas",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "269 Oldbridge Station, Osberstown, Naas",
       "price": 272246,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "271 Oldbridge Station, Osberstown, Naas",
       "price": 277533,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "272 Oldbridge Station, Osberstown, Naas",
       "price": 272300,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "270 Oldbridge Station, Osberstown, Naas",
       "price": 272247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "260 Oldbridge Station, Osberstown, Naas",
       "price": 281125,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "243, Oldbridge Station, Osberstown",
       "price": 286344,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "259 OLDBRIDGE STATION, OSBERSTOWN, NAAS",
       "price": 288546,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

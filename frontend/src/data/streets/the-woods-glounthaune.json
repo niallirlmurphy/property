@@ -169,7 +169,7 @@
       "address": "77 THE WOODS, GLOUTHAUNE, CORK",
       "price": 337000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HE24"
     },
     {
@@ -177,7 +177,7 @@
       "address": "58 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45TK80"
     },
     {
@@ -185,7 +185,7 @@
       "address": "39 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 479000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45X611"
     },
     {
@@ -193,7 +193,7 @@
       "address": "29 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45T446"
     },
     {
@@ -201,7 +201,7 @@
       "address": "73 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 314000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HF80"
     },
     {
@@ -209,7 +209,7 @@
       "address": "82 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45NT29"
     },
     {
@@ -217,7 +217,7 @@
       "address": "84 THE WOODS, GLOUTHAUNE, CORK",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45EP60"
     },
     {
@@ -225,7 +225,7 @@
       "address": "76 THE WOODS, GLOUNTHAUNE, CO CORK",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45EK61"
     },
     {
@@ -233,7 +233,7 @@
       "address": "98 THE WOODS, GLOUNTHAUNE, CO. CORK",
       "price": 370000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45RX04"
     },
     {
@@ -241,7 +241,7 @@
       "address": "34 THE WOODS, GLOUNTHAUNE, CO. CORK",
       "price": 438000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45TW56"
     },
     {
@@ -249,7 +249,7 @@
       "address": "35 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HP08"
     },
     {
@@ -257,7 +257,7 @@
       "address": "108 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 405000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45K381"
     },
     {
@@ -265,7 +265,7 @@
       "address": "81 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 266000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45PD95"
     },
     {
@@ -273,7 +273,7 @@
       "address": "110 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 445000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HY98"
     },
     {
@@ -281,7 +281,7 @@
       "address": "38 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45A339"
     },
     {
@@ -289,7 +289,7 @@
       "address": "77 THE WOODS, GLOUTHAUNE, CORK",
       "price": 272500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HE24"
     },
     {
@@ -297,7 +297,7 @@
       "address": "85 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45F850"
     },
     {
@@ -305,7 +305,7 @@
       "address": "16, THE WOODS, GLOUNTHAUNE",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "10 THE WOODS, GLOUNTHAUNE, CO. CORK",
       "price": 560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "56 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "7 THE WOODS, GLOUNTHAUNE, CO CORK",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "83 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "74 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 253000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "73 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45HF80"
     },
     {
@@ -369,7 +369,7 @@
       "address": "21 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 388500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "58 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "T45TK80"
     },
     {
@@ -385,7 +385,7 @@
       "address": "41  THE WOODS, GLOUNTHANE, CORK",
       "price": 357500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "11 The Woods, Glounthaune, Co. Cork",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "109 THE WOODS, GLOUNTHAUNE, CORK",
       "price": 348000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "108 The Woods, Glounthaune",
       "price": 300365,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "101  The Woods, Glounthaune",
       "price": 284552,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "99 The Woods, Glounthane",
       "price": 317986,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "100 The Woods, Glounthaune",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "48 The Woods, Glounthaune",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "102  The Woods, Glounthaune, Co Cork.",
       "price": 308370,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "104 The Woods, Glounthaune, Cork",
       "price": 295154,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +465,7 @@
       "address": "103 The Woods, Glounthaune",
       "price": 295153,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +473,7 @@
       "address": "105 The Woods, Glounthaune, County Cork",
       "price": 335000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +481,7 @@
       "address": "106 The Woods, Glounthaune, County Cork",
       "price": 295153,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +489,7 @@
       "address": "107 The Woods, Glounthaune, Cork",
       "price": 295154,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "109 The Woods, Glounthaune, Cork",
       "price": 304770,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "111 The Woods, Glounthaune, Co. Cork",
       "price": 308369,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "15 THE WOODS, GLOUNTHAUNE, CO CORK",
       "price": 374449,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "110 The Woods, Glounthaune, County Cork",
       "price": 295154,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "114 The Woods, Glounthaune, Co. Cork",
       "price": 309176,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -241,7 +241,7 @@
       "address": "143 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04AX96"
     },
     {
@@ -297,7 +297,7 @@
       "address": "69 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X5Y6"
     },
     {
@@ -313,7 +313,7 @@
       "address": "81 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04XP86"
     },
     {
@@ -321,7 +321,7 @@
       "address": "123 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1312744,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04CK63"
     },
     {
@@ -337,7 +337,7 @@
       "address": "141 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1552120,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04V304"
     },
     {
@@ -409,7 +409,7 @@
       "address": "71 TRITONVILLE ROAD, SANDYMOUNT, DUBLIN 4",
       "price": 995000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04FW52"
     },
     {
@@ -433,7 +433,7 @@
       "address": "103 TRITONVILLE ROAD, SANDYMOUNT, DUBLIN 4",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "93 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "113 TRITONVILLE ROAD, SANDYMOUNT, DUBLIN 4",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +497,7 @@
       "address": "79 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +513,7 @@
       "address": "73 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 985000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "66 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "63 TRITONVILLE RD, SANDYMOUNT, DUBLIN",
       "price": 1270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,7 +537,7 @@
       "address": "50 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 875602,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04AV21"
     },
     {
@@ -545,7 +545,7 @@
       "address": "91 TRITONVILLE RD, SANDYMOUNT, DUBLIN 4",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

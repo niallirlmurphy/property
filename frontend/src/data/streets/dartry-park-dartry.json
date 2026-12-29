@@ -97,7 +97,7 @@
       "address": "4 DARTRY PARK, DARTRY, DUBLIN 6",
       "price": 1710000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06KW11"
     },
     {
@@ -105,7 +105,7 @@
       "address": "7 DARTRY PARK, DARTRY, DUBLIN 6",
       "price": 1725000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06PP86"
     },
     {
@@ -113,7 +113,7 @@
       "address": "7 DARTRY PARK, DARTRY, DUBLIN 6",
       "price": 1625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06PP86"
     },
     {
@@ -121,7 +121,7 @@
       "address": "8 DARTRY PARK, DARTRY, DUBLIN 6",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "22 DARTRY PARK, DARTRY, DUBLIN 6",
       "price": 1315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "6 Dartry Park, Dartry, Dublin 6",
       "price": 1435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "14 Dartry Park, Dartry, Dublin 6",
       "price": 1325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "23 Dartry Park, Dartry, Dublin 6",
       "price": 860000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

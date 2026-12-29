@@ -1,9 +1,9 @@
 {
   "slug": "cluain-ri-ashbourne",
   "stats": {
-    "count": 94,
+    "count": 95,
     "median": 240000,
-    "avg": 244059,
+    "avg": 244095,
     "min": 82000,
     "max": 459500,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 4,
-      "median_price": 360000,
-      "avg_price": 352500,
-      "min_price": 300000,
+      "count": 5,
+      "median_price": 350000,
+      "avg_price": 331500,
+      "min_price": 247500,
       "max_price": 390000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-04",
+      "address": "94 CLUAIN RI, ASHBOURNE, MEATH",
+      "price": 247500,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "A84FA38"
+    },
     {
       "date": "2026-10-13",
       "address": "146 CLUAIN RI, ASHBOURNE, MEATH",
@@ -233,7 +241,7 @@
       "address": "38 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 392000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84X967"
     },
     {
@@ -241,7 +249,7 @@
       "address": "80 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 264000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84HY26"
     },
     {
@@ -257,7 +265,7 @@
       "address": "44 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 387500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84RF24"
     },
     {
@@ -281,7 +289,7 @@
       "address": "58 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84C792"
     },
     {
@@ -313,7 +321,7 @@
       "address": "49 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84PX68"
     },
     {
@@ -369,7 +377,7 @@
       "address": "65 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 210000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84VK70"
     },
     {
@@ -409,7 +417,7 @@
       "address": "58 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 196000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84C792"
     },
     {
@@ -417,7 +425,7 @@
       "address": "47 CLUAIN RI, ASHBOURNE, CO MEATH",
       "price": 319000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84K192"
     },
     {
@@ -457,7 +465,7 @@
       "address": "40 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 276000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84D573"
     },
     {
@@ -473,7 +481,7 @@
       "address": "50 CLUAIN RI, ASHBOURNE, MEATH",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A84RT99"
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-01-27",
-      "address": "219 CLUAIN RI, ASHBOURNE, MEATH",
-      "price": 270000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 94
+  "totalTransactions": 95
 }

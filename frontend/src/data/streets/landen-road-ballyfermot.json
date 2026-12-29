@@ -1,9 +1,9 @@
 {
   "slug": "landen-road-ballyfermot",
   "stats": {
-    "count": 104,
-    "median": 227808,
-    "avg": 223622,
+    "count": 105,
+    "median": 230000,
+    "avg": 224921,
     "min": 40000,
     "max": 446975,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 4,
+      "count": 5,
       "median_price": 350000,
-      "avg_price": 361612,
+      "avg_price": 361290,
       "min_price": 335950,
       "max_price": 410500
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-15",
+      "address": "194 LANDEN RD, BALLYFERMOT, DUBLIN 10",
+      "price": 360000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D10CC80"
+    },
     {
       "date": "2026-08-24",
       "address": "94 LANDEN RD, BALLYFERMOT, DUBLIN 10",
@@ -169,7 +177,7 @@
       "address": "71 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10AY18"
     },
     {
@@ -225,7 +233,7 @@
       "address": "211 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 312500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10E220"
     },
     {
@@ -273,7 +281,7 @@
       "address": "115 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10K832"
     },
     {
@@ -281,7 +289,7 @@
       "address": "441 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10RW67"
     },
     {
@@ -289,7 +297,7 @@
       "address": "128 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10YY95"
     },
     {
@@ -297,7 +305,7 @@
       "address": "275 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10R889"
     },
     {
@@ -305,7 +313,7 @@
       "address": "137 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10DF86"
     },
     {
@@ -313,7 +321,7 @@
       "address": "344 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10AY60"
     },
     {
@@ -321,7 +329,7 @@
       "address": "227 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10DY84"
     },
     {
@@ -329,7 +337,7 @@
       "address": "380 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 316000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10HH95"
     },
     {
@@ -337,7 +345,7 @@
       "address": "269 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10R838"
     },
     {
@@ -345,7 +353,7 @@
       "address": "192 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10NT95"
     },
     {
@@ -353,7 +361,7 @@
       "address": "41 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10RX72"
     },
     {
@@ -361,7 +369,7 @@
       "address": "362 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10PK44"
     },
     {
@@ -369,7 +377,7 @@
       "address": "289 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 270500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10HX34"
     },
     {
@@ -377,7 +385,7 @@
       "address": "419 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 332000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10C953"
     },
     {
@@ -385,7 +393,7 @@
       "address": "263 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 288000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10VY02"
     },
     {
@@ -393,7 +401,7 @@
       "address": "165 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 291000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10KF82"
     },
     {
@@ -401,7 +409,7 @@
       "address": "277 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10YN73"
     },
     {
@@ -409,7 +417,7 @@
       "address": "321 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10Y193"
     },
     {
@@ -417,7 +425,7 @@
       "address": "260 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10XW40"
     },
     {
@@ -425,7 +433,7 @@
       "address": "78 LANDEN RD, BALLYFERMOT, DUBLIN",
       "price": 301000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10AE28"
     },
     {
@@ -433,7 +441,7 @@
       "address": "179 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 285000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10H968"
     },
     {
@@ -441,7 +449,7 @@
       "address": "284 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10XA49"
     },
     {
@@ -457,7 +465,7 @@
       "address": "266 LANDEN RD, BALLYFERMOT",
       "price": 225615,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D10NV91"
     },
     {
@@ -465,7 +473,7 @@
       "address": "197 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 238000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +481,7 @@
       "address": "88 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 255000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +489,7 @@
       "address": "125 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 270000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +497,7 @@
       "address": "326 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "331 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +513,7 @@
       "address": "9 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +521,7 @@
       "address": "67 LANDEN RD, BALLYFERMOT, DUBLIN",
       "price": 240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "20 LANDEN ROAD, BALLYFERMOT, DUBLIN 10",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +537,7 @@
       "address": "76 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 253000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -537,17 +545,9 @@
       "address": "155 LANDEN RD, BALLYFERMOT, DUBLIN 10",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2019-11-19",
-      "address": "293 LANDEN RD, BALLYFERMOT, DUBLIN 10",
-      "price": 215000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 104
+  "totalTransactions": 105
 }

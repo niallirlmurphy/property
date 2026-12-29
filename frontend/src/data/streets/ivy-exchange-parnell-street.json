@@ -209,7 +209,7 @@
       "address": "71 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01XD82"
     },
     {
@@ -225,7 +225,7 @@
       "address": "47 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01W732"
     },
     {
@@ -233,7 +233,7 @@
       "address": "56 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 550000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01VN27"
     },
     {
@@ -249,7 +249,7 @@
       "address": "50 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01TP83"
     },
     {
@@ -265,7 +265,7 @@
       "address": "33 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01N528"
     },
     {
@@ -273,7 +273,7 @@
       "address": "76 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 342500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01N281"
     },
     {
@@ -281,15 +281,23 @@
       "address": "82 IVY EXCHANGE, PARNELL STREET, DUBLIN 1",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01KW35"
+    },
+    {
+      "date": "2024-01-23",
+      "address": "4 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
+      "price": 304000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "D01RY16"
     },
     {
       "date": "2024-01-23",
       "address": "129 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 224000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01RC44"
     },
     {
@@ -297,7 +305,7 @@
       "address": "163 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 354000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01PK88"
     },
     {
@@ -305,7 +313,7 @@
       "address": "2 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 234000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01AC67"
     },
     {
@@ -313,7 +321,7 @@
       "address": "201 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 283000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01RX80"
     },
     {
@@ -321,23 +329,15 @@
       "address": "209 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 314000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01CD51"
-    },
-    {
-      "date": "2024-01-23",
-      "address": "4 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
-      "price": 304000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D01RY16"
     },
     {
       "date": "2024-01-23",
       "address": "45 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 354000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01WY67"
     },
     {
@@ -345,7 +345,7 @@
       "address": "52 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 314000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01PE86"
     },
     {
@@ -353,7 +353,7 @@
       "address": "53 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 344000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01EA27"
     },
     {
@@ -361,7 +361,7 @@
       "address": "132 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 450000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01N621"
     },
     {
@@ -369,7 +369,7 @@
       "address": "36 IVY EXCHANGE, PARNELL ST, DN139868L",
       "price": 2830000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01H685"
     },
     {
@@ -377,15 +377,23 @@
       "address": "9 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 246500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01XE84"
+    },
+    {
+      "date": "2023-07-07",
+      "address": "6 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
+      "price": 330000,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": "D01PW21"
     },
     {
       "date": "2023-07-07",
       "address": "1 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01XA03"
     },
     {
@@ -393,23 +401,15 @@
       "address": "162 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01W674"
-    },
-    {
-      "date": "2023-07-07",
-      "address": "6 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
-      "price": 330000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "D01PW21"
     },
     {
       "date": "2023-07-03",
       "address": "28 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 220580,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01C438"
     },
     {
@@ -417,7 +417,7 @@
       "address": "89 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 253490,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01FK53"
     },
     {
@@ -433,7 +433,7 @@
       "address": "37 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01RK27"
     },
     {
@@ -441,7 +441,7 @@
       "address": "5 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01KP66"
     },
     {
@@ -449,7 +449,7 @@
       "address": "14 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01R894"
     },
     {
@@ -457,7 +457,7 @@
       "address": "92 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 536000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01V270"
     },
     {
@@ -473,7 +473,7 @@
       "address": "27 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01XY59"
     },
     {
@@ -481,7 +481,7 @@
       "address": "135 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01HP28"
     },
     {
@@ -489,7 +489,7 @@
       "address": "210 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01A253"
     },
     {
@@ -497,7 +497,7 @@
       "address": "102 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "D01X2X5"
     },
     {
@@ -521,7 +521,7 @@
       "address": "127 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 430000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -529,7 +529,7 @@
       "address": "131 IVY EXCHANGE, PARNELL ST, DUBLIN 1",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     }
   ],

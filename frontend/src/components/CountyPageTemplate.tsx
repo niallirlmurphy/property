@@ -17,6 +17,7 @@ import MapSearchThumb from "./MapSearchThumb";
 import ValuationCta from "./ValuationCta";
 import StreetLevelAnalysis from "./StreetLevelAnalysis";
 import CsoFigures from "./CsoFigures";
+import CensusHomes from "./CensusHomes";
 import { countySlug } from "../areas";
 
 function formatPrice(n: number | null) {
@@ -177,6 +178,7 @@ export default function CountyPageTemplate({ content }: CountyPageTemplateProps)
             )}
 
             {data.cso && <CsoFigures cso={data.cso} place={`County ${content.name}`} />}
+            {data.census && <CensusHomes census={data.census} place={`County ${content.name}`} scope={`in County ${content.name}`} />}
 
             {/* FAQs */}
             {content.faqs.length > 0 && (

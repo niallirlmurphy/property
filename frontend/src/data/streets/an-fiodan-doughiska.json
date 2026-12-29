@@ -1,9 +1,9 @@
 {
   "slug": "an-fiodan-doughiska",
   "stats": {
-    "count": 104,
+    "count": 105,
     "median": 240000,
-    "avg": 246169,
+    "avg": 247919,
     "min": 85000,
     "max": 460000,
     "firstYear": 2010,
@@ -140,14 +140,22 @@
     },
     {
       "year": 2026,
-      "count": 5,
-      "median_price": 428000,
-      "avg_price": 418100,
+      "count": 6,
+      "median_price": 429000,
+      "avg_price": 420083,
       "min_price": 340000,
       "max_price": 460000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-04",
+      "address": "18 AN FIODAN, DOUGHISKA, GALWAY",
+      "price": 430000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "H91HD6X"
+    },
     {
       "date": "2026-09-25",
       "address": "57 AN FIODAN, DOUGHISKA, GALWAY",
@@ -257,7 +265,7 @@
       "address": "12 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 320000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91EKN6"
     },
     {
@@ -289,7 +297,7 @@
       "address": "37 AN FIODAN, DOUGHISKA, GALWAY CITY",
       "price": 394000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HH5V"
     },
     {
@@ -313,7 +321,7 @@
       "address": "56 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91N6DF"
     },
     {
@@ -337,7 +345,7 @@
       "address": "31 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 388000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HHK3"
     },
     {
@@ -361,7 +369,7 @@
       "address": "127 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 272000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91K6XK"
     },
     {
@@ -377,7 +385,7 @@
       "address": "68 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91EFA4"
     },
     {
@@ -393,7 +401,7 @@
       "address": "26 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 337000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91NC2C"
     },
     {
@@ -401,7 +409,7 @@
       "address": "28 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 325000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91YDR5"
     },
     {
@@ -417,7 +425,7 @@
       "address": "67 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91NXE6"
     },
     {
@@ -425,7 +433,7 @@
       "address": "55 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 282500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91Y8PA"
     },
     {
@@ -433,7 +441,7 @@
       "address": "11 AN FIODAN, DOUGHISKA, MERLIN PARK",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91NPR8"
     },
     {
@@ -441,7 +449,7 @@
       "address": "30 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HXF6"
     },
     {
@@ -489,7 +497,7 @@
       "address": "10 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91C8VP"
     },
     {
@@ -513,7 +521,7 @@
       "address": "18 AN FIODAN, DOUGHISKA, GALWAY",
       "price": 260000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91HD6X"
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": "H91R285"
-    },
-    {
-      "date": "2020-07-31",
-      "address": "25 AN FIODAN, DOUGHISKA, GALWAY",
-      "price": 280000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 104
+  "totalTransactions": 105
 }

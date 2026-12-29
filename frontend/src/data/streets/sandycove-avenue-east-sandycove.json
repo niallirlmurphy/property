@@ -81,7 +81,7 @@
       "address": "16 SANDYCOVE AVE EAST, SANDYCOVE, DUBLIN",
       "price": 2250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96YP30"
     },
     {
@@ -113,7 +113,7 @@
       "address": "16 SANDYCOVE AVE EAST, SANDYCOVE, DUBLIN",
       "price": 1425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96YP30"
     },
     {
@@ -145,7 +145,7 @@
       "address": "1 SANDYCOVE AVE EAST, SANDYCOVE, DUBLIN",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

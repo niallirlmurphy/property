@@ -49,7 +49,7 @@
       "address": "220 Maolchnoc, Ballymoneen Road",
       "price": 502159,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "134 Maolchnoc, Ballymoneen Road",
       "price": 449411,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +97,7 @@
       "address": "135 Maolchnoc, Ballymoneen Road, Ballyburke",
       "price": 440485,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "No. 133 Maolchnoc, Ballymoneen Road, GALWAY",
       "price": 449411,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "117 Maolchnoc, Ballymoneen Road, Galway",
       "price": 400837,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -134,18 +134,18 @@
     },
     {
       "date": "2026-05-07",
-      "address": "121 Maolchnoc, Ballymoneen Road, Ballyburke",
-      "price": 440484,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2026-05-07",
       "address": "119 Maolchnoc, Ballymoneen Road, Ballyburke",
       "price": 440485,
       "bedrooms": 4,
       "propertyType": "terraced",
+      "eircode": null
+    },
+    {
+      "date": "2026-05-07",
+      "address": "121 Maolchnoc, Ballymoneen Road, Ballyburke",
+      "price": 440484,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "122 Maolchnoc, Ballymoneen Road, Galway",
       "price": 440484,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "124 Maolchnoc, Ballymoneen Road, Ballyburke",
       "price": 440484,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "112 MAOLCHNOC, BALLYMONEEN ROAD, GALWAY",
       "price": 494950,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H910V30"
     },
     {
@@ -353,7 +353,7 @@
       "address": "39 Maolchnoc, BALLYMONEEN ROAD, Ballyburke",
       "price": 288247,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "H91982V"
     },
     {

@@ -11,6 +11,7 @@ import { usePageMeta } from "../hooks/usePageMeta";
 import { shortEuro } from "../seoFigures";
 import Breadcrumbs from "../components/Breadcrumbs";
 import CsoFigures from "../components/CsoFigures";
+import CensusHomes from "../components/CensusHomes";
 
 function formatPrice(n: number | null) {
   if (n == null) return "—";
@@ -135,6 +136,7 @@ export default function EircodePage() {
           )}
 
           {baked?.cso && <CsoFigures cso={baked.cso} place={friendlyName} />}
+          {baked?.census && <CensusHomes census={baked.census} place={friendlyName} scope={`in the ${upperCode} Eircode area`} />}
 
           {data.results.length > 0 && (
             <section className="content-section">

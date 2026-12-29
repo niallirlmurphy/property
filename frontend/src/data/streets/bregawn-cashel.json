@@ -1,9 +1,9 @@
 {
   "slug": "bregawn-cashel",
   "stats": {
-    "count": 99,
+    "count": 101,
     "median": 355000,
-    "avg": 354903,
+    "avg": 355449,
     "min": 259075,
     "max": 397500,
     "firstYear": 2023,
@@ -36,14 +36,30 @@
     },
     {
       "year": 2026,
-      "count": 26,
+      "count": 28,
       "median_price": 362728,
-      "avg_price": 367894,
+      "avg_price": 368937,
       "min_price": 298902,
       "max_price": 397500
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-17",
+      "address": "112 BREGAWN, CASHEL, TIPPERARY",
+      "price": 361233,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2026-12-17",
+      "address": "117 Bregawn, Cashel",
+      "price": 312775,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
     {
       "date": "2026-09-28",
       "address": "16 BREGAWN, CASHEL, TIPPERARY",
@@ -57,7 +73,7 @@
       "address": "214 Bregawn, Cashel",
       "price": 328128,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "E25XP70"
     },
     {
@@ -70,7 +86,7 @@
     },
     {
       "date": "2026-09-09",
-      "address": "178 Bregawn, Cashel",
+      "address": "176 BREGAWN, CASHEL",
       "price": 312775,
       "bedrooms": 4,
       "propertyType": "semi-detached",
@@ -78,7 +94,7 @@
     },
     {
       "date": "2026-09-09",
-      "address": "176 BREGAWN, CASHEL",
+      "address": "178 Bregawn, Cashel",
       "price": 312775,
       "bedrooms": 4,
       "propertyType": "semi-detached",
@@ -129,7 +145,7 @@
       "address": "212 Bregawn, Cashel",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +153,7 @@
       "address": "213 Bregawn, Cashel",
       "price": 317584,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -145,7 +161,7 @@
       "address": "211 Bregawn, Cashel",
       "price": 321586,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +177,7 @@
       "address": "108 Bregawn, Cashel, County Tipperary",
       "price": 336938,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +185,7 @@
       "address": "111 Bregawn, Cashel",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +193,7 @@
       "address": "110 Bregawn, Cashel",
       "price": 314912,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -427,23 +443,7 @@
       "bedrooms": 4,
       "propertyType": "semi-detached",
       "eircode": null
-    },
-    {
-      "date": "2025-07-10",
-      "address": "89 Bregawn, Cashel",
-      "price": 308370,
-      "bedrooms": 4,
-      "propertyType": "semi-detached",
-      "eircode": null
-    },
-    {
-      "date": "2025-06-25",
-      "address": "183 Bregawn, Cashel",
-      "price": 312775,
-      "bedrooms": 4,
-      "propertyType": "semi-detached",
-      "eircode": null
     }
   ],
-  "totalTransactions": 99
+  "totalTransactions": 101
 }

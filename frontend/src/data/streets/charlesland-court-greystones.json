@@ -273,7 +273,7 @@
       "address": "216 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63CT93"
     },
     {
@@ -281,7 +281,7 @@
       "address": "251 CHARLESLAND COURT, GREYSTONES, CO WICKLOW",
       "price": 338000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63N223"
     },
     {
@@ -305,7 +305,7 @@
       "address": "183 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 477000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63XT22"
     },
     {
@@ -321,7 +321,7 @@
       "address": "161 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 327500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63N087"
     },
     {
@@ -345,7 +345,7 @@
       "address": "185 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63R668"
     },
     {
@@ -353,7 +353,7 @@
       "address": "141 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 317000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63N8Y4"
     },
     {
@@ -361,7 +361,7 @@
       "address": "148 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63A6N4"
     },
     {
@@ -369,7 +369,7 @@
       "address": "191 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63W021"
     },
     {
@@ -385,7 +385,7 @@
       "address": "215 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 390000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63WC63"
     },
     {
@@ -401,7 +401,7 @@
       "address": "240 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63Y623"
     },
     {
@@ -417,7 +417,7 @@
       "address": "253 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 315000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63V9K7"
     },
     {
@@ -433,7 +433,7 @@
       "address": "249 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63CC17"
     },
     {
@@ -457,7 +457,7 @@
       "address": "156 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 385000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63C101"
     },
     {
@@ -473,7 +473,7 @@
       "address": "169 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 360000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63K683"
     },
     {
@@ -481,7 +481,7 @@
       "address": "145 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 305000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63A837"
     },
     {
@@ -489,7 +489,7 @@
       "address": "192 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63X594"
     },
     {
@@ -497,7 +497,7 @@
       "address": "252 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63A665"
     },
     {
@@ -505,7 +505,7 @@
       "address": "187 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 416000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NW95"
     },
     {
@@ -513,7 +513,7 @@
       "address": "202 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NY36"
     },
     {
@@ -521,7 +521,7 @@
       "address": "147 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 310000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "A63N6W9"
     },
     {
@@ -529,7 +529,7 @@
       "address": "227 CHARLESLAND COURT, GREYSTONES, CO WICKLOW",
       "price": 399000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63NY01"
     },
     {
@@ -545,7 +545,7 @@
       "address": "236 CHARLESLAND COURT, GREYSTONES, WICKLOW",
       "price": 438000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A63V102"
     }
   ],

@@ -1,13 +1,13 @@
 {
   "slug": "nutley-lane-donnybrook",
   "stats": {
-    "count": 10,
-    "median": 1427500,
-    "avg": 1582500,
+    "count": 11,
+    "median": 1580000,
+    "avg": 1617727,
     "min": 1000000,
     "max": 2500000,
     "firstYear": 2015,
-    "lastYear": 2021
+    "lastYear": 2026
   },
   "trends": [
     {
@@ -41,15 +41,31 @@
       "avg_price": 1566666,
       "min_price": 1100000,
       "max_price": 1750000
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "median_price": 1970000,
+      "avg_price": 1970000,
+      "min_price": 1970000,
+      "max_price": 1970000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-18",
+      "address": "81 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
+      "price": 1970000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D04E4P5"
+    },
     {
       "date": "2021-12-09",
       "address": "45 Nutley Lane, Donnybrook",
       "price": 1629955,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -65,7 +81,7 @@
       "address": "14 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -73,7 +89,7 @@
       "address": "85 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 2500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +105,7 @@
       "address": "69 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1120000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -97,7 +113,7 @@
       "address": "18 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1580000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +121,7 @@
       "address": "43 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +129,7 @@
       "address": "45 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,9 +137,9 @@
       "address": "55 NUTLEY LANE, DONNYBROOK, DUBLIN 4",
       "price": 1000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 10
+  "totalTransactions": 11
 }

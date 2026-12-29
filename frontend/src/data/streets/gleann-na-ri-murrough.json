@@ -129,7 +129,7 @@
       "address": "225 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 375000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91P974"
     },
     {
@@ -209,7 +209,7 @@
       "address": "206 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91X3H4"
     },
     {
@@ -233,7 +233,7 @@
       "address": "175 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 187500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91ER23"
     },
     {
@@ -241,7 +241,7 @@
       "address": "128 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 218000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91RR71"
     },
     {
@@ -270,26 +270,26 @@
     },
     {
       "date": "2023-08-25",
-      "address": "260 GLEANN NA RI, MURROUGH, RENMORE",
-      "price": 253500,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2023-08-25",
       "address": "237 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 195000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91VX52"
+    },
+    {
+      "date": "2023-08-25",
+      "address": "260 GLEANN NA RI, MURROUGH, RENMORE",
+      "price": 253500,
+      "bedrooms": null,
+      "propertyType": "apartment",
+      "eircode": null
     },
     {
       "date": "2023-07-27",
       "address": "199 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 195000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91R278"
     },
     {
@@ -305,7 +305,7 @@
       "address": "126 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 205000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91KW67"
     },
     {
@@ -313,7 +313,7 @@
       "address": "64 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 235000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91PX96"
     },
     {
@@ -321,7 +321,7 @@
       "address": "18 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91DY84"
     },
     {
@@ -353,7 +353,7 @@
       "address": "21 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 205000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91YN82"
     },
     {
@@ -361,7 +361,7 @@
       "address": "227 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91P974"
     },
     {
@@ -369,7 +369,7 @@
       "address": "141 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 160000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91E1E8"
     },
     {
@@ -465,7 +465,7 @@
       "address": "21 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": "H91YN82"
     },
     {
@@ -497,7 +497,7 @@
       "address": "116 GLEANN NA RI, MURROUGH, GALWAY",
       "price": 156000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -505,7 +505,7 @@
       "address": "252 GLEANN NA RI, MURROUGH, RENMORE",
       "price": 145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -521,7 +521,7 @@
       "address": "168 GLEANN NA RI, MURROUGH, GALWAY",
       "price": 130719,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     }
   ],

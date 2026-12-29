@@ -1,9 +1,9 @@
 {
   "slug": "stepaside-park-stepaside",
   "stats": {
-    "count": 102,
+    "count": 103,
     "median": 745000,
-    "avg": 757591,
+    "avg": 759119,
     "min": 490000,
     "max": 1185000,
     "firstYear": 2010,
@@ -124,14 +124,22 @@
     },
     {
       "year": 2026,
-      "count": 1,
-      "median_price": 1150000,
-      "avg_price": 1150000,
-      "min_price": 1150000,
+      "count": 2,
+      "median_price": 1032500,
+      "avg_price": 1032500,
+      "min_price": 915000,
       "max_price": 1150000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-04",
+      "address": "176 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
+      "price": 915000,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "D18H7Y3"
+    },
     {
       "date": "2026-07-15",
       "address": "40 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
@@ -209,7 +217,7 @@
       "address": "14 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 905000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18A668"
     },
     {
@@ -265,7 +273,7 @@
       "address": "26 STEPASIDE PARK, STEPASIDE, DUBLIN",
       "price": 865000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18X892"
     },
     {
@@ -281,7 +289,7 @@
       "address": "50 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 750000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18FD92"
     },
     {
@@ -289,7 +297,7 @@
       "address": "33 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 820000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18FF21"
     },
     {
@@ -305,7 +313,7 @@
       "address": "46 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 695000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +321,7 @@
       "address": "62 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 780000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +329,7 @@
       "address": "16 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 960000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +345,7 @@
       "address": "47 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 730000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +369,7 @@
       "address": "173 Stepaside Park, Stepaside, Dublin 18",
       "price": 612335,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +417,7 @@
       "address": "169 Stepaside Park, Stepaside",
       "price": 731278,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +425,7 @@
       "address": "163 Stepaside Park, Stepaside, Dublin 18",
       "price": 731278,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +433,7 @@
       "address": "164 Stepaside Park, Stepaside, Dublin 18",
       "price": 713656,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +449,7 @@
       "address": "165 STEPASIDE PARK, STEPASIDE",
       "price": 748899,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +473,7 @@
       "address": "57 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 762500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +481,7 @@
       "address": "15 STEPASIDE PARK, STEPASIDE, DUBLIN 18",
       "price": 796000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +489,7 @@
       "address": "168 STEPASIDE PARK, STEPASIDE",
       "price": 830000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +505,7 @@
       "address": "171 Stepaside Park, Stepaside, Dublin 18",
       "price": 568282,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -523,15 +531,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2018-12-19",
-      "address": "174 Stepaside Park, Stepaside",
-      "price": 563877,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 102
+  "totalTransactions": 103
 }

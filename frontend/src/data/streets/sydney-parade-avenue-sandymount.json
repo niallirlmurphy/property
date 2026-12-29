@@ -129,7 +129,7 @@
       "address": "83 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2675000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C2N6"
     },
     {
@@ -161,7 +161,7 @@
       "address": "63 SYDNEY PARADE AVE, DUBLIN 4, DUBLIN",
       "price": 2925000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y5A4"
     },
     {
@@ -169,7 +169,7 @@
       "address": "67 SYDNEY PARADE AVE, DUBLIN 4, DUBLIN",
       "price": 1435000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04E9X6"
     },
     {
@@ -177,7 +177,7 @@
       "address": "65 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N8N4"
     },
     {
@@ -185,7 +185,7 @@
       "address": "81 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1700000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "63 SYDNEY PARADE AVE, DUBLIN 4, DUBLIN",
       "price": 2250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y5A4"
     },
     {
@@ -201,7 +201,7 @@
       "address": "27 SYDNEY PARADE AVE, DUBLIN 4, DUBLIN",
       "price": 2736800,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "69 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1560000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "79 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "63 SYDNEY PARADE AVE, DUBLIN 4, DUBLIN",
       "price": 1925000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y5A4"
     },
     {
@@ -241,7 +241,7 @@
       "address": "65 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 2100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N8N4"
     },
     {
@@ -265,7 +265,7 @@
       "address": "75 SYDNEY PARADE AVE, SANDYMOUNT, DUBLIN 4",
       "price": 1240000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "23 Sydney Parade Avenue, Sandymount",
       "price": 2225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "16B Sydney Parade Ave, Sandymount, Dublin 4",
       "price": 1575000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

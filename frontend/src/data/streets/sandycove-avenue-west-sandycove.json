@@ -105,7 +105,7 @@
       "address": "4 SANDYCOVE AVENUE WEST, SANDYCOVE, CO DUBLIN",
       "price": 1825000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A96YK23"
     },
     {
@@ -129,7 +129,7 @@
       "address": "6 SANDYCOVE AVE WEST, SANDYCOVE, DUN LAOGHAIRE",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "1 SANDYCOVE AVE WEST, SANDYCOVE, DUBLIN",
       "price": 1330000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "14 Sandycove Avenue West, Sandycove, County Dublin",
       "price": 1150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

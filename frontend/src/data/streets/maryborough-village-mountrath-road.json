@@ -313,7 +313,7 @@
       "address": "65 Maryborough village, Mountrath road",
       "price": 220260,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "119 MARYBOROUGH VILLAGE, MOUNTRATH ROAD, PORTLOISE",
       "price": 370044,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -406,19 +406,19 @@
     },
     {
       "date": "2022-10-06",
-      "address": "114 Maryborough Village, Mountrath Road, Portlaoise",
-      "price": 308370,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "R32K20T"
-    },
-    {
-      "date": "2022-10-06",
       "address": "108 Maryborough Village, Mountrath Road, Portlaoise",
       "price": 308370,
       "bedrooms": null,
       "propertyType": null,
       "eircode": "R32HNR2"
+    },
+    {
+      "date": "2022-10-06",
+      "address": "114 Maryborough Village, Mountrath Road, Portlaoise",
+      "price": 308370,
+      "bedrooms": null,
+      "propertyType": null,
+      "eircode": "R32K20T"
     },
     {
       "date": "2022-09-22",

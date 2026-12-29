@@ -1,11 +1,11 @@
 {
   "slug": "corrib-road-terenure",
   "stats": {
-    "count": 91,
-    "median": 452000,
-    "avg": 465508,
+    "count": 93,
+    "median": 465000,
+    "avg": 475024,
     "min": 150000,
-    "max": 850000,
+    "max": 996000,
     "firstYear": 2010,
     "lastYear": 2026
   },
@@ -140,14 +140,30 @@
     },
     {
       "year": 2026,
-      "count": 11,
-      "median_price": 650000,
-      "avg_price": 666909,
+      "count": 13,
+      "median_price": 680000,
+      "avg_price": 704000,
       "min_price": 515000,
-      "max_price": 850000
+      "max_price": 996000
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-07",
+      "address": "162 CORRIB RD, TERENURE, DUBLIN 6W",
+      "price": 996000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D6WPA49"
+    },
+    {
+      "date": "2026-11-13",
+      "address": "124 CORRIB RD, TERENURE, DUBLIN 6W",
+      "price": 820000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "D6WXH11"
+    },
     {
       "date": "2026-09-21",
       "address": "140 CORRIB RD, TERENURE, DUBLIN 6W",
@@ -193,7 +209,7 @@
       "address": "195 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 680000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WYX93"
     },
     {
@@ -265,7 +281,7 @@
       "address": "117 CORRIB ROAD, TERENURE, DUBLIN 6W",
       "price": 610000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WKF24"
     },
     {
@@ -273,7 +289,7 @@
       "address": "72 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 633000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WCD92"
     },
     {
@@ -281,7 +297,7 @@
       "address": "91 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 586000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WP260"
     },
     {
@@ -289,7 +305,7 @@
       "address": "102 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 555000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WX371"
     },
     {
@@ -297,7 +313,7 @@
       "address": "137 CORRIB RD, TERENURE, DUBLIN",
       "price": 600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WVY92"
     },
     {
@@ -313,7 +329,7 @@
       "address": "83 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WAD78"
     },
     {
@@ -329,7 +345,7 @@
       "address": "163 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 530000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WDF88"
     },
     {
@@ -345,7 +361,7 @@
       "address": "178 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WE379"
     },
     {
@@ -353,7 +369,7 @@
       "address": "129 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 492000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WFH52"
     },
     {
@@ -361,7 +377,7 @@
       "address": "109 CORRIB RD, TERENURE, DUBLIN 6",
       "price": 535000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WPX98"
     },
     {
@@ -369,7 +385,7 @@
       "address": "123 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 515000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WW896"
     },
     {
@@ -377,7 +393,7 @@
       "address": "166 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 625000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WV564"
     },
     {
@@ -385,7 +401,7 @@
       "address": "95 CORRIB ROAD, TERENURE, DUBLIN 6W",
       "price": 483000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WF654"
     },
     {
@@ -401,7 +417,7 @@
       "address": "184 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 491000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +425,7 @@
       "address": "61 CORRIB RD, TERENURE, DUBLIN",
       "price": 452000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +433,7 @@
       "address": "180 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +441,7 @@
       "address": "151 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +449,7 @@
       "address": "146 CORRIB ROAD, TERENURE, DUBLIN 6W",
       "price": 440000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +457,7 @@
       "address": "205 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 420000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +465,7 @@
       "address": "66 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 465000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +473,7 @@
       "address": "135 CORRIB RD, TERENURE, DUBLIN",
       "price": 415000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -465,7 +481,7 @@
       "address": "57 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -473,7 +489,7 @@
       "address": "77 CORRIB RD, TERENURE, DUBLIN 6",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -481,7 +497,7 @@
       "address": "131 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 637000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -489,7 +505,7 @@
       "address": "7 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 482000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -497,7 +513,7 @@
       "address": "153 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -505,7 +521,7 @@
       "address": "58 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 479000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -513,7 +529,7 @@
       "address": "97 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 470000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D6WF767"
     },
     {
@@ -521,7 +537,7 @@
       "address": "110 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 556000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,25 +545,9 @@
       "address": "15 CORRIB RD, TERENURE, DUBLIN 6W",
       "price": 505000,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2019-06-07",
-      "address": "156 CORRIB RD, TERENURE, DUBLIN 6W",
-      "price": 450000,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2019-01-07",
-      "address": "173 CORRIB RD, TERENURE, DUBLIN 6W",
-      "price": 495000,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
-  "totalTransactions": 91
+  "totalTransactions": 93
 }

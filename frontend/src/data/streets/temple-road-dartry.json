@@ -65,7 +65,7 @@
       "address": "48 TEMPLE RD, DARTRY, DUBLIN 6",
       "price": 5055000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06TH92"
     },
     {
@@ -89,7 +89,7 @@
       "address": "12 TEMPLE RD, DARTRY, DUBLIN 6",
       "price": 1950000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06X680"
     },
     {
@@ -105,7 +105,7 @@
       "address": "22 TEMPLE RD, DARTRY, DUBLIN 6",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "16 TEMPLE ROAD, DARTRY",
       "price": 1600000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

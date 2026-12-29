@@ -41,7 +41,7 @@
       "address": "37 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91K7KF"
     },
     {
@@ -49,7 +49,7 @@
       "address": "40 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -57,7 +57,7 @@
       "address": "56 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -65,7 +65,7 @@
       "address": "75 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 351000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91P8KN"
     },
     {
@@ -73,7 +73,7 @@
       "address": "83 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91KN0V"
     },
     {
@@ -81,7 +81,7 @@
       "address": "35 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "66 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 271366,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91HPP3"
     },
     {
@@ -97,7 +97,7 @@
       "address": "45 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "38  Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "47 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "54  Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "46 Elder Walk, Summerfields, Kilbarry",
       "price": 301564,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,31 +137,31 @@
       "address": "64 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 271365,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91K75A"
-    },
-    {
-      "date": "2024-09-09",
-      "address": "65 ELDER WALK, SUMMERFIELDS, KILBARRY",
-      "price": 271366,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "X91E20X"
     },
     {
       "date": "2024-09-09",
       "address": "48 Elder Walk, Summerfields, Kilbarry",
       "price": 260852,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
+    },
+    {
+      "date": "2024-09-09",
+      "address": "65 ELDER WALK, SUMMERFIELDS, KILBARRY",
+      "price": 271366,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "X91E20X"
     },
     {
       "date": "2024-09-05",
       "address": "39 Elder Walk, Summerfields",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "59 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 308000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91TV2W"
     },
     {
@@ -177,7 +177,7 @@
       "address": "34 Elder Walk, Summerfields, Kilbarry",
       "price": 265696,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "23 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 271365,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91PP8Y"
     },
     {
@@ -193,7 +193,7 @@
       "address": "33 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "67 Elder Walk, Summerfields",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "31 Elder Walk, Summerfields, Kilbarry",
       "price": 265198,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "63 Elder Walk, Summerfields, Kilbarry",
       "price": 271366,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91V9TP"
     },
     {
@@ -225,7 +225,7 @@
       "address": "22 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91H9NW"
     },
     {
@@ -233,7 +233,7 @@
       "address": "36 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "21 Elder Walk, Summerfields, Kilbarry",
       "price": 260853,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91KCW7"
     },
     {
@@ -249,7 +249,7 @@
       "address": "26 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 271366,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91FWE5"
     },
     {
@@ -257,7 +257,7 @@
       "address": "14 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91NWY9"
     },
     {
@@ -265,31 +265,31 @@
       "address": "68 ELDER WALK, SUMMERFIELDS, KILBARRY",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91E37D"
-    },
-    {
-      "date": "2024-06-17",
-      "address": "62 Elder Walk, Summerfields, KIlbarry",
-      "price": 271366,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "X91DE2H"
     },
     {
       "date": "2024-06-17",
       "address": "12 Elder Walk, Summerfields, Kilbarry",
       "price": 260853,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91AK6F"
+    },
+    {
+      "date": "2024-06-17",
+      "address": "62 Elder Walk, Summerfields, KIlbarry",
+      "price": 271366,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "X91DE2H"
     },
     {
       "date": "2024-06-10",
       "address": "37 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91K7KF"
     },
     {
@@ -297,7 +297,7 @@
       "address": "39 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,15 +305,7 @@
       "address": "40 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-06-10",
-      "address": "45 Elder Walk, Summerfields, Kilbarry",
-      "price": 265695,
-      "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +313,15 @@
       "address": "46 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-06-10",
+      "address": "45 Elder Walk, Summerfields, Kilbarry",
+      "price": 265695,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "47 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -337,7 +337,7 @@
       "address": "48 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -345,7 +345,7 @@
       "address": "38 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,47 +353,31 @@
       "address": "28 Elder Walk, Summerfields, Kilbarry",
       "price": 271366,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91Y1KV"
-    },
-    {
-      "date": "2024-05-29",
-      "address": "3 Elder Walk, Summerfields, Kilbarry",
-      "price": 260853,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "X91NFV3"
     },
     {
       "date": "2024-05-29",
       "address": "11 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "X91PK2K"
     },
     {
-      "date": "2024-05-10",
-      "address": "54 Elder Walk, Summerfields, Kilbarry",
-      "price": 265695,
+      "date": "2024-05-29",
+      "address": "3 Elder Walk, Summerfields, Kilbarry",
+      "price": 260853,
       "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2024-05-10",
-      "address": "31 Elder Walk, Summerfields, Kilbarry",
-      "price": 265695,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
+      "propertyType": "house",
+      "eircode": "X91NFV3"
     },
     {
       "date": "2024-05-10",
       "address": "34 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +385,23 @@
       "address": "35 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-05-10",
+      "address": "54 Elder Walk, Summerfields, Kilbarry",
+      "price": 265695,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2024-05-10",
+      "address": "31 Elder Walk, Summerfields, Kilbarry",
+      "price": 265695,
+      "bedrooms": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "36 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "56 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "33 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "32 Elder Walk, Summerfields, Kilbarry",
       "price": 265695,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -105,7 +105,7 @@
       "address": "22 ST THOMAS RD, MOUNT MERRION, DUBLIN",
       "price": 1190000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -113,7 +113,7 @@
       "address": "26 ST THOMAS RD, MOUNT MERRION, DUBLIN",
       "price": 860000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "20 ST THOMAS RD, MOUNT MERRION, DUBLIN",
       "price": 1500000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "4 St Thomas Road, Mount Merrion",
       "price": 735000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

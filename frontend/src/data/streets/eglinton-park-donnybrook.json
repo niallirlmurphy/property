@@ -89,7 +89,7 @@
       "address": "8 EGLINTON PARK, DONNYBROOK, DUBLIN 4",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A8N8"
     },
     {
@@ -121,7 +121,7 @@
       "address": "20 EGLINTON PARK, DONNYBROOK, DUBLIN 4",
       "price": 900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04N8K1"
     },
     {
@@ -161,7 +161,7 @@
       "address": "16 EGLINTON PARK, DONNYBROOK, DUBLIN 4",
       "price": 990000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "22 EGLINTON PARK, DONNYBROOK, DUBLIN 4",
       "price": 520000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {

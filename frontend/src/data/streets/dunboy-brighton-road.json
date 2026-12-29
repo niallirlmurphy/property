@@ -89,7 +89,7 @@
       "address": "2 DUNBOY, BRIGHTON RD, FOXROCK DUBLIN 18",
       "price": 1410000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D18R1W3"
     },
     {
@@ -129,7 +129,7 @@
       "address": "9 Dunboy, Brighton Road, Foxrock",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

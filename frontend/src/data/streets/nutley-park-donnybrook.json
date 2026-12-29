@@ -113,7 +113,7 @@
       "address": "5 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 2800555,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C2X7"
     },
     {
@@ -121,7 +121,7 @@
       "address": "48 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1975333,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04X8C0"
     },
     {
@@ -137,7 +137,7 @@
       "address": "36 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1400000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04R6P3"
     },
     {
@@ -145,7 +145,7 @@
       "address": "9 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A4T0"
     },
     {
@@ -153,7 +153,7 @@
       "address": "34 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "44 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1280000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,7 +169,7 @@
       "address": "6 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -177,7 +177,7 @@
       "address": "50 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1210000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -185,7 +185,7 @@
       "address": "5 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1865000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -193,7 +193,7 @@
       "address": "22 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1900000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -201,7 +201,7 @@
       "address": "7 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1475000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "3 Nutley Park, Donnybrook",
       "price": 1425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "22 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1100000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "54 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "22 NUTLEY PARK, DONNYBROOK, DUBLIN 4",
       "price": 950000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "29 Nutley Park, Donnybrook",
       "price": 902000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "17 nutley park, donnybrook, dublin 4",
       "price": 800000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "58  Nutley Park, Donnybrook",
       "price": 425000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -113,7 +113,7 @@
       "address": "1 FITZWILLIAM SQUARE, DUBLIN 2, D02XY95",
       "price": 2080000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -137,7 +137,7 @@
       "address": "56 Fitzwilliam Square, Dublin 2",
       "price": 300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -145,7 +145,7 @@
       "address": "2 Fitzwilliam Square, Dublin 2",
       "price": 3200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "24 Fitzwilliam Square, Dublin 2",
       "price": 2650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "apartment",
       "eircode": null
     },
     {

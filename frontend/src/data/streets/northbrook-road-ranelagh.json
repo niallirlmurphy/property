@@ -97,7 +97,7 @@
       "address": "21 NORTHBROOK RD, RANELAGH, DUBLIN 6",
       "price": 2230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D06Y957"
     },
     {
@@ -105,7 +105,7 @@
       "address": "25 NORTHBROOK ROAD, RANELAGH, DUBLIN 6",
       "price": 1926000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -121,7 +121,7 @@
       "address": "24 NORTHBROOK ROAD, RANELAGH, DUBLIN 6",
       "price": 2355000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -153,7 +153,7 @@
       "address": "3 Northbrook Road, Ranelagh, Dublin 6",
       "price": 1890000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -161,7 +161,7 @@
       "address": "23 Northbrook Road, Ranelagh",
       "price": 2050000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

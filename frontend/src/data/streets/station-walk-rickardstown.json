@@ -81,7 +81,7 @@
       "address": "327 Station Walk, Rickardstown, Newbridge",
       "price": 458150,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -89,7 +89,7 @@
       "address": "328 Station Walk, Rickardstown, Newbridge",
       "price": 422907,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -105,7 +105,7 @@
       "address": "344 Station Walk, Rickardstown, Newbridge",
       "price": 418502,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -134,6 +134,14 @@
     },
     {
       "date": "2025-04-07",
+      "address": "346 Station Walk, Rickardstown, Newbridge",
+      "price": 418502,
+      "bedrooms": 3,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2025-04-07",
       "address": "333 Station Walk, Rickardstown, Newbridge",
       "price": 454125,
       "bedrooms": 4,
@@ -141,27 +149,11 @@
       "eircode": null
     },
     {
-      "date": "2025-04-07",
-      "address": "346 Station Walk, Rickardstown, Newbridge",
-      "price": 418502,
-      "bedrooms": 3,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
       "date": "2025-04-04",
       "address": "342 Station Walk, Rickardstown, Newbridge",
       "price": 418502,
       "bedrooms": 3,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2025-04-03",
-      "address": "5 Station Walk, Rickardstown, Newbridge",
-      "price": 422907,
-      "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -169,6 +161,14 @@
       "address": "364 Station Walk, Rickardstown, Newbridge",
       "price": 422907,
       "bedrooms": 4,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2025-04-03",
+      "address": "5 Station Walk, Rickardstown, Newbridge",
+      "price": 422907,
+      "bedrooms": 3,
       "propertyType": "house",
       "eircode": null
     },
@@ -185,7 +185,7 @@
       "address": "360 Station Walk, Rickardstown, Newbridge",
       "price": 414097,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -214,14 +214,6 @@
     },
     {
       "date": "2025-03-27",
-      "address": "363 Station Walk, Rickardstown, Newbridge",
-      "price": 414100,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": "W12XE06"
-    },
-    {
-      "date": "2025-03-27",
       "address": "337 Station Walk, Rickardstown, Newbridge",
       "price": 462555,
       "bedrooms": 4,
@@ -229,11 +221,19 @@
       "eircode": null
     },
     {
+      "date": "2025-03-27",
+      "address": "363 Station Walk, Rickardstown, Newbridge",
+      "price": 414100,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "W12XE06"
+    },
+    {
       "date": "2025-03-26",
       "address": "357 Station Walk, Rickardstown, Newbridge",
       "price": 414096,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "326 Station Walk, Rickardstown, Newbridge",
       "price": 409691,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -273,7 +273,7 @@
       "address": "358 Station Walk, Rickardstown, Newbridge",
       "price": 414097,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,15 @@
       "address": "348 Station Walk, Rickardstown, Newbridge",
       "price": 400881,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
+      "eircode": null
+    },
+    {
+      "date": "2025-03-05",
+      "address": "350 Station Walk, Rickardstown, Newbridge",
+      "price": 400881,
+      "bedrooms": 3,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -293,11 +301,11 @@
       "eircode": null
     },
     {
-      "date": "2025-03-05",
-      "address": "350 Station Walk, Rickardstown, Newbridge",
-      "price": 400881,
+      "date": "2025-03-03",
+      "address": "356 Station Walk, Rickardstown, Newbridge",
+      "price": 409692,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,15 +313,7 @@
       "address": "359 Station Walk, Rickardstown, Newbridge",
       "price": 414097,
       "bedrooms": 3,
-      "propertyType": null,
-      "eircode": null
-    },
-    {
-      "date": "2025-03-03",
-      "address": "356 Station Walk, Rickardstown, Newbridge",
-      "price": 409692,
-      "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -321,7 +321,7 @@
       "address": "307 Station Walk, Rickardstown, Newbridge",
       "price": 449339,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -329,7 +329,7 @@
       "address": "No. 355  Station Walk, Rickardstown, Newbridge  Co. Kildare",
       "price": 409691,
       "bedrooms": 3,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -353,7 +353,7 @@
       "address": "308 Station Walk, Rickardstown, Newbridge",
       "price": 392070,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -361,7 +361,7 @@
       "address": "323 Station Walk, Rickardstown, Newbridge",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -369,7 +369,7 @@
       "address": "324 Station Walk, Rickardstown, Newbridge",
       "price": 449339,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -377,7 +377,7 @@
       "address": "314 Station Walk, Rickardstown, Newbridge",
       "price": 400881,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -385,7 +385,7 @@
       "address": "320 Station Walk, Rickardstown, Newbridge",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -393,7 +393,7 @@
       "address": "312 Station Walk, Rickardstown, Newbridge",
       "price": 455000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -401,7 +401,7 @@
       "address": "311 Station Walk, Rickardstown, Newbridge",
       "price": 400811,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -409,7 +409,7 @@
       "address": "315 Station Walk, Rickardstown, Newbridge",
       "price": 361233,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -417,7 +417,7 @@
       "address": "310 Station Walk, Rickardstown, Newbridge",
       "price": 400881,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -425,7 +425,7 @@
       "address": "325 Station Walk, Rickardstown, Newbridge",
       "price": 396475,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -433,7 +433,7 @@
       "address": "318 Station Walk, Rickardstown, Newbridge",
       "price": 325991,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -441,7 +441,7 @@
       "address": "313 Station Walk, Rickardstown, Newbridge",
       "price": 400881,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -449,7 +449,7 @@
       "address": "302 Station Walk, Rickardstown, Newbridge",
       "price": 405286,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -457,7 +457,7 @@
       "address": "289 Station Walk, Rickardstown, Newbridge",
       "price": 394273,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

@@ -49,7 +49,7 @@
       "address": "14 Dargle Demesne, Enniskerry",
       "price": 1563877,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "A98E2Y3"
     },
     {
@@ -65,7 +65,7 @@
       "address": "16 Dargle Demesne, Enniskerry",
       "price": 1365638,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -73,7 +73,7 @@
       "address": "8 Dargle Demesne, Enniskerry, Co. Wicklow",
       "price": 1581498,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -129,7 +129,7 @@
       "address": "2 DARGLE DEMESNE, ENNISKERRY, CO. WICKLOW",
       "price": 1101320,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],

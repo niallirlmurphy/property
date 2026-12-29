@@ -1,9 +1,9 @@
 {
   "slug": "the-sycamores-edenderry",
   "stats": {
-    "count": 94,
-    "median": 181250,
-    "avg": 199125,
+    "count": 95,
+    "median": 181500,
+    "avg": 200134,
     "min": 65000,
     "max": 380000,
     "firstYear": 2010,
@@ -140,20 +140,28 @@
     },
     {
       "year": 2026,
-      "count": 9,
-      "median_price": 280000,
-      "avg_price": 279694,
+      "count": 10,
+      "median_price": 287500,
+      "avg_price": 281225,
       "min_price": 176250,
       "max_price": 380000
     }
   ],
   "transactions": [
     {
+      "date": "2026-11-19",
+      "address": "41 THE SYCAMORES, EDENDERRY, OFFALY",
+      "price": 295000,
+      "bedrooms": null,
+      "propertyType": "house",
+      "eircode": "R45YV06"
+    },
+    {
       "date": "2026-10-30",
       "address": "287 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 176250,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45KD92"
     },
     {
@@ -201,7 +209,7 @@
       "address": "276 THE SYCAMORES, EDENDERRY, CO OFFALY",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45Y921"
     },
     {
@@ -209,7 +217,7 @@
       "address": "291 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 226000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45ER81"
     },
     {
@@ -297,7 +305,7 @@
       "address": "108 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 380000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45XP70"
     },
     {
@@ -305,7 +313,7 @@
       "address": "195B THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 307000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45PF83"
     },
     {
@@ -313,7 +321,7 @@
       "address": "71 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 265000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45XP66"
     },
     {
@@ -321,7 +329,7 @@
       "address": "250 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 246500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45A896"
     },
     {
@@ -329,7 +337,7 @@
       "address": "290 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45AE71"
     },
     {
@@ -337,7 +345,7 @@
       "address": "281 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 253000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45K795"
     },
     {
@@ -345,7 +353,7 @@
       "address": "150 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45KV24"
     },
     {
@@ -353,7 +361,7 @@
       "address": "87 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45H796"
     },
     {
@@ -361,7 +369,7 @@
       "address": "44 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45EA22"
     },
     {
@@ -369,7 +377,7 @@
       "address": "285 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 252500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45H970"
     },
     {
@@ -377,7 +385,7 @@
       "address": "310 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 180000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45RX37"
     },
     {
@@ -385,7 +393,7 @@
       "address": "307 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 159000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45YD51"
     },
     {
@@ -393,7 +401,7 @@
       "address": "277 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 230000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45FD78"
     },
     {
@@ -401,7 +409,7 @@
       "address": "8 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 340000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45EY23"
     },
     {
@@ -409,7 +417,7 @@
       "address": "129 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 220000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45Y726"
     },
     {
@@ -417,7 +425,7 @@
       "address": "46 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45CD50"
     },
     {
@@ -433,7 +441,7 @@
       "address": "17 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 215000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45VF86"
     },
     {
@@ -441,7 +449,7 @@
       "address": "50 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 145000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45VH27"
     },
     {
@@ -449,7 +457,7 @@
       "address": "305 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 181000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45NP44"
     },
     {
@@ -457,7 +465,7 @@
       "address": "97 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 217000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45F765"
     },
     {
@@ -465,7 +473,7 @@
       "address": "164 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 273000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45R861"
     },
     {
@@ -473,7 +481,7 @@
       "address": "306 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45AH79"
     },
     {
@@ -481,7 +489,7 @@
       "address": "11 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 290000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45Y339"
     },
     {
@@ -489,7 +497,7 @@
       "address": "19 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 225000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45YP64"
     },
     {
@@ -497,7 +505,7 @@
       "address": "32 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 152873,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "R45PX43"
     },
     {
@@ -505,7 +513,7 @@
       "address": "308 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 137500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -521,7 +529,7 @@
       "address": "45 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 175000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -529,7 +537,7 @@
       "address": "279 THE SYCAMORES, EDENDERRY, OFFALY",
       "price": 177500,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -539,15 +547,7 @@
       "bedrooms": null,
       "propertyType": null,
       "eircode": null
-    },
-    {
-      "date": "2020-11-26",
-      "address": "181 THE SYCAMORES, EDENDERRY, OFFALY",
-      "price": 123597,
-      "bedrooms": null,
-      "propertyType": null,
-      "eircode": null
     }
   ],
-  "totalTransactions": 94
+  "totalTransactions": 95
 }

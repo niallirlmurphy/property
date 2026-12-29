@@ -113,7 +113,7 @@
       "address": "25 NUTLEY AVE, DONNYBROOK, DUBLIN",
       "price": 3000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y1F8"
     },
     {
@@ -169,7 +169,7 @@
       "address": "17 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1850000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C3Y4"
     },
     {
@@ -177,7 +177,7 @@
       "address": "57 NUTLEY AVE, BALLSBRIDGE, DUBLIN 4",
       "price": 1275000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A2A3"
     },
     {
@@ -185,7 +185,7 @@
       "address": "19 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1395000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04A9W8"
     },
     {
@@ -201,7 +201,7 @@
       "address": "60 NUTLEY AVE, BALLSBRIDGE, DUBLIN",
       "price": 2300000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -209,7 +209,7 @@
       "address": "2 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1150000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -217,7 +217,7 @@
       "address": "59 NUTLEY AVE, BALLSBRIDGE, DUBLIN 4",
       "price": 1350000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -225,7 +225,7 @@
       "address": "18 NUTLEY AVE, BALLSBRIDGE, DUBLIN 4",
       "price": 2000000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -233,7 +233,7 @@
       "address": "6 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1200000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -241,7 +241,7 @@
       "address": "34 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1650000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -249,7 +249,7 @@
       "address": "9 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1615000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -257,7 +257,7 @@
       "address": "25 NUTLEY AVE, DONNYBROOK, DUBLIN",
       "price": 2160000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04Y1F8"
     },
     {
@@ -265,7 +265,7 @@
       "address": "17 NUTLEY AVE, DONNYBROOK, DUBLIN 4",
       "price": 1250000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": "D04C3Y4"
     },
     {
@@ -273,7 +273,7 @@
       "address": "55 Nutley Avenue, Ballsbridge",
       "price": 1665000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -281,7 +281,7 @@
       "address": "50 Nutley Avenue, Donnybrook",
       "price": 1040000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -289,7 +289,7 @@
       "address": "3 Nutley Ave, donnybrook",
       "price": 1025000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -297,7 +297,7 @@
       "address": "65 Nutley Avenue, Donnybrook",
       "price": 835000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -305,7 +305,7 @@
       "address": "42 Nutley Avenue, Ballsbridge, Dublin 4",
       "price": 732000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     },
     {
@@ -313,7 +313,7 @@
       "address": "28 Nutley Avenue, Ballsbridge",
       "price": 1030000,
       "bedrooms": null,
-      "propertyType": null,
+      "propertyType": "house",
       "eircode": null
     }
   ],
