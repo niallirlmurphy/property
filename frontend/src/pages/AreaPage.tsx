@@ -14,6 +14,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import MapSearchThumb from "../components/MapSearchThumb";
 import { developmentsForArea } from "../developments";
 import { greenwaysForArea } from "../greenways";
+import { Bike } from "lucide-react";
 import CsoFigures from "../components/CsoFigures";
 import CensusHomes from "../components/CensusHomes";
 import { AreaFaq, AreaYearTable, areaFacts } from "../components/AreaInsights";
@@ -148,6 +149,17 @@ export default function AreaPage() {
             </section>
           )}
 
+          {greenwaysForArea(config.slug).map(g => (
+            <aside key={g.path} className="greenway-cta" aria-label={g.name}>
+              <div className="greenway-cta-icon" aria-hidden="true"><Bike size={28} /></div>
+              <div className="greenway-cta-text">
+                <h2>{g.name}</h2>
+                <p>{g.blurb}.</p>
+              </div>
+              <Link to={g.path} className="greenway-cta-button">Explore the greenway →</Link>
+            </aside>
+          ))}
+
           {data.cso && <CsoFigures cso={data.cso} place={config.name} areaNote />}
 
           {data.census && <CensusHomes census={data.census} place={config.name} scope={`within ${config.radius_km} km of ${config.name}`} />}
@@ -191,17 +203,6 @@ export default function AreaPage() {
                   <li key={d.slug}>
                     <Link to={`/development/${d.slug}`}>{d.name}, {d.area}</Link>: sold prices, schools and transport
                   </li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          {greenwaysForArea(config.slug).length > 0 && (
-            <section className="content-section">
-              <h2>Greenways from {config.name}</h2>
-              <ul>
-                {greenwaysForArea(config.slug).map(g => (
-                  <li key={g.path}><Link to={g.path}>{g.name}</Link>: {g.blurb}</li>
                 ))}
               </ul>
             </section>

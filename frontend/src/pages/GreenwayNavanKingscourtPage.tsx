@@ -246,10 +246,19 @@ export default function GreenwayNavanKingscourtPage() {
     <>
       {meta}
       <PageHeader title="Navan to Kingscourt Greenway" titleAsHeading={false} />
-      <div className="content-page">
-        <Breadcrumbs items={crumbs} />
-        <h1>Navan to Kingscourt Greenway</h1>
-        <p className="content-intro">
+      <div className="article-shell">
+      <header className="article-header">
+        <div className="article-header-inner">
+          <Breadcrumbs items={crumbs} />
+          <div className="article-tags"><span>Greenway guide</span><span>County Meath</span><span>County Cavan</span></div>
+          <h1>Navan to Kingscourt Greenway</h1>
+          <div className="article-meta">
+            <span>HomeIQ</span><span>•</span><span>Updated December 2026</span><span>•</span><span>8 min read</span>
+          </div>
+        </div>
+      </header>
+      <article className="article-body">
+        <p className="article-lead">
           The <strong>Boyne Valley to Lakelands Greenway</strong> runs for about 30 km from Navan, Co. Meath, to
           Kingscourt, Co. Cavan, along the old Navan and Kingscourt railway. Built by Meath County Council, it was
           completed and officially opened on 12 May 2024. It is traffic-free and almost flat, and passes the villages
@@ -265,7 +274,7 @@ export default function GreenwayNavanKingscourtPage() {
           <div className="stat-card"><span>Fully open</span><strong>May 2024</strong></div>
         </div>
 
-        <section className="content-section">
+        <section>
           <h2>Route Map</h2>
           <p>
             The green line is the trail as mapped on OpenStreetMap. Click a marker for the distance from Navan.
@@ -287,7 +296,7 @@ export default function GreenwayNavanKingscourtPage() {
           </p>
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Sections and Distances</h2>
           <div style={{ overflowX: "auto" }}>
             <table className="sales-table">
@@ -306,7 +315,7 @@ export default function GreenwayNavanKingscourtPage() {
           </p>
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Elevation</h2>
           <p>
             Because it follows a railway, the greenway never climbs steeply. It rises gently from Navan to its
@@ -315,7 +324,7 @@ export default function GreenwayNavanKingscourtPage() {
           <ElevationProfile />
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Along the Way</h2>
           <h3>Navan and Blackwater Park (km 0)</h3>
           <p>
@@ -356,7 +365,7 @@ export default function GreenwayNavanKingscourtPage() {
           </p>
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>History: From Railway to Greenway</h2>
           <div style={{ overflowX: "auto" }}>
             <table className="sales-table">
@@ -372,7 +381,7 @@ export default function GreenwayNavanKingscourtPage() {
           </p>
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Homes Near the Greenway</h2>
           <p>
             See sold prices in <Link to="/area/navan">Navan</Link>, or browse{" "}
@@ -384,12 +393,12 @@ export default function GreenwayNavanKingscourtPage() {
           </p>
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Navan to Kingscourt Greenway: Questions</h2>
           <AreaFaq faq={FAQ} />
         </section>
 
-        <section className="content-section">
+        <section>
           <h2>Sources</h2>
           <ul>
             <li><a href={SOURCES.dbv} target="_blank" rel="noopener noreferrer">Discover Boyne Valley</a>: sections, Park Beo facilities, cafés</li>
@@ -403,6 +412,7 @@ export default function GreenwayNavanKingscourtPage() {
             2014–2018, provided under COPERNICUS by the European Union and ESA), via Open-Meteo. Illustrations: HomeIQ.
           </p>
         </section>
+      </article>
       </div>
       <Footer />
     </>
