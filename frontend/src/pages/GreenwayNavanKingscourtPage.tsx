@@ -41,14 +41,14 @@ const SECTIONS: [string, string, number][] = [
   ["Kilmainhamwood Station", "Kingscourt", 7.1],
 ];
 
-// Property search for each place in the sections table. Queries checked against /search:
-// plain "Castletown" lands on Castleknock, so it uses the full name Castletown Kilpatrick.
+// Property search for each place in the sections table (all in Meath except Kingscourt).
+// "Castletown, Meath" is a MANUAL_PLACES entry in scripts/build_places.py.
 const PLACE_SEARCH: Record<string, [string, string]> = {
   "Blackwater Park, Navan": ["Navan", "Meath"],
   "Gibbstown Station": ["Gibbstown", "Meath"],
   "Wilkinstown": ["Wilkinstown", "Meath"],
-  "Castletown (south entrance)": ["Castletown Kilpatrick", "Meath"],
-  "Castletown (north entrance)": ["Castletown Kilpatrick", "Meath"],
+  "Castletown (south entrance)": ["Castletown", "Meath"],
+  "Castletown (north entrance)": ["Castletown", "Meath"],
   "Nobber Station": ["Nobber", "Meath"],
   "Kilmainhamwood Station": ["Kilmainhamwood", "Meath"],
   "Kingscourt": ["Kingscourt", "Cavan"],

@@ -43,6 +43,7 @@ MANUAL_PLACES = [
     ("dugort", "Mayo", 54.00965, -10.02500),        # village on Achill Island; both spellings
     ("doogort", "Mayo", 54.00965, -10.02500),
     ("staplestown", "Kildare", 53.3299, -6.7684),   # village near Donadea; 15 sales (2026-10-31)
+    ("castletown", "Meath", 53.77836, -6.72096),    # Castletown Kilpatrick village; greenway stop (2026-12-29)
     # Dundrum's own sales centre (places 'dundrum', Dublin, 1,847 sales); Mapbox agrees
     # within 90 m. "Dundrum village" otherwise matched Dundrum, Tipperary (2026-11-22).
     ("dundrum town centre", "Dublin", 53.287545, -6.243182),
