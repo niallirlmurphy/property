@@ -149,16 +149,7 @@ export default function AreaPage() {
             </section>
           )}
 
-          {greenwaysForArea(config.slug).map(g => (
-            <aside key={g.path} className="greenway-cta" aria-label={g.name}>
-              <div className="greenway-cta-icon" aria-hidden="true"><Bike size={28} /></div>
-              <div className="greenway-cta-text">
-                <h2>{g.name}</h2>
-                <p>{g.blurb}.</p>
-              </div>
-              <Link to={g.path} className="greenway-cta-button">Explore the greenway →</Link>
-            </aside>
-          ))}
+          {greenwaysForArea(config.slug).length > 0 && <ValuationCta place={config.name} />}
 
           {data.cso && <CsoFigures cso={data.cso} place={config.name} areaNote />}
 
@@ -208,7 +199,20 @@ export default function AreaPage() {
             </section>
           )}
 
-          <ValuationCta place={config.name} />
+          {greenwaysForArea(config.slug).length > 0 ? (
+            greenwaysForArea(config.slug).map(g => (
+              <aside key={g.path} className="greenway-cta" aria-label={g.name}>
+                <div className="greenway-cta-icon" aria-hidden="true"><Bike size={28} /></div>
+                <div className="greenway-cta-text">
+                  <h2>{g.name}</h2>
+                  <p>{g.blurb}.</p>
+                </div>
+                <Link to={g.path} className="greenway-cta-button">Explore the greenway →</Link>
+              </aside>
+            ))
+          ) : (
+            <ValuationCta place={config.name} />
+          )}
 
           {areaStreets.length > 0 && (
             <section className="content-section">

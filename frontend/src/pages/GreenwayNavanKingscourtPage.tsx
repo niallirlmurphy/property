@@ -275,6 +275,17 @@ export default function GreenwayNavanKingscourtPage() {
           <div className="stat-card"><span>Surface</span><strong>Asphalt &amp; stone</strong></div>
           <div className="stat-card"><span>Highest point</span><strong>≈ 80 m</strong></div>
           <div className="stat-card"><span>Fully open</span><strong>May 2024</strong></div>
+          {[
+            { label: "Start: Blackwater Park, Navan", stop: STOPS[0] },
+            { label: "End: Kingscourt", stop: STOPS[STOPS.length - 1] },
+          ].map(({ label, stop }) => (
+            <div key={label} className="stat-card greenway-coords">
+              <span>{label}</span>
+              <strong>{stop.lat.toFixed(5)}, {stop.lon.toFixed(5)}</strong>
+              <a href={`https://www.openstreetmap.org/?mlat=${stop.lat}&mlon=${stop.lon}#map=16/${stop.lat}/${stop.lon}`}
+                target="_blank" rel="noopener noreferrer">View on map</a>
+            </div>
+          ))}
         </div>
 
         <section>
