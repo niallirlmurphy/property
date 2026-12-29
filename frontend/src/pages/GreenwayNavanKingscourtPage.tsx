@@ -12,6 +12,7 @@ import type { GreenwayStop } from "../components/GreenwayMap";
 const GreenwayMap = lazy(() => import("../components/GreenwayMap"));
 
 const PATH = "/greenways/navankingscourt";
+const GPX = "/greenways/navan-kingscourt-greenway.gpx";
 const LINE = route.line as [number, number][];
 // 3-point moving average: the 90 m elevation model picks up cuttings and embankments
 const RAW_PROFILE = route.profile as [number, number][];
@@ -66,6 +67,8 @@ const FAQ = [
     a: "Park Beo in Wilkinstown, about 8 km from Navan, is the main hub, with parking, accessible toilets, picnic areas, bike hire (including e-bikes), a bike service area and a coffee trailer." },
   { q: "Is the Navan to Kingscourt Greenway hilly?",
     a: "No. It follows the old railway, so slopes are gentle: it climbs from about 50 m above sea level at Navan to about 80 m near Castletown, then drops back below 60 m at Kingscourt." },
+  { q: "Is there a GPX file for the Navan to Kingscourt Greenway?",
+    a: `Yes. This page has a free GPX download of the ${LENGTH} km main trail, with approximate elevation and the main stops as waypoints, made from OpenStreetMap data.` },
   { q: "What is the surface like?",
     a: "Roughly half asphalt and half compacted stone, according to OpenStreetMap." },
 ];
@@ -288,6 +291,13 @@ export default function GreenwayNavanKingscourtPage() {
               )}
             </ClientOnly>
           </div>
+          <p className="greenway-gpx">
+            <a href={GPX} download className="greenway-cta-button">Download GPX route ↓</a>
+            <span>
+              {LENGTH} km track with approximate elevation and the 7 stops as waypoints. Opens in Komoot, Strava,
+              Garmin Connect, OS Maps and most cycling apps.
+            </span>
+          </p>
           <RouteStrip />
           <p className="table-note">
             Meath County Council publishes an official{" "}
@@ -409,7 +419,7 @@ export default function GreenwayNavanKingscourtPage() {
           <p className="table-note">
             Route line: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors,
             ODbL. Elevation: Copernicus DEM GLO-90 (&copy; DLR e.V. 2010–2014 and &copy; Airbus Defence and Space GmbH
-            2014–2018, provided under COPERNICUS by the European Union and ESA), via Open-Meteo. Illustrations: HomeIQ.
+            2014–2018, provided under COPERNICUS by the European Union and ESA), via Open-Meteo. GPX file: derived from OpenStreetMap, available under the ODbL. Illustrations: HomeIQ.
           </p>
         </section>
       </article>
