@@ -41,6 +41,29 @@ const SECTIONS: [string, string, number][] = [
   ["Kilmainhamwood Station", "Kingscourt", 7.1],
 ];
 
+// Property search for each place in the sections table. Queries checked against /search:
+// plain "Castletown" lands on Castleknock, so it uses the full name Castletown Kilpatrick.
+const PLACE_SEARCH: Record<string, [string, string]> = {
+  "Blackwater Park, Navan": ["Navan", "Meath"],
+  "Gibbstown Station": ["Gibbstown", "Meath"],
+  "Wilkinstown": ["Wilkinstown", "Meath"],
+  "Castletown (south entrance)": ["Castletown Kilpatrick", "Meath"],
+  "Castletown (north entrance)": ["Castletown Kilpatrick", "Meath"],
+  "Nobber Station": ["Nobber", "Meath"],
+  "Kilmainhamwood Station": ["Kilmainhamwood", "Meath"],
+  "Kingscourt": ["Kingscourt", "Cavan"],
+};
+
+function PlaceLink({ name }: { name: string }) {
+  const hit = PLACE_SEARCH[name];
+  if (!hit) return <>{name}</>;
+  const [q, county] = hit;
+  return (
+    <Link to={`/?q=${encodeURIComponent(q)}&county=${encodeURIComponent(county)}`}
+      title={`Property sales in ${q}`}>{name}</Link>
+  );
+}
+
 const TIMELINE: [string, string][] = [
   ["5 July 1865", "Navan and Kingscourt Railway authorised by Act of Parliament."],
   ["1 November 1872", "Line opens from Navan as far as Kilmainhamwood."],
@@ -324,7 +347,7 @@ export default function GreenwayNavanKingscourtPage() {
               <thead><tr><th>From</th><th>To</th><th>Distance</th></tr></thead>
               <tbody>
                 {SECTIONS.map(([a, b, km]) => (
-                  <tr key={a}><td>{a}</td><td>{b}</td><td>{km} km</td></tr>
+                  <tr key={a}><td><PlaceLink name={a} /></td><td><PlaceLink name={b} /></td><td>{km} km</td></tr>
                 ))}
               </tbody>
             </table>
@@ -332,7 +355,7 @@ export default function GreenwayNavanKingscourtPage() {
           <p className="table-note">
             Official section distances from <a href={SOURCES.dbv} target="_blank" rel="noopener noreferrer">Discover
             Boyne Valley</a>. They add up to 28 km; the rest is the link through Castletown and the paths into
-            Navan and Kingscourt.
+            Navan and Kingscourt. Place names link to property sales in that area.
           </p>
         </section>
 
